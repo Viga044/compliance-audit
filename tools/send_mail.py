@@ -74,10 +74,14 @@ def main():
         rows = [r for r in rows if r["to"].lower() == a.only.lower()]
     log = sent_set()
 
-    with smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=30) as s:
+    def connect():
+        s = smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=30)
         s.login(MAIL_USER, code)
-        print(f"[smtp] 登录成功 {MAIL_USER}（仅确认能发信，不打印授权码）")
-        if a.check:
+        return s
+
+    if a.check:
+        s = connect()
+        try:
             msg = load_eml(rows[0]["file"])
             if msg["To"]:
                 msg.replace_header("To", MAIL_USER)
@@ -85,26 +89,45 @@ def main():
                 msg["To"] = MAIL_USER
             msg.replace_header("Subject", "[测试] " + msg["Subject"])
             s.send_message(msg)
-            print("[smtp] 测试邮件已发到", MAIL_USER, "，请去收件箱确认排版与链接")
-            return
-
-        todo = [r for r in rows if r["file"] not in log]
-        if a.limit:
-            todo = todo[:a.limit]
-        print(f"[smtp] 待发 {len(todo)} 封（已发 {len(rows)-len(todo)} 封，日志 {LOG}）")
-        for i, r in enumerate(todo, 1):
-            msg = load_eml(r["file"])
+        finally:
             try:
+                s.quit()
+            except Exception:
+                pass
+        print(f"[smtp] 登录成功 {MAIL_USER}（仅确认能发信，不打印授权码）")
+        print("[smtp] 测试邮件已发到", MAIL_USER, "，请去收件箱确认排版与链接")
+        return
+
+    todo = [r for r in rows if r["file"] not in log]
+    if a.limit:
+        todo = todo[:a.limit]
+    print(f"[smtp] 待发 {len(todo)} 封（已发 {len(rows)-len(todo)} 封，日志 {LOG}）")
+    for i, r in enumerate(todo, 1):
+        msg = load_eml(r["file"])
+        st, err = "failed", ""
+        # 163 会在空闲/异常后关闭连接：每封邮件新建连接，失败重试一次
+        for attempt in (1, 2):
+            s = None
+            try:
+                s = connect()
                 s.send_message(msg)
                 st, err = "sent", ""
-                print(f"[smtp] {i}/{len(todo)} OK -> {r['to']}")
-                time.sleep(a.interval)
+                print(f"[smtp] {i}/{len(todo)} OK -> {r['to']}", flush=True)
+                break
             except Exception as e:
                 st, err = "failed", f"{type(e).__name__}: {e}"
-                print(f"[smtp] {i}/{len(todo)} FAIL -> {r['to']} : {err}")
-                time.sleep(5)
-            log_row({"ts": time.strftime("%Y-%m-%d %H:%M:%S"), "to": r["to"],
-                     "subject": r["subject"], "file": r["file"], "status": st, "error": err})
+                print(f"[smtp] {i}/{len(todo)} 尝试 {attempt} FAIL -> {r['to']} : {err}", flush=True)
+                if attempt == 1:
+                    time.sleep(10)
+            finally:
+                if s is not None:
+                    try:
+                        s.quit()
+                    except Exception:
+                        pass
+        log_row({"ts": time.strftime("%Y-%m-%d %H:%M:%S"), "to": r["to"],
+                 "subject": r["subject"], "file": r["file"], "status": st, "error": err})
+        time.sleep(a.interval if st == "sent" else 5)
 
 
 if __name__ == "__main__":
