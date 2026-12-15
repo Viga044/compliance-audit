@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
-"""通过 163 邮箱 SMTP 发送 data/outreach/eml/ 下的核对函。
+r"""通过 163 邮箱 SMTP 发送 data/outreach/eml/ 下的核对函。
 
 准备（只需一次）：
   1) 登录 https://mail.163.com → 设置 → POP3/SMTP/IMAP → 开启「SMTP 服务」→ 获取「授权码」
@@ -18,8 +18,8 @@ import csv
 import os
 import smtplib
 import time
-from email.message_from_binary_file import BytesParser
-from email.policy import default as default_policy
+from email import policy as email_policy
+from email.parser import BytesParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "outreach")
@@ -32,7 +32,7 @@ SMTP_PORT = 465
 
 def load_eml(fn):
     with open(os.path.join(EML, fn), "rb") as f:
-        return BytesParser(policy=default_policy).parse(f)
+        return BytesParser(policy=email_policy.default).parse(f)
 
 
 def sent_set():
@@ -79,7 +79,10 @@ def main():
         print(f"[smtp] 登录成功 {MAIL_USER}（仅确认能发信，不打印授权码）")
         if a.check:
             msg = load_eml(rows[0]["file"])
-            msg.replace_header("To", MAIL_USER) if msg["To"] else msg["To"] = MAIL_USER
+            if msg["To"]:
+                msg.replace_header("To", MAIL_USER)
+            else:
+                msg["To"] = MAIL_USER
             msg.replace_header("Subject", "[测试] " + msg["Subject"])
             s.send_message(msg)
             print("[smtp] 测试邮件已发到", MAIL_USER, "，请去收件箱确认排版与链接")
