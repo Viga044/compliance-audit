@@ -1,0 +1,9 @@
+item: F2
+app_id: ios1570393829
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.smilemiao.com/agreement_v2/agreement/
+policy_sha256: f47d8574cdfae182678fdbdca4708700c4d0f26f78892ca6baef66d4df4101cb
+store_page_sha256: 1409e581e33af2a0481f1bc04bcaae758d5eb34fdcc15c8b01dd179ef914482f
+note: 未见停服提前告知条款
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 四喵用户服务协议 四喵用户服务协议 生效日期:2023年08月01日 更新日期:2025年02月27日 前言 武汉十月科技有限责任公司(以下简称“我们”或“四喵” )为用户(以下简称“用户”或“您”)提供的社交类应用软件(以下简称“四喵 App”)。我们通过四喵 App向您提供文字聊天、语音聊天、视频聊天、随机匹配、添加好友、发布动态等功能或服务,将来还有可能为您提供其他产品与/或服务(以下简称“

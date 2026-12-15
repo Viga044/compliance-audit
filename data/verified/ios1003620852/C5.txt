@@ -1,0 +1,9 @@
+item: C5
+app_id: ios1003620852
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://aheadco.solutions/terms-of-use.html
+policy_sha256: 9b49b9c5fd61c7b0f7274fe65af1bb4b28d5509808ff3c001f2701807af392bb
+store_page_sha256: 914a7a73465fc32f8df3e16f4d9fa41945f5b5c985fbec70240494f3e0f73b6d
+note: 未见 <14 岁个人信息监护人同意条款
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="initial-scale=1, maximum-scale=1"> <title>Terms of Use — AheadCo</title> <link rel="stylesheet" href="sour

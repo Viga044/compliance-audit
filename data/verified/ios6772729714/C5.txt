@@ -1,0 +1,11 @@
+item: C5
+app_id: ios6772729714
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://oc.thesoulone.com/privacy
+policy_sha256: 210abc112b7bf199225f243d2f1809fbf4c6a660eb22a36891eba0843677dbe8
+store_page_sha256: 617bfb87562aca7684c5a12f7b577f5a1d36021a751bd5e610b91bba88958a59
+note: 载明 <14 岁取得监护人同意并开展合规审计
+anchor: 十四周岁
+snippet: 
+anchor: 监护人
+snippet: App 内「我 → 意见反馈 / 内容举报」 或 客服 QQ 3762654088 提交,我们 15 个工作日内答复 八、未成年人保护 本应用要求使用者年满 17 周岁 。我们不会有意收集 14 周岁以下未成年人的个人信息。若你是未成年人的监护人,发现孩子未经你同意使用本应用,请联系我们,我们会立即删除相关账号和数据。 更详细的家长指引、青少年模式、退款流程请见《 未成年人保护指引 》。 九、Cookie 与类似技术 本应用为原生 iOS App, 不使用 Cookie 。我

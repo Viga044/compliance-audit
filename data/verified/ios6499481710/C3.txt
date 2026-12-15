@@ -1,0 +1,9 @@
+item: C3
+app_id: ios6499481710
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://greement-and-policy.prod.cn.natureselect.tech/PrivacyPolicy
+policy_sha256: 3f5df8a1a875d3f96d2004203a5b07c3ce9704680ea926e57b5dda07a0a47957
+store_page_sha256: e312e962a72c42bff689faaec50ef70fc597a1ed599909ec4475bc64cad6f66a
+note: 仅载明 监护人，缺另一项
+anchor: 监护人
+snippet: 权益受到严重损害的; 8. 涉及商业秘密的。 七. 我们如何处理未成年人的个人信息 我们高度重视未成年人个人信息的保护问题。依照国家相关法律法规、规章、政策的规定,若您是未满18周岁的未成年人,我们有权拒绝向您提供EVE相关服务,您应当在您监护人的指引下停止使用我们的服务,并删除您已提交的个人信息。若您是未成年人的监护人,当您对您所监护的未成年人的个人信息有相关疑问时,您可以通过第九条中列明的联系方式与我们联系。 八. 本协议如何更新 1. 为给您提供更好的服务以及随着我们业

@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6463076337
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://m.xingyeai.com/static/privacy
+policy_sha256: fa2722e88a2a98913b5d161eb7e6385d694a175112d6ba536d9fe3d7f29a4db9
+store_page_sha256: 8b3441daa1f66ce9a52d38f98ea9a1e9b8412b29087690a53af67b4ceee64cd6
+note: 载明生效/更新日期（2026-12-10）与联系方式
+anchor: 2026-12-10
+snippet: s/styles/index-BhXr3cJe.css"> <meta name="x-build-info" content="app=xingye env=production tag=xingye_prod-786.0.9 time=2026-12-10T11:52:34.061Z" /> <script type="module">import.meta.url;import("_").catch(()=>1);(async function*(){})().next
+anchor: @
+snippet: : 0 auto; min-height: 100vh; position: relative; background-color: #121214; -webkit-tap-highlight-color: transparent; } @media screen and (min-width: 320px) { html { font-size: 82.05px !important; } } @media screen and (min-width: 344px) { 

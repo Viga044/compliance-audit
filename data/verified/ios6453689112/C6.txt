@@ -1,0 +1,11 @@
+item: C6
+app_id: ios6453689112
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://xindaoapp.com.cn/privacy_policy.html
+policy_sha256: d9b4cbb1b6958d2486d24f63a68f32511668f3465dbdf309ec90a66dfee21839
+store_page_sha256: efcefd73160fcd9fe5d758dae5efbd986986d62eace91e94dfdeab0803fcae3b
+note: 仅具备 实名认证/人脸识别
+anchor: 实名认证
+snippet: e:normal; font-variant:normal;font-size:12.0000pt;mso-font-kerning:1.0000pt;" ><font face="宋体" >需要向我们提供以下信息:帐号名称和手机号码(用于实名认证)。</font></span></b><span dir="LTR" style="mso-spacerun:'yes';font-family:宋体;line-height:130%; color:rgb(0,0,0);lett
+anchor: 人脸识别
+snippet: 000pt;" ><font face="宋体" >我们将信息发送给在全球范围内支持我们业务的供应商、服务提供商和其他合作伙伴共享(例如代表我们发出电邮或推送通知的通讯服务供应商,以及向为我们和您提供协助的地图服务供应商分享位置数据,向提供人脸识别的服务供应商提供帐号名称和头像图片数据),这些信息的用途受到如下限制:</font></span><span dir="LTR" style="mso-spacerun:'yes';font-family:宋体;line-heigh

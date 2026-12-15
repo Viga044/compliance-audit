@@ -1,0 +1,9 @@
+item: G1
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 涉健康/心理服务但未见资质公示或非医疗声明
+anchor: 医疗
+snippet: 称及单独称为“外部服务”) 的访问权限。你同意,你使用外部服务均由你本人独自承担风险。许可方不负责检查或评估任何第三方外部服务的内容或准确性,并且不对任何此类第三方外部服务承担责任。任何许可应用程序或外部服务展示的数据 (包括但不限于财务、医疗或位置信息) 仅供一般参考之用,许可方或其代理均不予担保。你不得以违背该标准 EULA 的方式或侵犯许可方或任何第三方知识产权的方式使用外部服务。你同意不将外部服务用于骚扰、辱骂、跟踪、威胁或诋毁任何人或实体,并且许可方对你的任何此类使

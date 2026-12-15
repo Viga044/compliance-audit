@@ -1,0 +1,9 @@
+item: F6
+app_id: ios6473902336
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://xindong.funlovemore.top/#/agreementInfo?id=1
+policy_sha256: 7913c273e12fde2f11e163658204c77fdf3cf1a99a8690d98d8d350fc8892234
+store_page_sha256: 7ad5d474bff0dbb4fa96e4f67412e70f43127c618bb4f4458156a3b6f2a01188
+note: 仅载明 联系方式，缺另一项
+anchor: @
+snippet: がある場合は、利用者に対して適切な方法で通知します。 第7条: 準拠法 7.1 本規約は、日本法に基づいて解釈されます。 第8条: 連絡先 8.1 本サービスに関するお問い合わせは、以下の連絡先までご連絡ください。 [13219852791@163.com] 以上、ご利用規約の要約となります。詳細な内容はアプリ内でご確認いただけます。

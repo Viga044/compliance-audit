@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6748302258
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: 1dd6d887cf00951ad8a0d6d06174a150514b6450e2b833ebc51a884461aced03
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 甜豆 - 你的AI情感伙伴  在甜豆，遇见懂你的AI伙伴。开启一段温暖而独特的数字情感陪伴之旅。  核心功能：  深度情感联结： 与精心设计的AI数字人建立真实的情感连接，体验细腻的聊天互动与虚拟恋爱。  沉浸人声体验： 感受高度拟真、富有情感的AI人声

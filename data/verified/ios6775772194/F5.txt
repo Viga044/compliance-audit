@@ -1,0 +1,9 @@
+item: F5
+app_id: ios6775772194
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://aistarfriend.com/src/pages/privacy.html
+policy_sha256: 0df60f85c25bad2a67156137e5fc3a7cacee60b00e98c6a6378c6722a13425bf
+store_page_sha256: 90e1868a0bb4722965f041b741e7f07f433afc167450c9ef836ec97e5002e170
+note: 隐私政策中可定位到用户服务协议的引用/链接
+anchor: 服务协议
+snippet: oid如Android ID、OAID,iOS如IDFV、IDFA)、IP地址、WLAN接入点(如SSID、BSSID)、Wi-Fi列表、网络信息(如运营商类型、网络类型)、设备信息(如设备类型、操作系统)、设备传感器信息 SDK本机采集 服务协议: https://open.weixin.qq.com/cgi-bin/frame?t=news/protocol_developer_tmpl 移动安全联盟SDK 区分设备设备信息,获取唯一标识 APP运行期间 移动安全工作委员

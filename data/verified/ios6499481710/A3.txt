@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6499481710
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://greement-and-policy.prod.cn.natureselect.tech/PrivacyPolicy
+policy_sha256: 3f5df8a1a875d3f96d2004203a5b07c3ce9704680ea926e57b5dda07a0a47957
+store_page_sha256: e312e962a72c42bff689faaec50ef70fc597a1ed599909ec4475bc64cad6f66a
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 号、设备型号、设备生产厂商、CPU架构、SIM卡信息、是否ROOT、ROM的唯一标识、设备屏幕分辨率、系统启动时间、是否运营在模拟器、语言地区、剩余内存、剩余内置和外置SD卡空间容量(如有)、IOS广告标识符(IDFA)、匿名设备标识符(OAID)、国际移动用户识别码(IMSI)、MAC地址、应用ID、UUID、ICCID、MEID。 (4)我们会读取当前运行的进程,仅限于产品自身运行时使用,使用场景为获取产品自身的进程名,用于判断产品是否在前台,但我们不会上报或收集运行的进

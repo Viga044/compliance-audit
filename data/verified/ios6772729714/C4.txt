@@ -1,0 +1,9 @@
+item: C4
+app_id: ios6772729714
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://oc.thesoulone.com/privacy
+policy_sha256: 210abc112b7bf199225f243d2f1809fbf4c6a660eb22a36891eba0843677dbe8
+store_page_sha256: 617bfb87562aca7684c5a12f7b577f5a1d36021a751bd5e610b91bba88958a59
+note: 仅覆盖 1/4 项：使用概况
+anchor: 使用概况
+snippet: 

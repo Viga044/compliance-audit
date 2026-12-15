@@ -1,0 +1,9 @@
+item: F5
+app_id: ios6772729714
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://oc.thesoulone.com/privacy
+policy_sha256: 210abc112b7bf199225f243d2f1809fbf4c6a660eb22a36891eba0843677dbe8
+store_page_sha256: 617bfb87562aca7684c5a12f7b577f5a1d36021a751bd5e610b91bba88958a59
+note: 隐私政策中可定位到用户服务协议的引用/链接
+anchor: 用户协议
+snippet: 址:北京市丰台区马家堡路63号院北侧房屋二层-830 适用法律 :本政策受中华人民共和国法律管辖。 最近更新日期:2026年12月7日(v2.7) 生效日期:2026年5月24日 © 2026 北京浮墨科技有限公司 首页 · 隐私政策 · 用户协议 · 未成年人保护 · 第三方 SDK · 帮助中心

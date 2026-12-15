@@ -1,0 +1,9 @@
+item: C3
+app_id: ios6680175984
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lighteryou.cn/app/terms_zh.html
+policy_sha256: 367e2d90acaa328ed4f2ffe62fc8d0669ff9cd6ec73b002a307ef2ef67825953
+store_page_sha256: 847d6bd1e2d5f11c544542daa3a911294c88b202b4cc58c4cc72f7885350b96a
+note: 仅载明 监护人，缺另一项
+anchor: 监护人
+snippet: 最新版本。 四. 使用规则 4.1 您确认,在您完成注册程序或以其他Moor AI允许的方式实际使用Moor AI提供的产品和服务时,您应当是具备完全民事权利能力和完全民事行为能力的自然人、法人或其他组织。若您不具备前述主体资格,则您及您的监护人应承担因此而导致的一切后果,且Moor AI有权注销或永久冻结您的账户,并保留向您或您的监护人索取赔偿的权利。 18周岁以下的未成年人等非完全民事行为能力人应该在法定监护人的指导下使用Moor AI的产品和服务。 4.2 用户注册成功

@@ -1,0 +1,9 @@
+item: A3
+app_id: ios1596735106
+checked_at: 2026-12-13T00:52:01+08:00
+policy_url: https://oss-prod.hobby666.com/h5/hobby-agreements/privacyPolicy.html
+policy_sha256: e28bbfcfa48112b553d3f85c313d7b6031a541d95f0f80f4a21c0a78bfc1cd39
+store_page_sha256: 85f0bb8ca56f644121c77a034bba200299d1ca79e56e2348447edd4618a57201
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 您的手机号码、手机运营商信息、设备信息【IMEI(国际移动设备识别码)、AndroidID(Android设备唯一标识符)、OpenUDID(iOS设备唯一标识符)、GUID(全局唯一标识符)、SIM卡IMSI信息(国际移动用户识别码)、OAID(匿名设备标识符)、GAID(谷歌广告ID)、MEID(移动设备识别码)、IDFV(供应商标识符)、IDFA(广告主标识符)、SerialNo(设备序列号)】、SIM集成电路卡识别码ICCID、软件安装列表, 以便为您提供快捷的登录服

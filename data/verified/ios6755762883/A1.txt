@@ -1,0 +1,9 @@
+item: A1
+app_id: ios6755762883
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: 17721b34a02c914153765cbefb54861f306d4977a6452f3a212f7a6fc735d3f1
+note: 全部公开页面均未出现算法备案号
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 

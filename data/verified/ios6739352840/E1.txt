@@ -1,0 +1,11 @@
+item: E1
+app_id: ios6739352840
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://aibaixiong.com/privacy/
+policy_sha256: d1f59641d2055cf85c3be77e8105763227334d49cde25716c0ff2d04a9c047ed
+store_page_sha256: 9133421900261d2cbc0ba4dae29f7bd5f4b70be5964dbb1583446f8a08b1c7ca
+note: 载明数据加密与访问控制措施
+anchor: 加密
+snippet: 明</a></td></tr> <tr><td>Flutter 本地存储、数据库和安全存储组件</td><td>Flutter 社区/开源组件</td><td>本地缓存、离线数据、登录凭证安全存储</td><td>本地数据库内容、偏好设置、加密凭证;组件本身不主动向第三方传输个人信息</td><td>Flutter iOS、Android</td><td><a href="https://flutter.dev/privacy">Flutter Privacy</a></td
+anchor: 访问控制
+snippet: 人信息</h2> <p>我们会在中华人民共和国境内依法存储你的个人信息。如因业务需要向境外提供个人信息,我们会依法履行相应程序并向你告知。我们仅在实现本政策所述目的所需期限内保存你的个人信息,法律法规另有规定的除外。</p> <p>我们采取访问控制、加密传输、权限隔离、日志审计、最小化授权等安全措施保护你的个人信息。但互联网环境并非绝对安全,如发生个人信息安全事件,我们会按照法律法规要求及时告知你并向监管部门报告。</p> <h2>九、你的个人信息权利</h2> <p>你依法

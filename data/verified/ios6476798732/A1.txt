@@ -1,0 +1,9 @@
+item: A1
+app_id: ios6476798732
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://aiinlove.funlovemore.top/#/agreementInfo?id=1
+policy_sha256: 7bccd859f5eadf60ebccfc2412b055d5e258b415fe88f76c24c9a50d703749c6
+store_page_sha256: 02aa06859204d23fd4f13aba2650efe706281aa50e2864a6ce872f20cd3f943d
+note: 全部公开页面均未出现算法备案号
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 幻想社交APP用户协议 1. 接受条款 欢迎使用幻想社交APP(以下简称“本APP”)。通过下载、安装或使用本APP,您同意遵守本用户协议(以下简称“协议”)的所有条款和条件。 2. 服务描述 本APP提供虚拟AI角色与用户进行文字和语音对话的服务。用户可以选择不同的角色进行互动,但应当遵守本协议的规定。 3. 隐私政策 您的隐私对我们至关重要。本APP将遵守相关的数据保护法律法规,并将在隐私政策

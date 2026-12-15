@@ -1,0 +1,9 @@
+item: G1
+app_id: ios1599992360
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: 65f1fa3075ed56f8946bd731cba66bb5cdbdfa4724e60afbc5146bf7967f19a3
+note: 未涉足卫生健康服务，不适用
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 

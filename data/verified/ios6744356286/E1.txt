@@ -1,0 +1,9 @@
+item: E1
+app_id: ios6744356286
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://app.h5.dotfortune.com/app-h5-view/#/account/privacypolicy
+policy_sha256: ad4c2caaa9b7837ae6fb1dc0ecaaaef99d6867f654c92d3c9e39e46ac8e5e2c2
+store_page_sha256: c48adce317af1c6b4590b2e7531d6d02dabfb2f4822b85ad721053b8cb801fc1
+note: 未见交互数据加密与访问控制声明
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 点点专家 account 9 页 account-algorithmmodeldisclosurestatement /account/algorithmmodeldisclosurestatement → account-complaintguideline /account/complaintguideline → account-contentregulation /account/cont

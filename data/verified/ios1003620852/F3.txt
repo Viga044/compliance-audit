@@ -1,0 +1,9 @@
+item: F3
+app_id: ios1003620852
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://aheadco.solutions/terms-of-use.html
+policy_sha256: 9b49b9c5fd61c7b0f7274fe65af1bb4b28d5509808ff3c001f2701807af392bb
+store_page_sha256: 914a7a73465fc32f8df3e16f4d9fa41945f5b5c985fbec70240494f3e0f73b6d
+note: 有投诉/申诉入口，但未见处理时限
+anchor: 反馈
+snippet: >\n <p>5.1. 本许可可由版权所有者单方面更改。 许可条款的这些更改自其发布之日起生效,除非相关出版物中另有规定。</p>\n <p>5.2. 所有与使用/无法使用程序相关的问题和索赔,以及程序可能违反法律和/或第三方的权利,应通过反馈表发送至 <a href=\"mailto:support@aheadco.solutions\">support@aheadco.solutions</a>。\n</p>\n</div>"}}; callback(data); } $

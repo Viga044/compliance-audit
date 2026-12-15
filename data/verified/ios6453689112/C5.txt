@@ -1,0 +1,11 @@
+item: C5
+app_id: ios6453689112
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://xindaoapp.com.cn/privacy_policy.html
+policy_sha256: d9b4cbb1b6958d2486d24f63a68f32511668f3465dbdf309ec90a66dfee21839
+store_page_sha256: efcefd73160fcd9fe5d758dae5efbd986986d62eace91e94dfdeab0803fcae3b
+note: 载明 <14 岁取得监护人同意并开展合规审计
+anchor: 十四周岁
+snippet: 《信息安全技术</font> <font face="宋体" >个人信息安全规范》):是指一旦泄露、非法提供或滥用可能危害人身和财产安全,极易导致个人名誉、身心健康受到损害或歧视性待遇等的个人信息。根据《中华人民共和国个人信息保护法》,不满十四周岁未成年人个人信息亦属于个人敏感信息。</font></span><span style="mso-spacerun:'yes';font-family:宋体;line-height:130%; color:rgb(0,0,0);le
+anchor: 监护人
+snippet: nt-size:12.0000pt;mso-font-kerning:1.0000pt;" ><font face="宋体" >如果您是不满十四周岁的未成年人,那您的个人信息均属于敏感信息,在使用我们的产品与</font>/或服务前,您应在监护人监护、指导下共同阅读本隐私政策且应在监护人明确同意和指导下使用我们的产品与/或服务、提交个人信息。</span></b><b><span style="mso-spacerun:'yes';font-family:宋体;line-he

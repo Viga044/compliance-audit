@@ -1,0 +1,9 @@
+item: C1
+app_id: ios6448901431
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://kdocs.cn/l/cghiMg3zA4zW
+policy_sha256: 0fa24a24d66909f16a00e60ef4d9b473f037a2fd7372d924aedc2c898537b60b
+store_page_sha256: 9fda66b91bf2b4f066bbbcbe4e670c76c21b797f8c446a717aca549d5a388dd5
+note: 商店描述与协议均未见面向未成年人的虚拟亲属/伴侣定位
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: Glow App EULA Glow App EULA 立即登录 正文 22 插入 目录 要点 1. 关于本协议 2. 用户内容 3. 使用规则 4. 知识产权 5.AI 服务器回答内容责任 6. 隐私保护 7. 免责声明 8. 变更和终止 9. 适用法律 10. 其他 联系我们 Glow App EULA WPS_1682239840 创建 WPS_1682239840 2025年4月14日 1

@@ -1,0 +1,9 @@
+item: F5
+app_id: ios1003620852
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://aheadco.solutions/terms-of-use.html
+policy_sha256: 9b49b9c5fd61c7b0f7274fe65af1bb4b28d5509808ff3c001f2701807af392bb
+store_page_sha256: 914a7a73465fc32f8df3e16f4d9fa41945f5b5c985fbec70240494f3e0f73b6d
+note: 隐私政策中可定位到用户服务协议的引用/链接
+anchor: 使用条款
+snippet: 个别功能。</p>\n\n<p><strong>一、概要</strong></p>\n<div class=\"general-provisions\">\n <p>1.1. 本许可协议(以下简称许可)确立了程序和/或服务(以下简称程序)的使用条款,并由使用该程序的任何人(以下简称用户)与 ,注册地址:,是本程序专有权的版权持有人(以下简称版权持有人)。\n</p>\n <p> 1.2. 版权所有者根据简单(非独家)许可证免费授予用户不可转让的权利,可以通过以下方式在世界各国

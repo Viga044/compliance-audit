@@ -1,0 +1,9 @@
+item: C4
+app_id: ios6779263179
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://album.knothole.life/legal/privacy-policy.html
+policy_sha256: 2303ae2df424fb1db5d06c87abf6bc2234e33c63807f483f43a251b8b707c83d
+store_page_sha256: 704c91ce75b47da5ccc30e35586b8e9f778cc798216fa10396e2c0455dc027fc
+note: 仅覆盖 1/4 项：屏蔽角色
+anchor: 屏蔽角色
+snippet: 

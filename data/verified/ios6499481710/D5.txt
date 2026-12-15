@@ -1,0 +1,9 @@
+item: D5
+app_id: ios6499481710
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://greement-and-policy.prod.cn.natureselect.tech/PrivacyPolicy
+policy_sha256: 3f5df8a1a875d3f96d2004203a5b07c3ce9704680ea926e57b5dda07a0a47957
+store_page_sha256: e312e962a72c42bff689faaec50ef70fc597a1ed599909ec4475bc64cad6f66a
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: EVE用户隐私协议 更新日期:2026年05月13日 生效日期:2026年05月18日 本协议适用于自然选择(深圳)智能有限公司及其关联方(以下合称"我们")负责开发、维护、运营的EVE产品或服务。 阅读提示: 1. 您知晓并确认,您在使用我们的产品或服务前,已仔细阅读并了解本《用户隐私协议》(下称"本隐私协议"或"本协议")的所有内容。您点击类似"同意"按钮后或进行主动勾选同意本隐私协议等操作后

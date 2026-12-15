@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 协议提及共享但未给出清单与同意机制
+anchor: 共享
+snippet:  简介 B. 付款、纳税和退款 C. 账户 D. 隐私 E. 辅助功能 F. 服务和内容使用规则 G. 服务的终止和暂停 H. 下载 I. 订阅 J. 内容和服务的可用性 K. 非 Apple 设备 L. 向我们的服务提交的内容 M. 家人共享 N. 季票和多集票 O. App Store 的额外条款 P. App Store、Apple 播客和特定内容的额外条款 Q. Apple Music 的额外条款 R. 经销商会员身份 S. 适用于所有服务的其他条款 A. 简介 本协

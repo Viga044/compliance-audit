@@ -1,0 +1,9 @@
+item: B4
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 协议提及「标识」但未说明生成合成内容的标识方式
+anchor: 标识
+snippet: ria-labelledby="ohos-oaid-title"> <h2 id="ohos-oaid-title" class="text-h6 mb-4">鸿蒙版 OAID 个人信息收集与使用说明</h2> <p>OAID(开放匿名设备标识符)属于个人信息。本说明适用于 HarmonyOS(鸿蒙)设备,分别说明独响应用自身,以及百度联盟广告 SDK、Sigmob 广告 SDK、快手联盟广告 SDK 对 OAID 的处理情况。</p> <h3 class="text-h6 

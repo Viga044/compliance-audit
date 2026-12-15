@@ -1,0 +1,11 @@
+item: F3
+app_id: ios6453689112
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://xindaoapp.com.cn/privacy_policy.html
+policy_sha256: d9b4cbb1b6958d2486d24f63a68f32511668f3465dbdf309ec90a66dfee21839
+store_page_sha256: efcefd73160fcd9fe5d758dae5efbd986986d62eace91e94dfdeab0803fcae3b
+note: 有投诉入口并写明处理时限（15个工作日内）
+anchor: 投诉
+snippet: 0,0);font-style:normal; font-variant:normal;font-size:12.0000pt;mso-font-kerning:1.0000pt;" ><font face="宋体" >当您向林间聊愈室提起投诉、申诉或进行咨询时,为了方便与您联系或帮助您解决问题,我们可能需要您提供姓名、手机号码、电子邮件及其他联系方式等个人信息。如您拒绝提供上述信息,我们可能无法向您及时反馈投诉、申诉或咨询结果。</font></span><b><span 
+anchor: 15个工作日内
+snippet: 'yes';font-family:宋体;line-height:130%; font-size:12.0000pt;" ><font face="宋体" >您可以通过</font>APP中的【账号安全】-【账号注销】进行注销申请,我们将在15个工作日内对信息进行审核处理后,注销您的账号及相关数据内容。</span><span class="17" style="mso-spacerun:'yes';font-family:宋体;line-height:130%; font-

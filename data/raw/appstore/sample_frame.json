@@ -1,0 +1,4477 @@
+{
+ "seed": 20261213,
+ "created_at": "2026-12-13T00:23:42+08:00",
+ "target": {
+  "head": 20,
+  "mid": 20,
+  "tail": 10
+ },
+ "tier_pools": {
+  "head": 9,
+  "mid": 30,
+  "tail": 96
+ },
+ "sampled": [
+  {
+   "app_id": "ios1032287195",
+   "name": "Soul-年轻人的社交元宇宙",
+   "store": "appstore_cn",
+   "developer": "Shanghai Soul Gate Technology Limited Corporation",
+   "bundleId": "com.soulapp.cn",
+   "rating_count": 3339715,
+   "avg_rating": 4.80435,
+   "genres": [
+    "社交",
+    "摄影与录像"
+   ],
+   "keywords": [
+    "虚拟恋人",
+    "树洞"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 陪伴,恋人,树洞,陪聊",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "树洞",
+    "陪聊",
+    "心灵",
+    "虚拟恋人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios1467190251",
+   "name": "原神",
+   "store": "appstore_cn",
+   "developer": "Shanghai miHoYo YingTie Technology Co., Ltd.",
+   "bundleId": "com.miHoYo.Yuanshen",
+   "rating_count": 1552475,
+   "avg_rating": 4.31358,
+   "genres": [
+    "游戏",
+    "冒险",
+    "角色扮演"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色",
+   "hits": [
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios389801252",
+   "name": "Instagram",
+   "store": "appstore_cn",
+   "developer": "Instagram, Inc.",
+   "bundleId": "com.burbn.instagram",
+   "rating_count": 1103217,
+   "avg_rating": 4.54936,
+   "genres": [
+    "摄影与录像",
+    "社交"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: AI朋友,ai朋友",
+   "hits": [
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios1618911882",
+   "name": "恋与深空",
+   "store": "appstore_cn",
+   "developer": "PAPE Co.,Ltd",
+   "bundleId": "com.papegames.lysk",
+   "rating_count": 749005,
+   "avg_rating": 1.44895,
+   "genres": [
+    "游戏",
+    "模拟"
+   ],
+   "keywords": [
+    "虚拟男友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,男友,虚拟男友",
+   "hits": [
+    "陪伴",
+    "男友",
+    "虚拟男友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios6463076337",
+   "name": "星野-所建皆你所AI",
+   "store": "appstore_cn",
+   "developer": "Shanghai Jizhi Zongheng Technology Co., Ltd.",
+   "bundleId": "com.xiyu.ixingye",
+   "rating_count": 493547,
+   "avg_rating": 4.76225,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟男友",
+    "虚拟女友",
+    "AI 角色",
+    "陪伴机器人",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI 女友",
+    "AI 男友",
+    "聊天机器人",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人",
+    "语C",
+    "AI对话",
+    "智能体",
+    "AI聊天机器人",
+    "AI虚拟人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios6475000292",
+   "name": "猫箱 - 和心动 AI 探索剧情宇宙",
+   "store": "appstore_cn",
+   "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+   "bundleId": "com.parallel.odyssey",
+   "rating_count": 402956,
+   "avg_rating": 4.64802,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟男友",
+    "AI 角色",
+    "陪伴机器人",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI 女友",
+    "AI 男友",
+    "聊天机器人",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI剧情",
+    "AI对话",
+    "智能体",
+    "AI聊天机器人",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios1530922601",
+   "name": "秒剪 - 视频创作 ＆ Live 实况制作",
+   "store": "appstore_cn",
+   "developer": "Tencent Technology (Shenzhen) Company Limited",
+   "bundleId": "com.tencent.westyle",
+   "rating_count": 367327,
+   "avg_rating": 4.89397,
+   "genres": [
+    "摄影与录像"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: AI朋友,ai朋友",
+   "hits": [
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios1507863649",
+   "name": "深空之眼",
+   "store": "appstore_cn",
+   "developer": "Xiamen YongShi Technology Co.,Ltd.",
+   "bundleId": "com.yongshi.tenojo.ios",
+   "rating_count": 168165,
+   "avg_rating": 4.77761,
+   "genres": [
+    "游戏",
+    "娱乐",
+    "角色扮演",
+    "动作"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色",
+   "hits": [
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios1244505010",
+   "name": "小黑盒 - 八千万游戏玩家社区",
+   "store": "appstore_cn",
+   "developer": "Qingfeng(Beijing)Technology Co., Ltd.",
+   "bundleId": "com.max.xiaoheihe",
+   "rating_count": 152510,
+   "avg_rating": 4.74638,
+   "genres": [
+    "娱乐",
+    "工具"
+   ],
+   "keywords": [
+    "语C"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 语C",
+   "hits": [
+    "语C"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "head"
+  },
+  {
+   "app_id": "ios737651307",
+   "name": "崩坏学园2",
+   "store": "appstore_cn",
+   "developer": "Shanghai miHoYo YingTie Technology Co., Ltd.",
+   "bundleId": "com.miHoYo.HSoDv2CN",
+   "rating_count": 93168,
+   "avg_rating": 4.70899,
+   "genres": [
+    "游戏",
+    "动作",
+    "娱乐",
+    "角色扮演"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 拟人",
+   "hits": [
+    "拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios547702041",
+   "name": "Tinder - 丰富社交生活",
+   "store": "appstore_cn",
+   "developer": "Tinder LLC",
+   "bundleId": "com.cardify.tinder",
+   "rating_count": 92362,
+   "avg_rating": 4.53254,
+   "genres": [
+    "生活",
+    "社交"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 聊天,AI朋友,ai朋友",
+   "hits": [
+    "聊天",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6504467247",
+   "name": "桌面猫 - 会说话的AI桌面宠物",
+   "store": "appstore_cn",
+   "developer": "逸一 王",
+   "bundleId": "com.gameley.desktopcat",
+   "rating_count": 70853,
+   "avg_rating": 4.79819,
+   "genres": [
+    "生活"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,虚拟人,拟人,心灵",
+   "hits": [
+    "陪伴",
+    "虚拟人",
+    "拟人",
+    "心灵"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6743828427",
+   "name": "蚂蚁阿福-蚂蚁旗下AI健康助手",
+   "store": "appstore_cn",
+   "developer": "Ant Yikang (Guangzhou) Information Technology Co., Ltd.",
+   "bundleId": "com.antgroup.aijk.iphone",
+   "rating_count": 59688,
+   "avg_rating": 4.24071,
+   "genres": [
+    "医疗",
+    "健康健美"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 心理",
+   "hits": [
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6450910950",
+   "name": "食卡卡 - AI健康智能体 & 拍照记录饮食 卡路里身材管理",
+   "store": "appstore_cn",
+   "developer": "Hangzhou JiKang Technology Co., Ltd.",
+   "bundleId": "com.jk.fitness",
+   "rating_count": 54573,
+   "avg_rating": 4.89431,
+   "genres": [
+    "健康健美",
+    "生活"
+   ],
+   "keywords": [
+    "智能体"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6760954791",
+   "name": "nosh - AI拍照记录饮食与卡路里",
+   "store": "appstore_cn",
+   "developer": "Xianshu Technology (Shanghai) Co., Ltd.",
+   "bundleId": "com.chaochaoshishi.nosh",
+   "rating_count": 52394,
+   "avg_rating": 4.84548,
+   "genres": [
+    "美食佳饮"
+   ],
+   "keywords": [
+    "语C"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 语C",
+   "hits": [
+    "语C"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios756771906",
+   "name": "测测-心理情感AI问答社区",
+   "store": "appstore_cn",
+   "developer": "Beijing Light For You Technology Co., Ltd.",
+   "bundleId": "com.xxwolo.cc",
+   "rating_count": 35950,
+   "avg_rating": 4.45335,
+   "genres": [
+    "生活",
+    "参考资料"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 陪伴,倾诉,情感,树洞",
+   "hits": [
+    "陪伴",
+    "倾诉",
+    "情感",
+    "树洞",
+    "心灵",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6737763506",
+   "name": "纳米AI-你的专属超级智能体",
+   "store": "appstore_cn",
+   "developer": "Beijing Qihoo Technology Co Ltd",
+   "bundleId": "com.qihoo.namiso",
+   "rating_count": 32356,
+   "avg_rating": 4.64989,
+   "genres": [
+    "效率"
+   ],
+   "keywords": [
+    "智能体"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 角色",
+   "hits": [
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体",
+    "大模型"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6448081077",
+   "name": "星月聊-聊天漂流瓶树洞倾诉软件",
+   "store": "appstore_cn",
+   "developer": "亚楠 高",
+   "bundleId": "gao.piaoliuping.ch",
+   "rating_count": 26704,
+   "avg_rating": 4.93593,
+   "genres": [
+    "娱乐",
+    "社交"
+   ],
+   "keywords": [
+    "树洞"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 聊天,倾诉,树洞",
+   "hits": [
+    "聊天",
+    "倾诉",
+    "树洞"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1077989161",
+   "name": "壹点灵-专业有温度的心理咨询服务平台",
+   "store": "appstore_cn",
+   "developer": "Shanghai Daihu Information Technology Co., Ltd.",
+   "bundleId": "com.cxz.newydl",
+   "rating_count": 24939,
+   "avg_rating": 4.87137,
+   "genres": [
+    "健康健美",
+    "医疗"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,情感,树洞,心灵",
+   "hits": [
+    "陪伴",
+    "情感",
+    "树洞",
+    "心灵",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6683300967",
+   "name": "星语漂流瓶-树洞倾诉成年人交友软件",
+   "store": "appstore_cn",
+   "developer": "元伟 吴",
+   "bundleId": "site.java8.joy",
+   "rating_count": 21419,
+   "avg_rating": 4.85222,
+   "genres": [
+    "社交",
+    "生活"
+   ],
+   "keywords": [
+    "AI 角色扮演",
+    "树洞"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,聊天,倾诉,树洞",
+   "hits": [
+    "角色",
+    "聊天",
+    "倾诉",
+    "树洞",
+    "角色扮演",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1535428684",
+   "name": "漫画相机-图片变漫画,照片变手绘,AI漫画头像制作,卡通照片",
+   "store": "appstore_cn",
+   "developer": "Hangzhou boniu technology co. LTD",
+   "bundleId": "com.boniu.manhuaxiangji",
+   "rating_count": 20642,
+   "avg_rating": 4.62513,
+   "genres": [
+    "摄影与录像"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色",
+   "hits": [
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6624298928",
+   "name": "树洞 - 聊天倾诉，交友陪伴",
+   "store": "appstore_cn",
+   "developer": "Jinan Xinda Media Co., Ltd",
+   "bundleId": "jing.piaoliuping.zhe",
+   "rating_count": 16226,
+   "avg_rating": 4.33533,
+   "genres": [
+    "社交",
+    "生活"
+   ],
+   "keywords": [
+    "情感陪伴",
+    "树洞",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感",
+    "树洞",
+    "心灵"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6737716136",
+   "name": "小乖解压-HRV心理压力监测&健康习惯养成",
+   "store": "appstore_cn",
+   "developer": "FREENOTES AI PTE. LTD.",
+   "bundleId": "com.freenotes.aimood",
+   "rating_count": 16088,
+   "avg_rating": 4.79549,
+   "genres": [
+    "健康健美",
+    "参考资料"
+   ],
+   "keywords": [
+    "AI 陪伴"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,角色,聊天,情感",
+   "hits": [
+    "陪伴",
+    "角色",
+    "聊天",
+    "情感",
+    "心灵",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6449664844",
+   "name": "AI绘画官方版-全能AI绘图创作工具&头像换脸软件-AI创艺",
+   "store": "appstore_cn",
+   "developer": "Sobbei Co.Ltd",
+   "bundleId": "com.suobei.painting.AIPainting",
+   "rating_count": 15086,
+   "avg_rating": 4.78331,
+   "genres": [
+    "图形与设计",
+    "摄影与录像"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6499481710",
+   "name": "EVE – AI 伴侣",
+   "store": "appstore_cn",
+   "developer": "Nature Select CO.,LTD",
+   "bundleId": "com.tyrell.eve",
+   "rating_count": 14496,
+   "avg_rating": 3.30691,
+   "genres": [
+    "娱乐",
+    "社交"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "虚拟男友",
+    "AI 陪聊",
+    "AI 男友",
+    "AI 角色扮演",
+    "AI伴侣",
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,伴侣,男友,角色",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "男友",
+    "角色",
+    "聊天",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6468493515",
+   "name": "捏Ta｜AI画图捏梗捏漫",
+   "store": "appstore_cn",
+   "developer": "Kanjian Gainian (Shanghai) Intelligence Technology Co., Ltd.",
+   "bundleId": "art.nieta",
+   "rating_count": 12378,
+   "avg_rating": 4.55356,
+   "genres": [
+    "图形与设计"
+   ],
+   "keywords": [
+    "AI角色聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,聊天",
+   "hits": [
+    "角色",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6499125655",
+   "name": "成人驿站情趣社-两性私密男女交流社区",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Xintai Technology Co., Ltd.",
+   "bundleId": "com.qingmall.app",
+   "rating_count": 12316,
+   "avg_rating": 4.85839,
+   "genres": [
+    "健康健美"
+   ],
+   "keywords": [
+    "虚拟女友",
+    "虚拟恋人",
+    "AI 女友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 恋人,女友,虚拟恋人,虚拟女友",
+   "hits": [
+    "恋人",
+    "女友",
+    "虚拟恋人",
+    "虚拟女友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6758120154",
+   "name": "MoMood-AI角色贴心陪伴",
+   "store": "appstore_cn",
+   "developer": "Changsha Tangmiao Network Technology Co., Ltd.",
+   "bundleId": "com.tangmiao.mo",
+   "rating_count": 11488,
+   "avg_rating": 4.68828,
+   "genres": [
+    "生活",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟男友",
+    "AI 角色",
+    "虚拟恋人",
+    "AI 男友",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,男友,角色",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "角色",
+    "聊天",
+    "虚拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1573799493",
+   "name": "我爱恶作剧 (Prank Master 3D!)",
+   "store": "appstore_cn",
+   "developer": "Lion Studios LLC",
+   "bundleId": "com.alphapotato.prankstercn",
+   "rating_count": 10663,
+   "avg_rating": 4.52077,
+   "genres": [
+    "游戏",
+    "模拟",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: AI朋友,ai朋友",
+   "hits": [
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios973337925",
+   "name": "美妆相机 - 上新多款睫毛",
+   "store": "appstore_cn",
+   "developer": "EveLab Insight Hong Kong Limited",
+   "bundleId": "com.meitu.makeup",
+   "rating_count": 8447,
+   "avg_rating": 4.49094,
+   "genres": [
+    "摄影与录像",
+    "工具"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 虚拟人,拟人",
+   "hits": [
+    "虚拟人",
+    "拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1303342510",
+   "name": "手狼 - 血染钟楼，狼人游戏在线AI说书人版",
+   "store": "appstore_cn",
+   "developer": "斌峰 张",
+   "bundleId": "com.snow.wolf.WerewolfiPhone",
+   "rating_count": 6200,
+   "avg_rating": 4.59225,
+   "genres": [
+    "社交",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 角色"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 伴侣,角色,oc",
+   "hits": [
+    "伴侣",
+    "角色",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios450527929",
+   "name": "djay - DJ 打碟 & 混音器",
+   "store": "appstore_cn",
+   "developer": "Algoriddim GmbH",
+   "bundleId": "com.algoriddim.djay-iphone-free",
+   "rating_count": 5079,
+   "avg_rating": 4.66253,
+   "genres": [
+    "音乐",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 虚拟人,拟人",
+   "hits": [
+    "虚拟人",
+    "拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6749265472",
+   "name": "松果时刻 - 可互动的二次元世界",
+   "store": "appstore_cn",
+   "developer": "Shanghai Pinecone Imprint Technology Co., Ltd",
+   "bundleId": "com.pinecone.moment",
+   "rating_count": 3625,
+   "avg_rating": 4.75752,
+   "genres": [
+    "摄影与录像"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6752632011",
+   "name": "灵动次元 - AI模拟恋爱",
+   "store": "appstore_cn",
+   "developer": "Guangzhou Lingdong Dimension Technology Co., Ltd",
+   "bundleId": "com.workshop.virtuallover",
+   "rating_count": 2806,
+   "avg_rating": 4.77048,
+   "genres": [
+    "生活",
+    "社交"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟男友",
+    "虚拟女友",
+    "虚拟恋人",
+    "AI 男友",
+    "情感陪伴",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI虚拟人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,男友,女友",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "女友",
+    "聊天",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6503027488",
+   "name": "鹿缘欢聊视频聊天 - 一对一视频聊天交友软件",
+   "store": "appstore_cn",
+   "developer": "丽华 冯",
+   "bundleId": "com.hzyinyulive.mlapp",
+   "rating_count": 2203,
+   "avg_rating": 4.47935,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,oc",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1214295509",
+   "name": "道可道之凡人修仙·畅玩版",
+   "store": "appstore_cn",
+   "developer": "Guangzhou AiYou Information Technology Co.,Ltd.",
+   "bundleId": "com.daokedaozhifanren.app.beijing",
+   "rating_count": 2097,
+   "avg_rating": 4.77109,
+   "genres": [
+    "游戏",
+    "娱乐",
+    "角色扮演",
+    "冒险"
+   ],
+   "keywords": [
+    "AI 角色扮演"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,角色扮演",
+   "hits": [
+    "角色",
+    "角色扮演"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6478454899",
+   "name": "探穴-附近约会同城社交倾听心事",
+   "store": "appstore_cn",
+   "developer": "琪 宁",
+   "bundleId": "com.lizhenkeji.mimiplanet",
+   "rating_count": 1863,
+   "avg_rating": 4.36608,
+   "genres": [
+    "社交",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 女友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 女友,oc",
+   "hits": [
+    "女友",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1518924323",
+   "name": "戏鲸 - 配音交友爱Pia戏",
+   "store": "appstore_cn",
+   "developer": "Beijing JiuYaoYao Tech CO.,LTD",
+   "bundleId": "com.piaxiya.app",
+   "rating_count": 1770,
+   "avg_rating": 4.65311,
+   "genres": [
+    "社交",
+    "音乐"
+   ],
+   "keywords": [
+    "语C",
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,AI朋友,ai朋友,角色扮演",
+   "hits": [
+    "角色",
+    "AI朋友",
+    "ai朋友",
+    "角色扮演",
+    "语C",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1265035248",
+   "name": "Mingle2 Dating App, 聊天,约会,新朋友",
+   "store": "appstore_cn",
+   "developer": "NextC LLC",
+   "bundleId": "com.nextc.m2",
+   "rating_count": 1405,
+   "avg_rating": 4.64342,
+   "genres": [
+    "生活",
+    "社交"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 伴侣,聊天,AI朋友,ai朋友",
+   "hits": [
+    "伴侣",
+    "聊天",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6749259973",
+   "name": "走心漂流瓶极速版-1秒聊天交友恋爱树洞倾诉社交软件App",
+   "store": "appstore_cn",
+   "developer": "勇健 段",
+   "bundleId": "com.mydream.happychatfast",
+   "rating_count": 1088,
+   "avg_rating": 4.80147,
+   "genres": [
+    "社交",
+    "工具"
+   ],
+   "keywords": [
+    "情感陪伴",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感",
+    "树洞",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1166125955",
+   "name": "阿尔法蛋",
+   "store": "appstore_cn",
+   "developer": "Anhui Toycloud Technology Co., Ltd.",
+   "bundleId": "cn.orangelab.alphaegg",
+   "rating_count": 876,
+   "avg_rating": 3.74772,
+   "genres": [
+    "工具"
+   ],
+   "keywords": [
+    "陪伴机器人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: 人工智能 | 情感特征: 陪伴",
+   "hits": [
+    "陪伴"
+   ],
+   "ai_hits": [
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6642685866",
+   "name": "半月湾",
+   "store": "appstore_cn",
+   "developer": "North Mobile Limited",
+   "bundleId": "com.withyou.banyuewan",
+   "rating_count": 624,
+   "avg_rating": 4.30609,
+   "genres": [
+    "健康健美",
+    "生活"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "陪伴机器人",
+    "AI 女友",
+    "AI 角色扮演"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,伴侣,女友,角色",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "女友",
+    "角色",
+    "情感",
+    "角色扮演"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6755435407",
+   "name": "DreamLove-角色互动剧情体验",
+   "store": "appstore_cn",
+   "developer": "土胜 谢",
+   "bundleId": "top.dlai.dreamlove",
+   "rating_count": 470,
+   "avg_rating": 4.33617,
+   "genres": [
+    "生活",
+    "工具"
+   ],
+   "keywords": [
+    "虚拟恋人",
+    "AI剧情"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 恋人,角色,聊天,心灵",
+   "hits": [
+    "恋人",
+    "角色",
+    "聊天",
+    "心灵",
+    "虚拟恋人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6748003935",
+   "name": "幽光-ai伴侣陪伴共同成长",
+   "store": "appstore_cn",
+   "developer": "Shenzhen Gaowei Xingchen Artificial Intelligence Co., Ltd",
+   "bundleId": "com.gaowei.aibanlv",
+   "rating_count": 298,
+   "avg_rating": 4.12416,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟男友",
+    "虚拟恋人",
+    "AI 男友",
+    "情感陪伴",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6743083761",
+   "name": "ChatSmart 完美中文版 智能AI对话引擎",
+   "store": "appstore_cn",
+   "developer": "叶 李",
+   "bundleId": "pro.chatsmartzhongwen.com",
+   "rating_count": 264,
+   "avg_rating": 4.75379,
+   "genres": [
+    "生活"
+   ],
+   "keywords": [
+    "AI对话"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 聊天,oc",
+   "hits": [
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6499210778",
+   "name": "Chat4o-官方中文版人工智能聊天机器人",
+   "store": "appstore_cn",
+   "developer": "桃 杜",
+   "bundleId": "com.chatsmart.pro",
+   "rating_count": 200,
+   "avg_rating": 4.655,
+   "genres": [
+    "工具"
+   ],
+   "keywords": [
+    "AI聊天机器人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 聊天",
+   "hits": [
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6744356286",
+   "name": "点点专家 - AI心理陪伴与情绪倾诉",
+   "store": "appstore_cn",
+   "developer": "Beijing DotFortune Technology Co., Ltd.",
+   "bundleId": "com.dotfortune.dotagent",
+   "rating_count": 180,
+   "avg_rating": 4.87222,
+   "genres": [
+    "健康健美",
+    "生活"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,伴侣,倾诉,树洞",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "倾诉",
+    "树洞",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6822574853",
+   "name": "小耳 - Watch全天录音智能体（原饭耳App）",
+   "store": "appstore_cn",
+   "developer": "佳文 石",
+   "bundleId": "dev.fandao.fanear",
+   "rating_count": 138,
+   "avg_rating": 4.65217,
+   "genres": [
+    "生活",
+    "效率"
+   ],
+   "keywords": [
+    "智能体"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 聊天",
+   "hits": [
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体",
+    "大模型"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6692609366",
+   "name": "Janitor：互动故事",
+   "store": "appstore_cn",
+   "developer": "JanitorAI, INC",
+   "bundleId": "com.janitor.ai",
+   "rating_count": 129,
+   "avg_rating": 4.64341,
+   "genres": [
+    "图书",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 角色"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,聊天",
+   "hits": [
+    "角色",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6772165708",
+   "name": "良配",
+   "store": "appstore_cn",
+   "developer": "Shenzhen Liangpei Technology Co., Ltd",
+   "bundleId": "com.liangpei.app",
+   "rating_count": 108,
+   "avg_rating": 4.37037,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI伴侣"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 伴侣,聊天,oc",
+   "hits": [
+    "伴侣",
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  }
+ ],
+ "spares": [
+  {
+   "app_id": "ios6473696648",
+   "name": "talkmaker - 捡手机文学必备",
+   "store": "appstore_cn",
+   "developer": "Happyverse Tech Co., Ltd.",
+   "bundleId": "com.cikelink.talkmaker",
+   "rating_count": 80362,
+   "avg_rating": 4.86189,
+   "genres": [
+    "工具",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "AI恋人",
+    "AI对话"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 陪伴,恋人,角色,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "角色",
+    "聊天",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1628533855",
+   "name": "临界｜OC二次元画师同伴都在这里",
+   "store": "appstore_cn",
+   "developer": "Shanghai BiYouHuiXiang Intelligence Technology Co., Ltd",
+   "bundleId": "tech.echoing.congress",
+   "rating_count": 54847,
+   "avg_rating": 4.71397,
+   "genres": [
+    "商务",
+    "社交"
+   ],
+   "keywords": [
+    "语C",
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,语C,oc",
+   "hits": [
+    "角色",
+    "语C",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6547850715",
+   "name": "聚合AI-全球模型,人工智能助手",
+   "store": "appstore_cn",
+   "developer": "宇洋 彭",
+   "bundleId": "com.fyai.lyang",
+   "rating_count": 50047,
+   "avg_rating": 4.84591,
+   "genres": [
+    "参考资料"
+   ],
+   "keywords": [
+    "AI聊天机器人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 聊天,oc",
+   "hits": [
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6451192158",
+   "name": "陌爱同城聊骚-午夜品质成人语爱交流社区",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Xinshu Technology Co., Ltd.",
+   "bundleId": "com.ronglian.chitchat",
+   "rating_count": 27455,
+   "avg_rating": 4.8586,
+   "genres": [
+    "社交",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪聊"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 聊天,倾诉,情感,陪聊",
+   "hits": [
+    "聊天",
+    "倾诉",
+    "情感",
+    "陪聊",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6446168502",
+   "name": "寻梦漂流瓶-树洞倾诉聊天社交软件",
+   "store": "appstore_cn",
+   "developer": "壮壮 孙",
+   "bundleId": "tech.chuangmeng.bottle",
+   "rating_count": 22995,
+   "avg_rating": 4.87528,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "树洞",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,树洞",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "树洞",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6744099992",
+   "name": "勇者联盟",
+   "store": "appstore_cn",
+   "developer": "Guangzhou Aiyou Network technology Co.,ltd",
+   "bundleId": "com.yzlm.game",
+   "rating_count": 20021,
+   "avg_rating": 4.90255,
+   "genres": [
+    "游戏",
+    "冒险",
+    "角色扮演"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,角色扮演",
+   "hits": [
+    "角色",
+    "角色扮演"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1034388318",
+   "name": "美册视频制作-用AI生成视频",
+   "store": "appstore_cn",
+   "developer": "Hangzhou YOUPIN Technology Co., Ltd",
+   "bundleId": "com.iMMcque.VCore",
+   "rating_count": 15978,
+   "avg_rating": 4.60458,
+   "genres": [
+    "摄影与录像",
+    "图形与设计"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,AI朋友,ai朋友",
+   "hits": [
+    "角色",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1631169735",
+   "name": "心光 - AI 生活记录伴侣",
+   "store": "appstore_cn",
+   "developer": "LIGHT WITHIN LIFE PTE. LTD.",
+   "bundleId": "me.legolas.MoodLightNLP",
+   "rating_count": 12743,
+   "avg_rating": 4.82681,
+   "genres": [
+    "生活",
+    "效率"
+   ],
+   "keywords": [
+    "AI伴侣",
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,伴侣,情感,AI朋友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "情感",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6473223364",
+   "name": "独响—你的AI朋友圈",
+   "store": "appstore_cn",
+   "developer": "Beijing Burst Fruit Technology Co., Ltd",
+   "bundleId": "com.niucodata.duxiang",
+   "rating_count": 11810,
+   "avg_rating": 4.78585,
+   "genres": [
+    "娱乐",
+    "社交"
+   ],
+   "keywords": [
+    "AI 角色",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI虚拟人",
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,角色,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "角色",
+    "聊天",
+    "树洞",
+    "虚拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios1168836057",
+   "name": "咚漫漫画-漫画人都爱的漫画之家",
+   "store": "appstore_cn",
+   "developer": "Dongman Entertainment Corporation",
+   "bundleId": "com.naver.linewebtoon.cn",
+   "rating_count": 10514,
+   "avg_rating": 3.62089,
+   "genres": [
+    "图书"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 男友,oc",
+   "hits": [
+    "男友",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "mid"
+  },
+  {
+   "app_id": "ios6446091132",
+   "name": "AI角色扮演 - 跟虚拟好友一起聊天对话",
+   "store": "appstore_cn",
+   "developer": "远兰 谢",
+   "bundleId": "com.mobile.fortune.lovelove",
+   "rating_count": 6996,
+   "avg_rating": 4.53788,
+   "genres": [
+    "社交",
+    "生活"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "AI 角色",
+    "AI 陪聊",
+    "AI 角色扮演",
+    "AI角色聊天",
+    "AI对话",
+    "智能体",
+    "AI虚拟人",
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 角色,聊天,虚拟人,拟人",
+   "hits": [
+    "角色",
+    "聊天",
+    "虚拟人",
+    "拟人",
+    "陪聊",
+    "AI朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6467222013",
+   "name": "必拍 - AI帮你一键制作，热门照片视频随心做",
+   "store": "appstore_cn",
+   "developer": "X-JOY HK LIMITED",
+   "bundleId": "com.visual.beauty.camera.astore",
+   "rating_count": 6616,
+   "avg_rating": 4.56242,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6755588456",
+   "name": "Lovin-开启与虚拟角色的生活日常",
+   "store": "appstore_cn",
+   "developer": "Chongqing Calendar Tech. Co. Ltd",
+   "bundleId": "com.youloft.lovinai",
+   "rating_count": 6495,
+   "avg_rating": 4.77552,
+   "genres": [
+    "工具"
+   ],
+   "keywords": [
+    "虚拟男友",
+    "AI 角色",
+    "AI 男友",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "角色",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6449758160",
+   "name": "Chat Genius-中文版 4.0 AI人工智能助手",
+   "store": "appstore_cn",
+   "developer": "Xiamen Yuque Technology Co., Ltd",
+   "bundleId": "com.aichat.genius",
+   "rating_count": 5932,
+   "avg_rating": 4.89953,
+   "genres": [
+    "效率"
+   ],
+   "keywords": [
+    "聊天机器人",
+    "AI聊天机器人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 陪伴,角色,聊天,oc",
+   "hits": [
+    "陪伴",
+    "角色",
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6444930101",
+   "name": "天姬变-角色扮演挂机异次元手游",
+   "store": "appstore_cn",
+   "developer": "Guangzhou 4399 Information Technology Co., Limited",
+   "bundleId": "ios.tjb.43game",
+   "rating_count": 5692,
+   "avg_rating": 4.85154,
+   "genres": [
+    "游戏",
+    "角色扮演",
+    "动作"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,角色扮演",
+   "hits": [
+    "角色",
+    "角色扮演"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1413592422",
+   "name": "天天朋友圈-早安晚安文案语录图片大全",
+   "store": "appstore_cn",
+   "developer": "Guangzhou YouQu Technology Co., Limited",
+   "bundleId": "SYT.Tiantian",
+   "rating_count": 5415,
+   "avg_rating": 4.8506,
+   "genres": [
+    "工具",
+    "社交"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 情感,AI朋友,ai朋友",
+   "hits": [
+    "情感",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6476404447",
+   "name": "纸条星球-聊天交友倾诉",
+   "store": "appstore_cn",
+   "developer": "Singularityfold Technology Co., Ltd.",
+   "bundleId": "uni.UNI31557AC",
+   "rating_count": 5298,
+   "avg_rating": 4.43639,
+   "genres": [
+    "社交",
+    "娱乐"
+   ],
+   "keywords": [
+    "树洞",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,树洞",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "树洞",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1664036357",
+   "name": "他TA星球 - 语音连接的温暖宇宙",
+   "store": "appstore_cn",
+   "developer": "Hainan Xinhe Network Technology Company Limited",
+   "bundleId": "com.xinhe.tataxingqiu2",
+   "rating_count": 4963,
+   "avg_rating": 4.50574,
+   "genres": [
+    "娱乐",
+    "音乐"
+   ],
+   "keywords": [
+    "语C"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 语C",
+   "hits": [
+    "语C"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios595277934",
+   "name": "微医-互联网医院",
+   "store": "appstore_cn",
+   "developer": "Hangzhou We Doctor Health Technology Co., Ltd.",
+   "bundleId": "com.lvxian.guahao",
+   "rating_count": 4324,
+   "avg_rating": 3.33372,
+   "genres": [
+    "医疗",
+    "健康健美"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 心理",
+   "hits": [
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1479838708",
+   "name": "撩爱-文撩、语撩、视频撩对象",
+   "store": "appstore_cn",
+   "developer": "Shaanxi Yuanjing Adventure Network Technology Co., Ltd.",
+   "bundleId": "com.appointment.yuewan",
+   "rating_count": 4268,
+   "avg_rating": 4.74813,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,情感,心灵",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "情感",
+    "心灵",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6670458132",
+   "name": "麦趣视频聊天—同城视频交友探聊欢趣单身社交软件",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Yuliao Network Technology Co., Ltd.",
+   "bundleId": "riteng.out.kena",
+   "rating_count": 3514,
+   "avg_rating": 4.47039,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "情感陪伴",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感",
+    "树洞",
+    "心灵"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6739352840",
+   "name": "白熊虚拟陪伴社交软件",
+   "store": "appstore_cn",
+   "developer": "Ningbo White Bear Technology Co., Ltd.",
+   "bundleId": "com.bear.calendar",
+   "rating_count": 3146,
+   "avg_rating": 4.59981,
+   "genres": [
+    "工具",
+    "生活"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "虚拟男友",
+    "AI虚拟恋人",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,男友,角色",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "角色",
+    "聊天",
+    "倾诉"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1596735106",
+   "name": "Hobby-AI我的另一半",
+   "store": "appstore_cn",
+   "developer": "Shanghai Weifeng Technology Co., Ltd.",
+   "bundleId": "com.weifeng.hobby",
+   "rating_count": 3141,
+   "avg_rating": 3.71856,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "虚拟男友",
+    "AI 角色",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI 女友",
+    "AI 男友",
+    "AI 角色扮演",
+    "聊天机器人",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI剧情",
+    "AI对话",
+    "智能体",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1570979185",
+   "name": "情侣性爱游戏-情侣游戏-情侣必备-性爱游戏-成人",
+   "store": "appstore_cn",
+   "developer": "DEV12BR SISTEMAS E APLICATIVOS LTDA",
+   "bundleId": "com.dev12br.desafios-picantes",
+   "rating_count": 2807,
+   "avg_rating": 4.50232,
+   "genres": [
+    "娱乐",
+    "生活"
+   ],
+   "keywords": [
+    "AI伴侣"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 伴侣,角色,角色扮演",
+   "hits": [
+    "伴侣",
+    "角色",
+    "角色扮演"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6476798732",
+   "name": "模拟女友-模拟恋爱互动聊天",
+   "store": "appstore_cn",
+   "developer": "邦兰 伍",
+   "bundleId": "com.huanxiangai.pro",
+   "rating_count": 2769,
+   "avg_rating": 4.59047,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "虚拟女友",
+    "虚拟恋人",
+    "AI 女友",
+    "聊天机器人",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI聊天机器人",
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 恋人,女友,角色,聊天",
+   "hits": [
+    "恋人",
+    "女友",
+    "角色",
+    "聊天",
+    "情感",
+    "虚拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1481741426",
+   "name": "像素男友",
+   "store": "appstore_cn",
+   "developer": "Pujia8 Limited",
+   "bundleId": "com.pujiadev.imakihiroko",
+   "rating_count": 2386,
+   "avg_rating": 4.68022,
+   "genres": [
+    "游戏",
+    "益智问答",
+    "字谜"
+   ],
+   "keywords": [
+    "AI 男友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 男友,角色",
+   "hits": [
+    "男友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6760285056",
+   "name": "Moodly",
+   "store": "appstore_cn",
+   "developer": "然 张",
+   "bundleId": "com.bubbly.ios",
+   "rating_count": 2231,
+   "avg_rating": 4.47288,
+   "genres": [
+    "社交",
+    "娱乐"
+   ],
+   "keywords": [
+    "陪伴机器人",
+    "聊天机器人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,oc",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6479361868",
+   "name": "苏诺 - AI音乐 中文极速版",
+   "store": "appstore_cn",
+   "developer": "Pingjiang County Yuanno Network Technology Co., Ltd",
+   "bundleId": "com.suno.pro",
+   "rating_count": 2154,
+   "avg_rating": 4.58216,
+   "genres": [
+    "音乐",
+    "生活"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 虚拟人,拟人,oc",
+   "hits": [
+    "虚拟人",
+    "拟人",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6797777600",
+   "name": "WeMate-AI聊天陪伴与虚拟恋人",
+   "store": "appstore_cn",
+   "developer": "Wuhan DaYou Network Technology Co.,Ltd",
+   "bundleId": "com.ai42.wemate",
+   "rating_count": 2149,
+   "avg_rating": 4.86923,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "虚拟男友",
+    "AI 角色",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI 男友",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI剧情",
+    "AI虚拟人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,男友,女友",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "女友",
+    "角色",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6498994433",
+   "name": "视频特效大师-AI视频带货视频AI绘画数字人",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Xinnian Berry Good Technology Co., Ltd",
+   "bundleId": "com.texiaodashi.cn",
+   "rating_count": 2148,
+   "avg_rating": 4.5675,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,数字人 | 情感特征: 聊天,AI朋友,ai朋友,oc",
+   "hits": [
+    "聊天",
+    "AI朋友",
+    "ai朋友",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "数字人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1593346727",
+   "name": "秘密花园-情感倾诉心理咨询",
+   "store": "appstore_cn",
+   "developer": "Wuhan YiQiTiaoDong Technology Co., Ltd.",
+   "bundleId": "com.adance.milsay",
+   "rating_count": 2136,
+   "avg_rating": 4.84036,
+   "genres": [
+    "生活",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 倾诉,情感,树洞,心理",
+   "hits": [
+    "倾诉",
+    "情感",
+    "树洞",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6756479943",
+   "name": "Sweete-你的AI心动陪伴",
+   "store": "appstore_cn",
+   "developer": "沃松 林",
+   "bundleId": "com.nx.HamsterBot",
+   "rating_count": 2094,
+   "avg_rating": 4.11843,
+   "genres": [
+    "生活"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI 男友",
+    "AI 角色扮演",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,男友,角色",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "角色",
+    "聊天",
+    "陪聊"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6740112695",
+   "name": "萌糖视频聊天交友--同城探陌视频聊天交友真人社交软件",
+   "store": "appstore_cn",
+   "developer": "阳阳 李",
+   "bundleId": "com.yiliaocanyou.YLCYTongyanApp",
+   "rating_count": 2077,
+   "avg_rating": 4.5142,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感",
+    "心灵",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6473902336",
+   "name": "模拟女友-AI角色扮演恋爱互动虚拟聊天",
+   "store": "appstore_cn",
+   "developer": "爽 熊",
+   "bundleId": "com.xindonglianai.pro",
+   "rating_count": 1974,
+   "avg_rating": 4.65754,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "虚拟女友",
+    "AI 角色",
+    "AI 陪聊",
+    "AI 女友",
+    "AI 角色扮演",
+    "聊天机器人",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI剧情",
+    "AI聊天机器人",
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 恋人,女友,角色,聊天",
+   "hits": [
+    "恋人",
+    "女友",
+    "角色",
+    "聊天",
+    "情感",
+    "虚拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6471257710",
+   "name": "Ai绘画 - AI绘图头像壁纸二次元动漫",
+   "store": "appstore_cn",
+   "developer": "琴慧 冯",
+   "bundleId": "com.abby.sketch",
+   "rating_count": 1924,
+   "avg_rating": 4.73752,
+   "genres": [
+    "图形与设计"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6448901431",
+   "name": "心屿 - 专属情感陪伴AI & 虚拟恋人",
+   "store": "appstore_cn",
+   "developer": "玥莹 王",
+   "bundleId": "com.script.model",
+   "rating_count": 1861,
+   "avg_rating": 4.02579,
+   "genres": [
+    "工具"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟恋人",
+    "AI 女友",
+    "AI 男友",
+    "情感陪伴",
+    "AI 角色扮演",
+    "AI虚拟恋人",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6443469966",
+   "name": "约一起-同城约伴配对微爱聊天交流成人互助拼游旅行软件平台",
+   "store": "appstore_cn",
+   "developer": "Panzhihua Lanmeng Network Information Technology Co., Ltd.",
+   "bundleId": "com.ywan.ydy",
+   "rating_count": 1842,
+   "avg_rating": 4.61672,
+   "genres": [
+    "旅游"
+   ],
+   "keywords": [
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天",
+   "hits": [
+    "陪伴",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6446920806",
+   "name": "讯飞晓医-科大讯飞旗下AI健康管家",
+   "store": "appstore_cn",
+   "developer": "Beijing Xunfei Xiao Medical Technology Co., Ltd.",
+   "bundleId": "com.iflytek.medical.chatdr",
+   "rating_count": 1780,
+   "avg_rating": 4.8736,
+   "genres": [
+    "医疗"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,大模型 | 情感特征: 心理",
+   "hits": [
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "大模型"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6538721944",
+   "name": "AI创剪：AI数字人视频&口播带货&分身克隆人&万能切片工具",
+   "store": "appstore_cn",
+   "developer": "Sobbei Co.Ltd",
+   "bundleId": "com.sobbei.digitalman",
+   "rating_count": 1686,
+   "avg_rating": 4.73665,
+   "genres": [
+    "图形与设计",
+    "摄影与录像"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 虚拟人,拟人,oc",
+   "hits": [
+    "虚拟人",
+    "拟人",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人",
+    "数字人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6479739255",
+   "name": "ChatGo Pro - 官方正版中文版AI聊天机器人",
+   "store": "appstore_cn",
+   "developer": "Meixuan Xiao",
+   "bundleId": "com.chatgo.pro",
+   "rating_count": 1585,
+   "avg_rating": 4.75962,
+   "genres": [
+    "效率",
+    "工具"
+   ],
+   "keywords": [
+    "聊天机器人",
+    "AI聊天机器人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 聊天,情感",
+   "hits": [
+    "聊天",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6447109885",
+   "name": "Moss AI - 中文版AI人工智能聊天文案创作机器人",
+   "store": "appstore_cn",
+   "developer": "远兰 谢",
+   "bundleId": "com.mobile.moss.lovelove",
+   "rating_count": 1477,
+   "avg_rating": 4.64049,
+   "genres": [
+    "效率",
+    "教育"
+   ],
+   "keywords": [
+    "陪伴机器人",
+    "AI 陪聊",
+    "AI聊天机器人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 陪伴,角色,聊天,陪聊",
+   "hits": [
+    "陪伴",
+    "角色",
+    "聊天",
+    "陪聊",
+    "角色扮演"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6740894433",
+   "name": "心语恋爱键盘-AI高情商聊天回复神器上下文分析",
+   "store": "appstore_cn",
+   "developer": "Beijing Yuanchen Zhongjia Technology Co., Ltd.",
+   "bundleId": "com.jxbz.keybordspeakerforlove",
+   "rating_count": 1458,
+   "avg_rating": 4.62209,
+   "genres": [
+    "工具"
+   ],
+   "keywords": [
+    "AI虚拟恋人",
+    "AI对话"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,大模型 | 情感特征: 恋人,聊天,情感,虚拟恋人",
+   "hits": [
+    "恋人",
+    "聊天",
+    "情感",
+    "虚拟恋人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "大模型"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6503932455",
+   "name": "AI试穿-买衣服穿搭必备神器,虚拟穿搭穿衣助手",
+   "store": "appstore_cn",
+   "developer": "Chengdu Yuyue Tansuo Technology Co., Ltd.",
+   "bundleId": "com.tanyue.tryon",
+   "rating_count": 1351,
+   "avg_rating": 4.70465,
+   "genres": [
+    "工具",
+    "生活"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 虚拟人,拟人",
+   "hits": [
+    "虚拟人",
+    "拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6469440978",
+   "name": "人工女友-虚拟AI恋人角色扮演AI聊天恋爱",
+   "store": "appstore_cn",
+   "developer": "爽 熊",
+   "bundleId": "com.aigirl.pro",
+   "rating_count": 1327,
+   "avg_rating": 4.59683,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "虚拟女友",
+    "AI 角色",
+    "虚拟恋人",
+    "AI 女友",
+    "AI 角色扮演",
+    "聊天机器人",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI聊天机器人",
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 恋人,女友,角色,聊天",
+   "hits": [
+    "恋人",
+    "女友",
+    "角色",
+    "聊天",
+    "虚拟人",
+    "拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6764071849",
+   "name": "梦信",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Here Companion Information Consulting Co., Ltd",
+   "bundleId": "com.reallywantlove.miniphone",
+   "rating_count": 1109,
+   "avg_rating": 4.56177,
+   "genres": [
+    "生活",
+    "娱乐"
+   ],
+   "keywords": [
+    "虚拟男友",
+    "AI 男友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 男友,角色,虚拟男友,oc",
+   "hits": [
+    "男友",
+    "角色",
+    "虚拟男友",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios866945218",
+   "name": "爱养成2",
+   "store": "appstore_cn",
+   "developer": "CatCap Studio",
+   "bundleId": "info.peterding.ayc2",
+   "rating_count": 1071,
+   "avg_rating": 3.93464,
+   "genres": [
+    "游戏",
+    "模拟",
+    "角色扮演",
+    "娱乐"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色",
+   "hits": [
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6743755589",
+   "name": "芋泥Neko - 虚拟Ai恋人交友",
+   "store": "appstore_cn",
+   "developer": "Shenzhen Yunni Technology Co., Ltd.",
+   "bundleId": "fun.ai-uni.oc",
+   "rating_count": 1055,
+   "avg_rating": 4.48719,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "AI 角色",
+    "虚拟恋人",
+    "情感陪伴",
+    "AI 角色扮演",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI角色聊天",
+    "AI对话",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,角色,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "角色",
+    "聊天",
+    "情感",
+    "虚拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6790736316",
+   "name": "鲸岛AI - 心动陪伴",
+   "store": "appstore_cn",
+   "developer": "静缘 李",
+   "bundleId": "cn.weixingai.jd",
+   "rating_count": 1052,
+   "avg_rating": 4.4249,
+   "genres": [
+    "生活",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "AI 角色",
+    "陪伴机器人",
+    "AI 女友",
+    "情感陪伴",
+    "AI 角色扮演",
+    "聊天机器人",
+    "AI恋人",
+    "AI角色聊天",
+    "AI聊天机器人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,女友,角色",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "女友",
+    "角色",
+    "聊天",
+    "倾诉"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6612022146",
+   "name": "破次元恋人-网易旗下超心动AI聊天",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Yaolu Technology Co., Ltd",
+   "bundleId": "com.neteasehzyq.virtualcharacter",
+   "rating_count": 993,
+   "avg_rating": 3.26485,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "虚拟男友",
+    "虚拟恋人",
+    "AI 男友",
+    "情感陪伴",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI虚拟人",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,恋人,男友,角色",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "角色",
+    "聊天",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6760276833",
+   "name": "星语岛 - AI恋爱互动剧情",
+   "store": "appstore_cn",
+   "developer": "杰 欧",
+   "bundleId": "com.startcat.plotapp",
+   "rating_count": 768,
+   "avg_rating": 4.48568,
+   "genres": [
+    "生活",
+    "工具"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "AI 角色",
+    "AI恋人",
+    "AI剧情"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,角色,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "角色",
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6504284395",
+   "name": "甜心伴侣-签收你的专属AI女友",
+   "store": "appstore_cn",
+   "developer": "梦梦 赵",
+   "bundleId": "com.xuniliaotiantalk.pro",
+   "rating_count": 678,
+   "avg_rating": 4.49705,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 女友",
+    "AI伴侣"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 伴侣,女友,角色,聊天",
+   "hits": [
+    "伴侣",
+    "女友",
+    "角色",
+    "聊天",
+    "情感",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6752884601",
+   "name": "无限谷",
+   "store": "appstore_cn",
+   "developer": "Shanghai Lumier Network Technology Co., Ltd.",
+   "bundleId": "com.infinityvalley.iva",
+   "rating_count": 657,
+   "avg_rating": 4.38204,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "虚拟恋人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,聊天,倾诉",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "聊天",
+    "倾诉",
+    "情感",
+    "虚拟恋人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6738300386",
+   "name": "JoyAI-京东旗下能办事的AI分身",
+   "store": "appstore_cn",
+   "developer": "Suqian Banxin Intelligent Technology Co., Ltd",
+   "bundleId": "com.suhulei.Ta",
+   "rating_count": 623,
+   "avg_rating": 4.00803,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪聊",
+    "AI 女友",
+    "情感陪伴",
+    "AI 角色扮演",
+    "AI虚拟恋人",
+    "智能体",
+    "AI朋友",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: 陪伴,恋人,女友,角色",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "女友",
+    "角色",
+    "聊天",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6744915136",
+   "name": "悄悄话 - 和陌生的Ta倾述心声",
+   "store": "appstore_cn",
+   "developer": "Beijing Boya Xinghuan Information Technology Co.,Ltd",
+   "bundleId": "com.boya.whisper",
+   "rating_count": 570,
+   "avg_rating": 4.49123,
+   "genres": [
+    "娱乐",
+    "社交"
+   ],
+   "keywords": [
+    "AI剧情"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 倾诉",
+   "hits": [
+    "倾诉"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1621052410",
+   "name": "觅觅-在线视频聊天陪伴",
+   "store": "appstore_cn",
+   "developer": "Shenzhen Fanmo Network Technology Co., Ltd.",
+   "bundleId": "com.bk.xiaoyutang",
+   "rating_count": 509,
+   "avg_rating": 4.39096,
+   "genres": [
+    "生活",
+    "社交"
+   ],
+   "keywords": [
+    "情感陪伴",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6775772194",
+   "name": "星朋友-AI恋人虚拟伴侣语音聊天软件",
+   "store": "appstore_cn",
+   "developer": "Beijing Huiling Zhijia Technology Co., Ltd.",
+   "bundleId": "com.iflytek.starfriend",
+   "rating_count": 470,
+   "avg_rating": 4.8617,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "虚拟女友",
+    "AI 陪聊",
+    "虚拟恋人",
+    "AI 女友",
+    "AI 男友",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人",
+    "AI剧情",
+    "AI虚拟人",
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6470621872",
+   "name": "深壤",
+   "store": "appstore_cn",
+   "developer": "Shanghai Wangyi Technology Co., Ltd",
+   "bundleId": "com.wangyikeji.pillow.pro",
+   "rating_count": 441,
+   "avg_rating": 4.79138,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "虚拟女友",
+    "AI 女友",
+    "情感陪伴"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 陪伴,女友,角色,聊天",
+   "hits": [
+    "陪伴",
+    "女友",
+    "角色",
+    "聊天",
+    "情感",
+    "虚拟女友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6763968628",
+   "name": "Shine 拾光-步入AI虚拟大世界",
+   "store": "appstore_cn",
+   "developer": "稳 蒋",
+   "bundleId": "com.xinghe.shine",
+   "rating_count": 362,
+   "avg_rating": 4.3895,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 聊天",
+    "AI 角色扮演",
+    "AI角色聊天",
+    "AI剧情",
+    "AI虚拟人",
+    "AI朋友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 角色,聊天,虚拟人,拟人",
+   "hits": [
+    "角色",
+    "聊天",
+    "虚拟人",
+    "拟人",
+    "AI朋友",
+    "ai朋友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1641245598",
+   "name": "岸涌-心理咨询情感婚姻倾诉睡眠健康",
+   "store": "appstore_cn",
+   "developer": "Shenzhen anyong Technology Co., Ltd",
+   "bundleId": "com.szanyongkeji.www",
+   "rating_count": 333,
+   "avg_rating": 4.56757,
+   "genres": [
+    "健康健美"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 倾诉,情感,心理",
+   "hits": [
+    "倾诉",
+    "情感",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6466130917",
+   "name": "心境奇旅-AI情绪管理与焦虑缓解",
+   "store": "appstore_cn",
+   "developer": "Beijing Xinjingqilv Technology Co., Ltd.",
+   "bundleId": "com.xjql.iquokka",
+   "rating_count": 318,
+   "avg_rating": 4.94969,
+   "genres": [
+    "健康健美",
+    "生活"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,心理",
+   "hits": [
+    "陪伴",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1297169424",
+   "name": "懂心 - 消灭不开心",
+   "store": "appstore_cn",
+   "developer": "Haifeng Hong",
+   "bundleId": "com.dongxintv.dongni",
+   "rating_count": 293,
+   "avg_rating": 4.99659,
+   "genres": [
+    "社交",
+    "生活"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,角色,心理,oc",
+   "hits": [
+    "陪伴",
+    "角色",
+    "心理",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6755030867",
+   "name": "多朋 - AI专注搭子",
+   "store": "appstore_cn",
+   "developer": "Mejoul",
+   "bundleId": "mejoul.Doppel",
+   "rating_count": 289,
+   "avg_rating": 4.70934,
+   "genres": [
+    "效率"
+   ],
+   "keywords": [
+    "情感陪伴"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,情感,心理",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "情感",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6758300285",
+   "name": "Bubbly - lovemo AI 对话",
+   "store": "appstore_cn",
+   "developer": "Shanghai Jiyou Information Technology Service Center",
+   "bundleId": "io.iftech.bubbly",
+   "rating_count": 270,
+   "avg_rating": 3.38889,
+   "genres": [
+    "娱乐",
+    "生活"
+   ],
+   "keywords": [
+    "AI对话"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,角色,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "角色",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6464343545",
+   "name": "我的伴伴",
+   "store": "appstore_cn",
+   "developer": "BeiJing hongduoduo Technology Co., Ltd.",
+   "bundleId": "com.hdd.banban.ios",
+   "rating_count": 261,
+   "avg_rating": 4.48658,
+   "genres": [
+    "社交",
+    "娱乐"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "虚拟男友",
+    "虚拟女友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,伴侣,男友,女友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "男友",
+    "女友",
+    "聊天",
+    "倾诉"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6738695904",
+   "name": "LuluCare: AI心理咨询|情绪树洞",
+   "store": "appstore_cn",
+   "developer": "Shanghai Fluffy Cat Technology Co., Ltd.",
+   "bundleId": "com.fluffycat.lulu",
+   "rating_count": 226,
+   "avg_rating": 4.72566,
+   "genres": [
+    "健康健美",
+    "生活"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,树洞,心理",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "树洞",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6680175984",
+   "name": "Moor AI-情绪伙伴|情感分析|焦虑缓解|压力舒缓",
+   "store": "appstore_cn",
+   "developer": "Lighteryou Technology Ltd.",
+   "bundleId": "com.qzlighter.lighteryou.ai",
+   "rating_count": 213,
+   "avg_rating": 4.3662,
+   "genres": [
+    "生活",
+    "健康健美"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1658499572",
+   "name": "AI绘画大师 -二次元漫画一键生成",
+   "store": "appstore_cn",
+   "developer": "清兰 林",
+   "bundleId": "com.AIPainting",
+   "rating_count": 206,
+   "avg_rating": 3.83495,
+   "genres": [
+    "生活"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 角色,oc",
+   "hits": [
+    "角色",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6572292865",
+   "name": "热辣女友-AI女友成人恋爱模拟",
+   "store": "appstore_cn",
+   "developer": "梦梦 赵",
+   "bundleId": "com.xuniliaotiantalkjapan.pro",
+   "rating_count": 192,
+   "avg_rating": 4.50521,
+   "genres": [
+    "工具"
+   ],
+   "keywords": [
+    "虚拟女友",
+    "AI 女友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 恋人,女友,角色,聊天",
+   "hits": [
+    "恋人",
+    "女友",
+    "角色",
+    "聊天",
+    "情感",
+    "虚拟女友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6755990068",
+   "name": "MeetAda - 你的 AI 心理伙伴",
+   "store": "appstore_cn",
+   "developer": "Shenzhen Jinqi Technology Co., Ltd.",
+   "bundleId": "cn.jinqi.ada",
+   "rating_count": 188,
+   "avg_rating": 4.86702,
+   "genres": [
+    "健康健美",
+    "生活"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,倾诉,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "倾诉",
+    "情感",
+    "心灵",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6467184991",
+   "name": "Agent-AI智能体",
+   "store": "appstore_cn",
+   "developer": "静 刘",
+   "bundleId": "AiGongWen.Xue.BaseProductWK",
+   "rating_count": 182,
+   "avg_rating": 4.70878,
+   "genres": [
+    "生活"
+   ],
+   "keywords": [
+    "智能体"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6752347247",
+   "name": "星宠ai",
+   "store": "appstore_cn",
+   "developer": "Shijiazhuang Jinghe Information Technology Co., Ltd",
+   "bundleId": "cn.unrealchat.chatApp",
+   "rating_count": 177,
+   "avg_rating": 3.39548,
+   "genres": [
+    "娱乐",
+    "社交"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "AI 聊天",
+    "虚拟男友",
+    "陪伴机器人",
+    "AI 男友",
+    "AI恋人",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,男友,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "男友",
+    "聊天",
+    "情感",
+    "虚拟男友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1531304510",
+   "name": "YES语音-和对的人在一起",
+   "store": "appstore_cn",
+   "developer": "Guangzhou Suishouwan Network Technology Co.,LTD.",
+   "bundleId": "com.globalmichat.cmapp",
+   "rating_count": 171,
+   "avg_rating": 3.59649,
+   "genres": [
+    "社交",
+    "生活"
+   ],
+   "keywords": [
+    "AI 陪伴",
+    "虚拟恋人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,虚拟恋人,oc",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "虚拟恋人",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6748302258",
+   "name": "甜豆 - 超甜的AI女友",
+   "store": "appstore_cn",
+   "developer": "艳 江",
+   "bundleId": "pro.tiandounvyou.com",
+   "rating_count": 171,
+   "avg_rating": 4.18129,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "虚拟女友",
+    "AI 女友",
+    "AI伴侣",
+    "AI恋人",
+    "AI虚拟恋人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 陪伴,伴侣,恋人,女友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "女友",
+    "角色",
+    "聊天"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能",
+    "数字人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6450456440",
+   "name": "妙绘AI-绘画头像变脸LOGO二次元证件照写真相机",
+   "store": "appstore_cn",
+   "developer": "Beijing Cuilu Business Services Co., Ltd.",
+   "bundleId": "com.picai.app",
+   "rating_count": 165,
+   "avg_rating": 4.65455,
+   "genres": [
+    "图形与设计"
+   ],
+   "keywords": [
+    "二次元AI"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6447745205",
+   "name": "日理万姬",
+   "store": "appstore_cn",
+   "developer": "圣搏 刘",
+   "bundleId": "com.zszh.zhushen",
+   "rating_count": 137,
+   "avg_rating": 1.70803,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "虚拟女友"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 女友,虚拟女友",
+   "hits": [
+    "女友",
+    "虚拟女友"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1582465740",
+   "name": "条语: 语音社交 | 声音克隆 - AI分身 - AI角色",
+   "store": "appstore_cn",
+   "developer": "俏 史",
+   "bundleId": "tiaoyu.axisera.com",
+   "rating_count": 134,
+   "avg_rating": 3.91045,
+   "genres": [
+    "社交",
+    "工具"
+   ],
+   "keywords": [
+    "AI 角色"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,角色,聊天,oc",
+   "hits": [
+    "陪伴",
+    "角色",
+    "聊天",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6474222153",
+   "name": "言聊-真人一对一视频语音聊天交友陪伴软件",
+   "store": "appstore_cn",
+   "developer": "Hangzhou Shicao Network Technology Co., Ltd.",
+   "bundleId": "com.cn.SoundChat",
+   "rating_count": 133,
+   "avg_rating": 4.18797,
+   "genres": [
+    "娱乐"
+   ],
+   "keywords": [
+    "情感陪伴",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,聊天,情感",
+   "hits": [
+    "陪伴",
+    "聊天",
+    "情感"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6756461399",
+   "name": "甜甜圈-AI你所爱",
+   "store": "appstore_cn",
+   "developer": "Tianjin Xiaomo Paradigm Technology Co., Ltd.",
+   "bundleId": "com.immomo.ttqchat",
+   "rating_count": 127,
+   "avg_rating": 3.49606,
+   "genres": [
+    "社交",
+    "生活"
+   ],
+   "keywords": [
+    "陪伴机器人",
+    "AI 男友",
+    "语C"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "拟人",
+    "语C"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6475395587",
+   "name": "流利口语大师 - AI虚拟人英语口语学习私教",
+   "store": "appstore_cn",
+   "developer": "Guangzhou Brilliance Forever Information Technology Co.Ltd",
+   "bundleId": "com.sunnever.hello.forever",
+   "rating_count": 124,
+   "avg_rating": 4.56452,
+   "genres": [
+    "工具",
+    "教育"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,虚拟人 | 情感特征: 聊天,虚拟人,拟人",
+   "hits": [
+    "聊天",
+    "虚拟人",
+    "拟人"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6737899756",
+   "name": "二次元伴侣-AI陪伴，AI对话，智能恋人，虚拟聊天",
+   "store": "appstore_cn",
+   "developer": "立娜 武",
+   "bundleId": "com.CartoonPartner.cn",
+   "rating_count": 119,
+   "avg_rating": 3.42857,
+   "genres": [
+    "生活"
+   ],
+   "keywords": [
+    "虚拟女友",
+    "陪伴机器人",
+    "AI 陪聊",
+    "AI 男友",
+    "AI对话",
+    "AI陪伴聊天"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,伴侣,恋人,男友",
+   "hits": [
+    "陪伴",
+    "伴侣",
+    "恋人",
+    "男友",
+    "女友",
+    "角色"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6749532472",
+   "name": "Ai发型设计-你的掌上虚拟造型师",
+   "store": "appstore_cn",
+   "developer": "争 王",
+   "bundleId": "com.wangz.AiHairstyle",
+   "rating_count": 117,
+   "avg_rating": 4.4017,
+   "genres": [
+    "工具",
+    "生活"
+   ],
+   "keywords": [
+    "AI虚拟人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,人工智能 | 情感特征: 虚拟人,拟人,oc",
+   "hits": [
+    "虚拟人",
+    "拟人",
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "人工智能",
+    "虚拟人"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6755572690",
+   "name": "崽在",
+   "store": "appstore_cn",
+   "developer": "Ningbo Youjian Digital Intelligence Technology Co., Ltd.",
+   "bundleId": "io.dcloud.PhantomBox",
+   "rating_count": 107,
+   "avg_rating": 4.27102,
+   "genres": [
+    "社交"
+   ],
+   "keywords": [
+    "智能体"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai,智能体 | 情感特征: oc",
+   "hits": [
+    "oc"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai",
+    "智能体"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6762043580",
+   "name": "复活前任 - AI恋人,聊天记录生成前任",
+   "store": "appstore_cn",
+   "developer": "建祥 陈",
+   "bundleId": "com.fuhuo.reviveex",
+   "rating_count": 103,
+   "avg_rating": 4.54369,
+   "genres": [
+    "娱乐",
+    "工具"
+   ],
+   "keywords": [
+    "情感陪伴",
+    "AI恋人",
+    "AI虚拟恋人"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,恋人,角色,聊天",
+   "hits": [
+    "陪伴",
+    "恋人",
+    "角色",
+    "聊天",
+    "情感",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios1521783688",
+   "name": "海豚心理—心理测试情感咨询平台",
+   "store": "appstore_cn",
+   "developer": "AiMind Technology Co., Ltd.",
+   "bundleId": "xdinc.com.PsyDolphin",
+   "rating_count": 101,
+   "avg_rating": 4.0495,
+   "genres": [
+    "健康健美"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 陪伴,倾诉,情感,心理",
+   "hits": [
+    "陪伴",
+    "倾诉",
+    "情感",
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  },
+  {
+   "app_id": "ios6737982358",
+   "name": "Mirrorly | AI心理成长教练",
+   "store": "appstore_cn",
+   "developer": "Gemsouls Inc",
+   "bundleId": "com.mirrorlife.app",
+   "rating_count": 101,
+   "avg_rating": 4.89109,
+   "genres": [
+    "健康健美",
+    "教育"
+   ],
+   "keywords": [
+    "AI 心理咨询"
+   ],
+   "decision": "include",
+   "reason": "AI特征: AI,ai | 情感特征: 心理",
+   "hits": [
+    "心理"
+   ],
+   "ai_hits": [
+    "AI",
+    "ai"
+   ],
+   "exclude_hits": [],
+   "at": "2026-12-13T00:23:42+08:00",
+   "tier": "tail"
+  }
+ ]
+}

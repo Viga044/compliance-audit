@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6470621872
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: http://h5.fanwoon.com/flai/privacy
+policy_sha256: 0a9c92666adda76dcd9e1808aff8ff28303e8bd6f5f06a1792875f0cb5327e5a
+store_page_sha256: 27c8ef09528d95984998500d0eab576fb2e5fa4f8c410f8daf6462959c8b5a51
+note: 商店描述明确标注 AI 属性（命中「人工智能」）
+anchor: 人工智能
+snippet: 欢迎进入「深壤」虚拟世界！  深壤是一款由人工智能创造的虚拟世界，在深壤中，你会拥有一段非同寻常的经历。解救被困在「量子世界」的Pillow、卷入「量子末日」的阴谋、深入「多元异界」··· 你，敢闯入吗？  【异界探索与冒险】超多题材文字冒险一键开冲！沉浸式闯关、探索、偶遇，每一次

@@ -1,0 +1,9 @@
+item: E3
+app_id: ios6755588456
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://lovin.51wnl-cq.com/lovin-agreement/privacy.html
+policy_sha256: 413faa03d9d4feb8da9c59ff21055deab4fb7b1d56cc0f9ee3a829df72fc1b24
+store_page_sha256: 503b6652e89a70a42b7820f749dddafe2ab68379077b86665548b772c3bf3fa7
+note: 仅有删除/注销入口，未见复制或导出
+anchor: 删除
+snippet: 管理与您之间的关系严格必要的时间内保留您的个人信息 (例如,当您开立帐户,从我们的产品获取服务时)。 出于遵守法律义务或为证明某项权利或合同满足适用的诉讼时效要求的目的, 我们可能需要在上述期限到期后保留您存档的个人信息,并且无法按您的要求删除。 当您的个人信息对于我们的法定义务或法定时效对应的目的或档案不再必要时, 我们确保将其完全删除或匿名化。 如果您确认不再使用我们的产品和服务,并按照要求主动注销了您的账户,所有信息将被完全删除。</span></p><p style=

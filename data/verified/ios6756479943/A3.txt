@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6756479943
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: a81224d19feca6b11304f581b2887cf6c5af7ff165b9b2df2961d2be0b597cc2
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 你的专属 AI 搭子已上线！ 自定义理想角色，温柔、可爱全由你定。AI 秒懂你的小心思，陪你分享日常点滴，道早安说晚安，时刻在线守护。 沉浸式逼真对话，让每一次互动都充满亲密感，在轻声陪伴中收获愉悦与安心。 你的 AI 陪伴，永远在你身边。

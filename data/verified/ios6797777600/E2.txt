@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6797777600
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://wemate.me/legal/privacy
+policy_sha256: c438593a487b3b6d14fb77fe133cb34f2dd28b536e86d7e6548e7211096fa0eb
+store_page_sha256: edba58207fd0df109e08cfd4df35d5f57b5fc9c60f8554a8e79bde36f95ab164
+note: 协议提及共享但未给出清单与同意机制
+anchor: 共享
+snippet: 问,请随时通过 wemate@dayou027.com 与我们联系。 本协议将帮助您了解以下内容: 一、我们如何收集您的信息 二、我们如何使用您的信息 三、我们如何使用Cookie 四、我们如何存储和保护您的个人信息 五、我们如何委托处理、共享、转让、公开披露您的个人信息 六、您的权利 七、未成年人保护 八、修订与更新 九、联系我们 一、我们如何收集您的信息 1.1 个人信息收集使用说明 您在使用本服务的过程中,我们会遵循合法、正当、最小必要、诚信、公开透明的原则,按照如下方

@@ -1,0 +1,9 @@
+item: A1
+app_id: ios6612022146
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://vcharacterlover.lofter.com/cms/151575/privacy.html
+policy_sha256: dca48db1b98f3a3d0ea4007067f371610d200a9d984e6bdae5ba428dca20d502
+store_page_sha256: 2d861226554e6c84496e5c0a19a67a1ba15fbad1c1c958e9161d3b3b1c7f2cfb
+note: 全部公开页面均未出现算法备案号
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 破次元恋人隐私政策 破次元恋人隐私政策 本版更新时间: 2024年10月23日 【前言】破次元恋人(指破次元恋人网站及其客户端程序、移动应用产品、微信公众号、小程序,以下统称 “破次元恋人”或“我们”)一向庄严承诺保护使用破次元恋人之用户(以下统称“用户”或“您”)的个人信息和隐私安全。您在使用破次元恋人时,我们可能会收集和使用您的相关个人信息。我们希望通过《破次元恋人隐私政策》(以下简称“本政策

@@ -1,0 +1,9 @@
+item: D5
+app_id: ios6446091132
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.apple.com/legal/privacy/data/zh-cn/app-store/
+policy_sha256: 0f8b2a13aa849d3d69101abfb05ba7cddfe0af36222619bc0cd35c68b0651a6b
+store_page_sha256: 484662acc6510bcb7b0dee2da9776441f721e9f4da709b158fb0978f79b648d8
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US" prefix="og: http://ogp.me/ns#" class="no-js"> <head> <meta http-equiv="X-UA-Compatible" content="IE=edge" /> <m

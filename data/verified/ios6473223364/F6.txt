@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 载明生效/更新日期（2024年01月01日）与联系方式
+anchor: 2024年01月01日
+snippet:  #a2d6b5; --soft: #29372e; } } </style> </head> <body> <main id="top"> <h1>独响 隐私政策</h1> <div class="policy-date">首次生效日期:2024年01月01日<br>本次更新及生效日期:2026年09月14日</div> <div class="ml-6 mr-2 text-body-1 mb-4" style="text-indent: 2em"> 欢迎您访问我们的产品。
+anchor: @
+snippet: line); padding: 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; } th { background: var(--soft); } @media (max-width: 680px) { main { margin: 0; padding: 28px 20px 48px; border: 0; border-radius: 0; } h1 { font-size: 28

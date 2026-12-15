@@ -1,0 +1,9 @@
+item: G2
+app_id: ios6764071849
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: 38c7cc1836fdefe005d6500afb7cda527460cc299b15997b8e5a6ae5eacf81d1
+note: 未涉足金融服务，不适用
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 

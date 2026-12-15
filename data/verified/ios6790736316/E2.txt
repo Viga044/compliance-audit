@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6790736316
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://jd.weixingai.cn/#/privacy
+policy_sha256: 8690367403bc29e83cfb26fb6c9236979353b0054dc4bc3f2699a012cfea0f81
+store_page_sha256: 5b85b5a6367d490cb6f6d2a0225a2d3a36d4bf7e0178ae78336f52235a903511
+note: 协议声明不向第三方提供交互数据（或列明例外）
+anchor: 不向第三方
+snippet: 

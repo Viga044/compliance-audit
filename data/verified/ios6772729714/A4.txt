@@ -1,0 +1,9 @@
+item: A4
+app_id: ios6772729714
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://oc.thesoulone.com/privacy
+policy_sha256: 210abc112b7bf199225f243d2f1809fbf4c6a660eb22a36891eba0843677dbe8
+store_page_sha256: 617bfb87562aca7684c5a12f7b577f5a1d36021a751bd5e610b91bba88958a59
+note: 商店开发者「Changsha Infinite Boundary Technology Co., Ltd」未在协议运营主体中找到对应（协议载明：北京浮墨科技有限公司）
+anchor: 北京浮墨科技有限公司
+snippet: 联,并记录设备型号、系统与应用版本、语言和时区。发送通知时,我们将推送标识、通知标题、内容和点击跳转信息交给对应厂商。你可以在系统设置的 OnlyCrush 通知页面关闭通知。各家 SDK 处理的信息和官方说明见 第三方 SDK 清单 。 北京浮墨科技有限公司(以下简称"我们")作为 OnlyCrush(以下简称"本应用")的开发者,深知个人信息对你的重要性。本政策旨在以清晰、坦诚的方式告知你,我们会收集什么信息、如何使用、与谁共享、你拥有什么权利。请在使用本应用前认真阅读。

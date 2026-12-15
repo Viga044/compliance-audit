@@ -1,0 +1,9 @@
+item: F2
+app_id: ios6752347247
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://sjzjingwu.cn/xingchong/agreement
+policy_sha256: 32e621cdd18b617ecfe2f80e07419a5d443c2d1e07c5adeee82942ef4913f7ad
+store_page_sha256: b601919e3f9a241503a8815f118e64a606758f27af94862995249630d09fa4ac
+note: 未见停服提前告知条款
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: Converted Document 星宠用户协议 更新日期:2025年9月5日 生效日期:2025年9月5日 欢迎您使用星宠! 您在使用石家庄鲸晤信息技术有限公司(以下简称“鲸晤”或“我们”)旗下星宠产品(以下简称“星宠”)提供的各项服务之前,请您务必审慎阅读、充分理解本协议各条款内容,包括但不限于免除或者限制责任的条款、权利许可和服务使用的条款、法律适用和争议解决的条款。如您未满18周岁,请您

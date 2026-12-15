@@ -1,0 +1,9 @@
+item: A3
+app_id: ios756771906
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://m.cece.com/agreement/registration_service/zh_CN/index.html
+policy_sha256: 497ca926a282690820fe0961eb8c52596480014676f3e6a34c6982bd8e3896cf
+store_page_sha256: bcb81098f5d358437bff4b79efea0356078789ada1bd9297679012df71dcc2ff
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 测测是一个帮助用户认知自我，积极生活的app。  在测测，你可以与不同的AI智能体、众多测友和认证达人展开深入的互动交流，无论是探讨性格、人格测试，或者分享情感的点滴，还是讨论日常生活的方方面面，每一次的互动都能让你更深入地了解自己，增强面对生活挑战的信心和动力。  来测测，遇见更好的自己。  ===测测主要特

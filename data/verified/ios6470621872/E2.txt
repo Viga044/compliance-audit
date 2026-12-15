@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6470621872
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: http://h5.fanwoon.com/flai/privacy
+policy_sha256: 0a9c92666adda76dcd9e1808aff8ff28303e8bd6f5f06a1792875f0cb5327e5a
+store_page_sha256: 27c8ef09528d95984998500d0eab576fb2e5fa4f8c410f8daf6462959c8b5a51
+note: 协议声明不向第三方提供交互数据（或列明例外）
+anchor: 不向第三方
+snippet: 

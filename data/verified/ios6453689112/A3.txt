@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6453689112
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://xindaoapp.com.cn/privacy_policy.html
+policy_sha256: d9b4cbb1b6958d2486d24f63a68f32511668f3465dbdf309ec90a66dfee21839
+store_page_sha256: efcefd73160fcd9fe5d758dae5efbd986986d62eace91e94dfdeab0803fcae3b
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 0,210); background:rgb(232,236,243);" valign="center"><p class="28"><span style=" font-size:10.0000pt; ">设备信息(IMEI/MAC/OAID/Android ID/IDFA/OpenUDID/GUID/GAID/SIM卡IMSI/ICCID/地理位置等)、</span><span style=" font-size:10.0000pt; ">SD </span><span

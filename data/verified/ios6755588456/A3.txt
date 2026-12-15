@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6755588456
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://lovin.51wnl-cq.com/lovin-agreement/privacy.html
+policy_sha256: 413faa03d9d4feb8da9c59ff21055deab4fb7b1d56cc0f9ee3a829df72fc1b24
+store_page_sha256: 503b6652e89a70a42b7820f749dddafe2ab68379077b86665548b772c3bf3fa7
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: bottom:0pt; font-size:10.5pt"><span style="font-family:'Times New Roman'">为提高服务安全性、保障运营质量及效率,我们会收集您的设备信息 (包括IMEI、设备序列号、OAID、 MEID、 Android ID、IMSI、 GUID、 MAC地址、SIM卡序列号、OAID(HarmonyOS)、ODID(HarmonyOS)、AAID或其他设备标识等信息)、 已安装APP信息或运行中的进程信息。</spa

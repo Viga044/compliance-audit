@@ -1,0 +1,9 @@
+item: A3
+app_id: ios1570393829
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.smilemiao.com/agreement_v2/agreement/
+policy_sha256: f47d8574cdfae182678fdbdca4708700c4d0f26f78892ca6baef66d4df4101cb
+store_page_sha256: 1409e581e33af2a0481f1bc04bcaae758d5eb34fdcc15c8b01dd179ef914482f
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 有规定外,我们不对您与第三方之间产生的纠纷或风险承担任何责任。我们善意提醒您,在您接受第三方的服务前,请审慎阅读与第三方之间订立的用户服务协议、隐私政策等法律文件。 2.0 在您使用四喵 APP中提供的各项生成式人工智能服务时,包括但不限于AI交互对话、AI辅助聊天、文本/图片/音视频AI生成等功能时,您还应当遵守我们的 《四喵生成式人工智能服务协议》 。该协议为本协议的有效组成部分,与本协议不可分割且具有同等法律效力。如您使用四喵 APP中的生成式人工智能相关服务,视为您同

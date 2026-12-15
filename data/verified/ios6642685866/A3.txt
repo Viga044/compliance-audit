@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6642685866
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.moonbae.ai/privacy
+policy_sha256: e1fd624552623b3810d54e07b429f2404bdeafb984690388aab16acdec101497
+store_page_sha256: 91a6bb6c190c82a4b39ad40279f58b502d09bd8d97ac12227f062437631998d5
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 手聊天 用戶授權App內收集 可以 應用追蹤透明度(App Tracking Transparency) 獲取IDFA、IDFV信息,用於用戶歸因、廣告投放以及廣告效果追蹤 使用App 用戶授權App內收集 可以關閉,不影響正常使用 4. AI如何收集和使用您的個人信息 在您使用AI相關功能時,爲了實現智能對話、內容生成、數據分析等服務,我們需要收集您在使用過程中產生的必要信息: 4.1 您主動輸入的信息:包括您提出的問題、指令、上傳的文件(如圖片、視頻、音頻)以及輸入的用於

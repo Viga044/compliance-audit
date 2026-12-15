@@ -1,0 +1,9 @@
+item: F3
+app_id: ios756771906
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://m.cece.com/agreement/registration_service/zh_CN/index.html
+policy_sha256: 497ca926a282690820fe0961eb8c52596480014676f3e6a34c6982bd8e3896cf
+store_page_sha256: bcb81098f5d358437bff4b79efea0356078789ada1bd9297679012df71dcc2ff
+note: 有投诉/申诉入口，但未见处理时限
+anchor: 反馈
+snippet: 声音也有人聆听； 心理沙盘，专业达人解析投射的心理世界；  【性格分析 心理测试 个人报告】 必备的专业性格分析工具，多维度认识自己； 专业不乏趣味性的50+心理测试； 专业知识＋精细算法的个人报告；   ===联系我们=== 如有建议，请反馈至邮箱help@cece.com 微信公众号：测测APP 官方微信：cecexingzuo 官方微博：测测App 我们在测测----等你！  ===测测会员自动订阅服务说明=== 1、订阅服务：测测会员连续包月（1个月），连续包季（3个

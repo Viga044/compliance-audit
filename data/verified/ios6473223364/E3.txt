@@ -1,0 +1,11 @@
+item: E3
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 载明聊天记录复制/导出与删除入口
+anchor: 复制
+snippet: 查看、更正账户信息,按本政策说明申请注销账户;也可通过系统设置调整已授予的相机、照片、通知等权限。撤回授权后,我们将停止相应的处理,但不影响撤回前基于有效授权已开展的处理活动;某些依赖该授权的功能可能无法继续使用。</p> <p>如需查询、复制、更正、删除个人信息,撤回个人信息处理授权,或对第三方 SDK 的信息处理提出问题,请通过 App 内反馈或发送邮件至 <a href="mailto:hi@niucodata.com">hi@niucodata.com</a> 联系北
+anchor: 删除
+snippet: </strong>您可以通过鸿蒙系统提供的隐私或广告设置管理相关授权及广告标识符,也可以通过 App 内反馈或 <a href="mailto:hi@niucodata.com">hi@niucodata.com</a> 联系我们申请查询、删除相关信息或撤回授权。拒绝或撤回相关授权可能影响依赖该标识符的广告归因及效果统计。</p> </section> <section id="ad-sdks" aria-labelledby="ad-sdks-title"> <h2 id=

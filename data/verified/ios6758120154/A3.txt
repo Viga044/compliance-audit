@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 在这里，你可以遇见属于自己的AI理想角色。 Ta可以很温柔，也可以很可爱，会慢慢懂你的小情绪、小期待，在你想说说话的时候，一直都在。 你可以一点点塑造出心里的理想角色，和Ta聊天、分享生活、一起成长，在每天的早安和晚安里，感受到温暖的体贴和陪伴。 从日常的小确幸，到突

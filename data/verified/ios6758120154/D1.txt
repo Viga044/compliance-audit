@@ -1,0 +1,11 @@
+item: D1
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 禁止内容范围覆盖 4 类：国家安全、淫秽色情、暴力、未成年人
+anchor: 国家安全
+snippet: strong><strong> </strong><strong>与个人信息控制者履行法律法规规定的义务相关的;</strong></p> <p><strong>(2)</strong><strong> </strong><strong>与国家安全、国防安全直接相关的;</strong></p> <p><strong>(3)</strong><strong> </strong><strong>与公共安全、公共卫生、重大公共利益直接相关的;</strong></p> <p><s
+anchor: 淫秽色情
+snippet: 

@@ -1,0 +1,11 @@
+item: D1
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 仅覆盖 2 类：国家安全、未成年人
+anchor: 国家安全
+snippet: class="ml-6 mr-2 text-body-1 mb-4" style="text-indent: 2em"> 在以下情形中,共享、转让、公开披露您的个人信息无需事先征得您的授权同意: <div class="mt-2"> 1、与国家安全、国防安全直接相关的; </div> <div> 2、与犯罪侦查、起诉、审判和判决执行等直接相关的; </div> <div> 3、出于维护您或其他个人的生命、财产等重大合法权益但又很难得到本人同意的; </div> <div>4、
+anchor: 未成年人
+snippet: 说明</a> <a href="#storage">信息存储与保护</a> <a href="#sharing">共享、转让与披露</a> <a href="#cookies">Cookie</a> <a href="#children">未成年人保护</a> <a href="#rights">您的权利与联系我们</a> </nav> <h2 id="collection">一、我们如何收集和使用您的个人信息</h2> <div class="ml-6 mr-2 text-

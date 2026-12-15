@@ -1,0 +1,9 @@
+item: C1
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 协议提及未成年人保护条款，未见以未成年人为伴侣服务对象的定位
+anchor: 未成年人
+snippet: MoMood用户服务协议》(以下简称“本协议”)中各项条款的约束。</p> <p>请您仔细阅读以下条款,在您同意并接受本协议全部条款的前提下,公司将MoMood的合法使用授权授予您。<strong>如果您</strong><strong>为未成年人,则您应在法定监护人陪同下审阅</strong><strong>并</strong><strong>遵守</strong><strong>本协议</strong><strong>,未成年人</strong><strong>使用MoM

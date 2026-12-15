@@ -1,0 +1,9 @@
+item: A4
+app_id: ios6738695904
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://lulucare.app/privacy/zh
+policy_sha256: 2d23fd2cb6b7d0865bc59745d7f0f3c7aa0338166e41899f1529e4ea6b007efa
+store_page_sha256: 2205f45f817f7e688989aab704894afe341fd9944abeac3071d36177e0337df6
+note: 商店开发者「Shanghai Fluffy Cat Technology Co., Ltd.」未在协议运营主体中找到对应（协议载明：由上海蓬松猫科技有限公司）
+anchor: 由上海蓬松猫科技有限公司
+snippet: LuluCare 首页 English Русский 隐私政策 更新日期:2026 年 12 月 10 日 · 生效日期:2026 年 12 月 10 日 LuluCare 由上海蓬松猫科技有限公司(以下简称“LuluCare”或“我们”)开发和运营。本隐私政策说明你使用 LuluCare 应用及相关服务时,我们如何收集、使用、存储、共享和保护信息。 1. 我们收集的信息 具体收集范围取决于你的应用版本、设备、

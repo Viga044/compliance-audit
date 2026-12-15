@@ -1,0 +1,9 @@
+item: E1
+app_id: ios756771906
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://m.cece.com/agreement/registration_service/zh_CN/index.html
+policy_sha256: 497ca926a282690820fe0961eb8c52596480014676f3e6a34c6982bd8e3896cf
+store_page_sha256: bcb81098f5d358437bff4b79efea0356078789ada1bd9297679012df71dcc2ff
+note: 未见交互数据加密与访问控制声明
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html> <html> <head> <meta charset="utf-8" /> <title>测测软件许可及用户协议</title> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no

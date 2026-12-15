@@ -1,0 +1,11 @@
+item: D1
+app_id: ios6680175984
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lighteryou.cn/app/terms_zh.html
+policy_sha256: 367e2d90acaa328ed4f2ffe62fc8d0669ff9cd6ec73b002a307ef2ef67825953
+store_page_sha256: 847d6bd1e2d5f11c544542daa3a911294c88b202b4cc58c4cc72f7885350b96a
+note: 禁止内容范围覆盖 4 类：国家安全、淫秽色情、暴力、未成年人
+anchor: 国家安全
+snippet: 以任何方式利用Moor AI直接或间接从事违反中国法律以及社会公德的行为,Moor AI有权对违反上述承诺的内容予以删除。 用户不得利用Moor AI服务制作、上载、复制、发布、传播或者转载如下内容: 1反对宪法所确定的基本原则的; 2危害国家安全,泄露国家秘密,颠覆国家政权,破坏国家统一的; 3损害国家荣誉和利益的; 4煽动民族仇恨、民族歧视,破坏民族团结的; 5侮辱、滥用英烈形象,否定英烈事迹,美化粉饰侵略战争行为的; 6破坏国家宗教政策,宣扬邪教和封建迷信的; 7散布谣
+anchor: 淫秽色情
+snippet: 

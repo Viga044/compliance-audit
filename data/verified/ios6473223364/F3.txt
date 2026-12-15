@@ -1,0 +1,9 @@
+item: F3
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 有投诉/申诉入口，但未见处理时限
+anchor: 反馈
+snippet: 策处理您的个人信息;涉及需要单独同意或系统权限的处理活动,我们将另行征求您的同意或授权。 如您在阅读过程中,对本政策有任何疑问,可联系我们的客服咨询, 请通过 <strong> hi@niucodata.com </strong>或产品中的反馈方式与我们取得联系。 如您不同意相关协议或其中的任何条款的,您应停止使用我们的产品和服务。 </div> <nav class="policy-nav" aria-label="隐私政策目录"> <strong>快速查阅</strong

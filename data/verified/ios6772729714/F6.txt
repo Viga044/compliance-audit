@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6772729714
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://oc.thesoulone.com/privacy
+policy_sha256: 210abc112b7bf199225f243d2f1809fbf4c6a660eb22a36891eba0843677dbe8
+store_page_sha256: 617bfb87562aca7684c5a12f7b577f5a1d36021a751bd5e610b91bba88958a59
+note: 载明生效/更新日期（2026年12月7日）与联系方式
+anchor: 2026年12月7日
+snippet: OnlyCrush · 隐私政策 OnlyCrush OnlyCrush 隐私政策 最近更新日期 2026年12月7日 生效日期 2026年5月24日 版本 v2.7 本次及近期更新了什么 v2.7(2026年12月7日):补充小红书聚光广告归因与转化回传说明(Android 端使用 OAID 摘要;iOS 2.3.7 及以上版本仅在你
+anchor: 电话
+snippet:  跟踪透明度」授权询问;只有你选择「允许」后,广告 SDK 才能读取广告标识符(IDFA),用于广告展示与广告效果衡量;选择「要求 App 不跟踪」不影响使用任何功能,你可以随时在系统「设置 → 隐私与安全性 → 跟踪」中更改。本应用不申请电话状态和定位权限,SDK 无法据此获取 IMEI 或 GPS 位置。我们 不会 将你的聊天内容、个人资料共享给广告方,也不出售给任何第三方; 购买任意会员即可永久去除开屏、横幅和插屏广告 。 四、第三方服务 关于 AI 回复 :角色回复由

@@ -1,0 +1,9 @@
+item: F5
+app_id: ios6453689112
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://xindaoapp.com.cn/privacy_policy.html
+policy_sha256: d9b4cbb1b6958d2486d24f63a68f32511668f3465dbdf309ec90a66dfee21839
+store_page_sha256: efcefd73160fcd9fe5d758dae5efbd986986d62eace91e94dfdeab0803fcae3b
+note: 隐私政策中可定位到用户服务协议的引用/链接
+anchor: 用户协议
+snippet: font-style:normal; font-variant:normal;font-size:12.0000pt;mso-font-kerning:1.0000pt;" ><font face="宋体" >提供上述信息并同意《林间聊愈室用户协议》和本政策后,您可以使用林间聊愈室的核心业务功能,包括:浏览林间聊愈室平台内的内容,进行智能人机信息互动(包括但不限于文字、图片、视频、声音等)。如果您选择不提供为实现林间聊愈室核心业务功能的必备信息或使用其中某类功能的必备信息,将

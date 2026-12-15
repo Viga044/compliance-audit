@@ -1,0 +1,11 @@
+item: E3
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 载明聊天记录复制/导出与删除入口
+anchor: 复制
+snippet: 内容提供商拥有的专有信息和资料,并受适用的知识产权法律和其他法律 (包括但不限于著作权法律) 的保护。你同意不会以任何方式使用这些专有信息或资料,但根据本协议为个人而非商业用途使用服务除外。除非本协议明确允许,否则不得以任何形式或手段传输或复制内容或服务的任何组成部分。你同意不会以任何方式修改、租借、租赁、销售、分享或分发服务或内容,并且你不得以未明确授权的任何方式利用服务。 Apple 名称、Apple 标识、iTunes、iTunes Store、App Store、Ap
+anchor: 删除
+snippet: 建,或由获准教育机构创建;不过,某些设备可能会阻止此类 Apple 账户访问设备上的特定服务。家长或法定监护人在为未成年人创建账户时,应与该未成年人共同仔细阅读本协议,确保双方都理解本协议。 你可以为你的 Apple 账户添加、向他人通知或删除一名遗产联系人,见 http://support.apple.com/HT212360 中所述。该遗产联系人对你的 Apple 账户的访问受到限制,见 http://support.apple.com/HT212361 所述。 D. 隐

@@ -1,0 +1,9 @@
+item: D1
+app_id: ios6469440978
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://rengong.yuetaokx.com/#/agreementInfo?id=2
+policy_sha256: ba722f2a63929fde8ee373c5a46284ff1c857b224e7b0c54c37e8e2ed99e8f6b
+store_page_sha256: 6f9e7bf2c2da24dbb30b285a15b7971f9dc5c9ee2e53def4d659973c8332b415
+note: 仅覆盖 1 类：淫秽色情
+anchor: 淫秽色情
+snippet: 

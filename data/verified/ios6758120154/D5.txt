@@ -1,0 +1,9 @@
+item: D5
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html> <!-- saved from url=(0057)https://gth5.gmiao.com/perform/privacy/sport-serveice --> <html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta http-equiv="X-

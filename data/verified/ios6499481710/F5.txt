@@ -1,0 +1,9 @@
+item: F5
+app_id: ios6499481710
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://greement-and-policy.prod.cn.natureselect.tech/PrivacyPolicy
+policy_sha256: 3f5df8a1a875d3f96d2004203a5b07c3ce9704680ea926e57b5dda07a0a47957
+store_page_sha256: e312e962a72c42bff689faaec50ef70fc597a1ed599909ec4475bc64cad6f66a
+note: 隐私政策中可定位到用户服务协议的引用/链接
+anchor: 服务协议
+snippet: 备指纹。所有数据传输均通过加密通道(HTTPS)进行。我们已完成对上述第三方服务商的安全评估,确认其提供与本应用同等或不低于本协议标准的数据保护水平,以确保您的个人信息安全。如您需了解上述第三方服务商的隐私政策,请查看下方链接: 阿里云百炼服务协议:https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html?spm

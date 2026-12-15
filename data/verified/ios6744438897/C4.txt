@@ -1,0 +1,9 @@
+item: C4
+app_id: ios6744438897
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://docs.tavo.cc/privacy-policy/
+policy_sha256: 0496df81a7bb68cea73ba378c2ddcc425e359833782d290a73164b2ca9f0e79b
+store_page_sha256: a04bc2c64f531b36b2e872233a9768a0acffcb8ebeaa3725a95073a243e00684
+note: 未见监护人功能条款
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 搜索文档 Ctrl K 下载 Tavo 概览 API 角色 聊天 语音 自定义 脚本 应用 Tavo Docs 欢迎 用户手册 常见问题 隐私政策 服务条款 复制本页 隐私政策 欢迎使用 TAVO(以下简称“本应用”)。 本政策旨在清晰说明我们如何处理您的个人信息,请在使用前仔细阅读。您继续使用本应用即视为同意本政策的全部内容。 一、我们如何处理您的信息 1.本地数据存储 本应用采用完全本地化存储

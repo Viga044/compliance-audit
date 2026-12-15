@@ -1,0 +1,246 @@
+{
+ "app_id": "ios6764523056",
+ "name": "Luvis - AI虚拟恋人聊天陪伴治愈",
+ "tier": "tail",
+ "policy_url": null,
+ "policy_sha256": null,
+ "store_page_sha256": "64e42bcf9d4aaa9a1f8149f3a1e0284177477f39d29b9b079256dc646eb8f08f",
+ "policy_chars": 0,
+ "checked_at": "2026-12-13T00:52:02+08:00",
+ "items": {
+  "A1": {
+   "verdict": "fail",
+   "note": "全部公开页面均未出现算法备案号",
+   "evidence": [
+    "data/verified/ios6764523056/A1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A3": {
+   "verdict": "pass",
+   "note": "商店描述明确标注 AI 属性（命中「AI」）",
+   "evidence": [
+    "data/verified/ios6764523056/A3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A4": {
+   "verdict": "unobservable",
+   "note": "隐私政策未载明运营主体公司全称，无法与商店开发者比对",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B4": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B5": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C1": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C3": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C4": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C5": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C6": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D1": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D4": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D5": {
+   "verdict": "pass",
+   "note": "未见将替代真人社交作为服务目标的表述",
+   "evidence": [
+    "data/verified/ios6764523056/D5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E1": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E2": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E3": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E4": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F2": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F3": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F4": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F5": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F6": {
+   "verdict": "unobservable",
+   "note": "隐私政策正文仅 0 字，疑未完整抓取（渲染失败或登录墙），为避免误判本项不纳入统计",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G1": {
+   "verdict": "na",
+   "note": "未涉足卫生健康服务，不适用",
+   "evidence": [
+    "data/verified/ios6764523056/G1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G2": {
+   "verdict": "na",
+   "note": "未涉足金融服务，不适用",
+   "evidence": [
+    "data/verified/ios6764523056/G2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  }
+ }
+}

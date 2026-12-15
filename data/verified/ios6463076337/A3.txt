@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6463076337
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://m.xingyeai.com/static/privacy
+policy_sha256: fa2722e88a2a98913b5d161eb7e6385d694a175112d6ba536d9fe3d7f29a4db9
+store_page_sha256: 8b3441daa1f66ce9a52d38f98ea9a1e9b8412b29087690a53af67b4ceee64cd6
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: etch" href="https://filecdn-other.xingyeai.com/" /> <title>星野</title> <meta name="keywords" content="星野,星野ai,星野app,星野官网,AI社交,陪伴AI,AI聊天,ai虚拟人" /> <meta name="description" content="星野app是一款功能强大的AI聊天机器人和智能对话工具,有趣的开放剧情和逼真的AI聊天,让你体验真正的聊天互动。无论是日常

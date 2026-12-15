@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6749265472
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.songguoshike.com/privacy-policy.html
+policy_sha256: 94f4da52d5ee47e5a087a4ff432f94e41189eb2e65231f7614fe15c79c874a68
+store_page_sha256: bbd79a9020891f975a56797096451212320cf9aff7483134d0b856e669ff38a3
+note: 载明生效/更新日期（2025年9月12日）与联系方式
+anchor: 2025年9月12日
+snippet: v class="document-wrapper"> <h1 class="document-title">隐私政策</h1> <p style="text-align: center; font-weight: bold;">上线日期:2025年9月12日</p> <p style="text-align: center; font-weight: bold; margin-bottom: 30px;">生效日期:2025年09月12日</p> <p>松果时刻指由上海松果
+anchor: @
+snippet: 过程中所提供的联系方式(例如:电话号码),向你同时发送一种或多种类型的通知,例如用户使用体验调研。但请你放心,如你不愿接受这些信息,你可以通过手机短信中提供的退订方式进行退订,也可以直接与我们联系进行退订,也可以直接通过反馈邮箱fankui@songguoshike.com与我们联系进行退订。</p> <h3>1.9 运营与安全运行/保障</h3> <p>我们致力于为你提供安全、可信的产品与使用环境,提供优质而可靠的服务与信息是我们的核心目标。为了维护我们服务的正常运行,保护

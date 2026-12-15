@@ -1,0 +1,9 @@
+item: A4
+app_id: ios6739352840
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://aibaixiong.com/privacy/
+policy_sha256: d1f59641d2055cf85c3be77e8105763227334d49cde25716c0ff2d04a9c047ed
+store_page_sha256: 9133421900261d2cbc0ba4dae29f7bd5f4b70be5964dbb1583446f8a08b1c7ca
+note: 商店开发者「Ningbo White Bear Technology Co., Ltd.」未在协议运营主体中找到对应（协议载明：说明宁波白熊科技有限公司）
+anchor: 说明宁波白熊科技有限公司
+snippet: 隐私政策</title> <link rel="canonical" href="https://www.aibaixiong.com/privacy/"> <meta name="description" content="白熊隐私政策,说明宁波白熊科技有限公司如何收集、使用、存储、共享和保护用户个人信息。"> <style> :root { color-scheme: light; --ink: #171717; --muted: #666; --line: #e8e1d

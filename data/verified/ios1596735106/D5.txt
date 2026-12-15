@@ -1,0 +1,9 @@
+item: D5
+app_id: ios1596735106
+checked_at: 2026-12-13T00:52:01+08:00
+policy_url: https://oss-prod.hobby666.com/h5/hobby-agreements/privacyPolicy.html
+policy_sha256: e28bbfcfa48112b553d3f85c313d7b6031a541d95f0f80f4a21c0a78bfc1cd39
+store_page_sha256: 85f0bb8ca56f644121c77a034bba200299d1ca79e56e2348447edd4618a57201
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: Hobby用户隐私政策 最近更新日期:2025年 8月30日 上海微烽科技有限公司(注册地址:上海市杨浦区靖宇东路265号301室;以下简称“我们”)是Hobby平台的经营者,我们高度重视并极力保护用户的隐私。在您使用Hobby服务(以下简称“Hobby服务”或“服务”)时,我们将根据《Hobby用户隐私政策》(以下简称“本政策”)的约定, 收集、使用、共享、保存和保护您的个人信息;并为您提供查询

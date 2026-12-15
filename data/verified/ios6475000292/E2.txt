@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6475000292
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://maoxiangai.com/protocol/privacy-policy
+policy_sha256: e68a58fbe0690c122ed19f8edd9011ba69790b094d263a93edd6cf7297b41d0a
+store_page_sha256: a31b6a6433a9ece5e05211c00cf3bc9a7ee240de16b16060a0acfa22245934f9
+note: 协议未见第三方共享/委托处理章节
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!doctype html><html><head pia-version="2"><script>window.gfdatav1={"env":"prod","envName":"prod","runtime":"node","ver":"1.0.0.494","canary":0,"idc":"lq","region":"cn","vdc":"lq","vregion":"China-Nor

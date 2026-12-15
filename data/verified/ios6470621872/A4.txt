@@ -1,0 +1,9 @@
+item: A4
+app_id: ios6470621872
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: http://h5.fanwoon.com/flai/privacy
+policy_sha256: 0a9c92666adda76dcd9e1808aff8ff28303e8bd6f5f06a1792875f0cb5327e5a
+store_page_sha256: 27c8ef09528d95984998500d0eab576fb2e5fa4f8c410f8daf6462959c8b5a51
+note: 商店开发者「Shanghai Wangyi Technology Co., Ltd」未在协议运营主体中找到对应（协议载明：深壤产品和服务是由上海往矣科技有限公司）
+anchor: 深壤产品和服务是由上海往矣科技有限公司
+snippet: 深壤隐私政策 更新日期:2025年12月01日 生效日期:2025年12月01日 欢迎您使用深壤产品和服务!深壤产品和服务是由上海往矣科技有限公司(注册地址:上海市奉贤区海坤路1号第2幢4560室)通过包括但不限于深壤网站、深壤App、相关微信开放平台账号或小程序以及随技术发展可能出现的其他新形态等途径向您提供的产品和服务。我们非常重视您的隐私保

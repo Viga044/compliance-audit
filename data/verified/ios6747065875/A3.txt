@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6747065875
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: bb7f96690be3e688fdff736968c9c8c7af1dc4389433d49b91dc350ed1c3745d
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 颠覆想象的AI互动宇宙 用文字加速心跳，用剧情改写命运，创造专属你的虚拟羁绊  - 致命引力 · 功能说明 -  灵魂级文字恋爱 让AI角色为你疯狂心动！每个虚拟伴侣拥有独立人格，会吃醋、会撒娇、会因你一句话辗转难眠，真实感爆棚的对话让你忘记屏幕的存

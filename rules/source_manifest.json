@@ -1,0 +1,12 @@
+{
+  "checklist_version": "2026.12-v1",
+  "generated_at": "2026-12-13T00:00:00+08:00",
+  "items": 32,
+  "observable": 23,
+  "unobservable": 9,
+  "volatile": 16,
+  "law_source_sha256": "05a567f5eb44d507afbd34bd2e6bae2bf971ff0355ad6be2c940ade16b213395",
+  "labeling_source_sha256": "5f17650fee32150e5b3b2e07c34b5c4ce2bdd35967f3176b7d4ef064ab1838b8",
+  "law_source_url": "https://www.gov.cn/gongbao/2026/issue_12806/202606/content_7072472.html",
+  "labeling_source_url": "https://www.gov.cn/zhengce/zhengceku/202503/content_7014286.htm"
+}

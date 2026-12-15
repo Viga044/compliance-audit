@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 仅载明 联系方式，缺另一项
+anchor: @
+snippet: 料、内容等存在违反法律法规及MoMood平台相关管理规定的,涉嫌侮辱或者诽谤他人,或者侵犯您或第三方的商标权、著作权或其他合法权利情形的,您可以通过MoMood内“我的-意见反馈”渠道进行举报、投诉,或者向MoMood官方邮箱service@gmiao.com发送权利通知书,公司将在收到您的投诉后将依据中国法律法规和政府规范性文件及MoMood平台管理规定采取措施进行处理,包括但不限于移除相关内容或屏蔽相关链接,以及其他公司认为适当的处理方式,情节严重者,公司有权向政府相关部
+anchor: 电话
+snippet: 户须通过合法渠道(包括但不限于各大应用市场、公司官网)下载、安装并使用MoMood,这是您获得MoMood使用授权的前提。</p> <p><strong>2.用户一经注册或登录使用MoMood,即视为用户同意公司及关联公司的客服人员与其进行电话或短信联系。</strong></p> <p>3.用户在MoMood内享有的服务内容由公司根据实际提供,并有权不时进行增加、删除、修改、或调整,包括但不限于模拟体测功能,具体项目:敏捷摸球、跳绳、体前屈、仰卧起坐、体前屈、开合跳等。</

@@ -1,0 +1,9 @@
+item: E1
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 仅载明 访问权限
+anchor: 访问权限
+snippet: 或退还已付价款,作为你专属且唯一的补救措施。如果发现欺诈、滥用、非法行为或其他 Apple 有权提起相应反诉的操纵行为,Apple 可以暂停或取消付款,或者拒绝退款请求。 对于需要你承诺特定结算周期数量的订阅,这类退款仅针对已付费但尚未提供访问权限的周期,尚未收取费用的后续月度周期不予退款。 C. 账户 使用我们的服务和获取内容可能需要 Apple 账户。Apple 账户 (以前称为 Apple ID) 是你在 Apple 生态系统中所使用的账户,并受本协议约束。使用 Gam

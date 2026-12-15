@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 载明生效/更新日期（2026 年 9 月 14 日）与联系方式
+anchor: 2026 年 9 月 14 日
+snippet: 分的遵守情况合理必要或适当的任何资料和/或信息 (包括但不限于 Apple 对你使用服务和/或内容和/或关于你使用服务和/或内容是非法的和/或侵犯第三方权利的第三方主张有关的任何法律程序予以配合的权利),而无须对你承担责任。 上次更新日期:2026 年 9 月 14 日 Apple Footer  Apple Legal Internet Services Apple Media Services Hardware and Software Hardware and Sof
+anchor: @
+snippet: 慢。 Apple Inc. 收件人:Copyright Agent One Apple Park Way MS:1IPL Cupertino, CA 95014 电话: 408.996.1010 电子邮箱: copyrightnotices@apple.com Apple 已采取一项政策,旨在在适当情况下停用和/或终止被屡次发现或被屡次指控侵犯他人版权的用户的账户。作为实施该政策的一部分,对于被认定屡次从事侵权活动的用户或出于其他相关原因,Apple 可自行决定暂停、停用和/

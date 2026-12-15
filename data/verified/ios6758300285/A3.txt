@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6758300285
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://post.jellow.club/bubblyyonghu
+policy_sha256: 061e70d7e960c7c7c8ca5b92a13085a22bd70e790cbeb4de573ddabb8465def0
+store_page_sha256: df9e41d4318b1cd0dbdad60ee2c0c02127a755cedb53e3157d7f4a6896c50fe2
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet:  本软件运营方将完善公众举报平台,欢迎您监督举报各类不法传播活动和违法有害信息,以共同营造清朗的网络空间。 3.14 app内支持的《这狗》表情包功能,IP形象仅供个人非商业性使用,禁止对形象进行下载后用于任何商业目的、进行丑化、贬损、投喂AI模型生成未经授权的二创图片或其他任何侵害《这狗》表情包创作者知识产权的行为。 4. ​ ​ 知识产权 4.1 本软件运营方是本软件产品的知识产权权利人。本软件的一切著作权、商标权、专利权、商业秘密等知识产权,以及与本软件相关的所有信息内

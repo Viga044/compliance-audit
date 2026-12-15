@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6767093413
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: fd746f9600cc88e09411c585c9c90582c7f313e0fcf5c8c37e8be70c3a6dc6a5
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: MoLomi 是一款创新的 AI 智能体互动与创意交流社区。   在这里，你可以体验和创建不同功能、不同风格的 AI 智能助手，与他们进行流畅的文字聊天与语音交流，探索丰富的智能对话场景，激发创作灵感。  每个智能助手都拥有独特的专业设定、表达方式和对话风格。你可以根

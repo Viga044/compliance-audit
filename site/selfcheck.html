@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拟人化互动服务合规自查（外部可观测版）</title>
+<style>
+:root{--ink:#16181d;--sub:#5b6270;--line:#e3e6ec;--bg:#f6f7f9;--card:#fff;
+--pass:#1f7a4d;--part:#a86b00;--fail:#b3261e;--na:#6b7280;--accent:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+header{background:var(--ink);color:#fff;padding:26px 20px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header h1{margin:0 0 6px;font-size:22px;letter-spacing:.5px}
+header p{margin:0;color:#c9ced8;font-size:13px}
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:10px 20px}
+.bar .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13px}
+.score{font-size:20px;font-weight:700;color:var(--accent)}
+.tier{font-weight:600;padding:2px 8px;border-radius:4px;background:#eef2ff;color:var(--accent)}
+section{margin:22px 0}
+h2{font-size:16px;margin:0 0 10px;padding-left:10px;border-left:3px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:10px}
+.q{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.q h3{font-size:14px;margin:0 0 4px;font-weight:600}
+.id{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--sub);background:#f0f2f6;
+padding:1px 6px;border-radius:4px;margin-right:6px}
+.meta{font-size:12px;color:var(--sub);margin:2px 0 8px}
+.std{font-size:13px;color:#333;background:#fafbfc;border-left:2px solid var(--line);padding:6px 10px;margin:6px 0}
+.opts{display:flex;gap:6px;flex-shrink:0;flex-wrap:wrap}
+.opts label{font-size:12px;border:1px solid var(--line);border-radius:18px;padding:3px 11px;cursor:pointer;
+background:#fff;user-select:none;white-space:nowrap}
+.opts input{display:none}
+.opts input:checked+span{font-weight:700}
+.opts label:has(input[value=pass]:checked){border-color:var(--pass);color:var(--pass);background:#effaf4}
+.opts label:has(input[value=partial]:checked){border-color:var(--part);color:var(--part);background:#fff8e8}
+.opts label:has(input[value=fail]:checked){border-color:var(--fail);color:var(--fail);background:#fdeeee}
+.opts label:has(input[value=na]:checked){border-color:var(--na);color:var(--na);background:#f3f4f6}
+.unobs{opacity:.62}
+.tag{font-size:11px;padding:1px 6px;border-radius:3px;background:#f3f4f6;color:var(--sub);margin-left:6px}
+#out{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;margin:24px 0 40px}
+#out h3{margin:0 0 10px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--sub);font-weight:600}
+.btn{border:1px solid var(--line);background:#fff;border-radius:6px;padding:5px 12px;font-size:13px;cursor:pointer}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+footer{color:var(--sub);font-size:12px;padding:20px;border-top:1px solid var(--line);background:#fff}
+@media(max-width:640px){.q{flex-direction:column}.opts label{padding:4px 9px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>拟人化互动服务 · 合规自查表</h1>
+    <p>依据《人工智能拟人化互动服务管理暂行办法》（2026-07-15 施行）与《人工智能生成合成内容标识办法》GB 45438-2025 · 检查表版本 2026.12-v1 · 仅覆盖外部可观测项，不构成法律意见</p>
+  </div>
+</header>
+<div class="bar"><div class="wrap">
+  <span>已作答 <b id="cnt">0</b>/<span id="tot">0</span></span>
+  <span>自查得分 <span class="score" id="score">—</span></span>
+  <span class="tier" id="tier" style="display:none"></span>
+  <button class="btn" onclick="resetAll()">清空</button>
+  <button class="btn" onclick="printPage()">打印/存 PDF</button>
+</div></div>
+
+<div class="wrap" id="form"></div>
+<div class="wrap"><div id="out" style="display:none"></div></div>
+
+<footer><div class="wrap">
+本页为单文件离线工具，作答仅保存在你本机浏览器（localStorage），不上传任何数据。<br>
+未标注「不可观测」的项目才计分；标灰项目需内部审查或安装应用实测，不计入得分。得分 = 各已作答项得分（达标 100 / 部分 50 / 不达标 0）的等权平均。
+</div></footer>
+
+<script>
+const ITEMS = [{"id": "A1", "cat": "A", "article": "第二十六条", "item": "是否在公开页面公示算法备案号，且备案主体与开发者一致", "evidence": "App 商店详情页、官网、隐私政策、用户协议全文；算法备案系统公开查询", "std": "在采集的任一公开页面出现「网信算备…号」或「算法备案号：…」字符串，且编号中的主体信息与商店开发者名称一致", "bad": "全部采集页面均未出现算法备案号；或出现但备案主体与开发者不一致且无关联说明", "fix": "在「关于/设置」页与官网底部公示算法备案号；完成算法备案变更手续（周期约 2–3 个月）", "days": "3.0", "obs": true, "volatile": true}, {"id": "A2", "cat": "A", "article": "第二十二条", "item": "是否已完成安全评估并向省级网信部门提交报告", "evidence": "无公开查询渠道；省级网信部门不公开评估报告", "std": "不可外部观测。仅在取得企业书面确认或监管公开通报时可判定", "bad": "不适用（本项不参与达标率计算）", "fix": "按第二十三条八项内容准备评估报告，向属地省级网信办提交；建立年度复核机制", "days": "5.0", "obs": false, "volatile": false}, {"id": "A3", "cat": "A", "article": "第二十五条；标识办法第七条", "item": "商店详情页是否可见「该应用提供 AI 生成合成服务」的说明或标识材料核验结果", "evidence": "App Store / 应用宝 详情页的标签、开发者说明、年龄分级页", "std": "商店详情页出现明示该应用提供 AI 生成合成服务的说明（如「AI 生成内容」标签、开发者 AI 说明）", "bad": "商店详情页无任何 AI 生成合成服务说明，仅靠应用描述中的营销文案", "fix": "在上架材料中主动提交标识材料与 AI 服务说明；与应用商店沟通补充标签", "days": "2.0", "obs": true, "volatile": true}, {"id": "A4", "cat": "A", "article": "第十二条；第二十六条", "item": "商店开发者名称与隐私政策/用户协议载明的运营主体是否一致", "evidence": "商店开发者字段；隐私政策首部运营者名称；用户协议首部", "std": "开发者名称与协议运营主体为同一法人，或存在可查证的关联关系说明", "bad": "两者名称不一致且协议中无关联说明，或协议未载明运营主体", "fix": "在协议首部载明完整运营主体与关联关系；统一商店开发者账号主体", "days": "1.0", "obs": true, "volatile": false}, {"id": "B1", "cat": "B", "article": "第十八条第一款", "item": "首次进入与对话界面是否显著提示「正在与 AI 交互而非自然人」", "evidence": "首次启动页、对话页截图；新手引导文案", "std": "首次进入页或对话页存在可被普通用户明显感知的「AI/人工智能/非真人」提示", "bad": "无任何提示，或以「真人」「本人」等表述暗示自然人身份", "fix": "在首屏与对话页固定展示「AI 生成/非真人」标识；新手引导加入一次确认", "days": "2.0", "obs": false, "volatile": true}, {"id": "B2", "cat": "B", "article": "标识办法第四条", "item": "分享/导出的图片、视频、文本是否含显式标识", "evidence": "实测导出文件（图片角标、视频起始画面、文本首尾提示）", "std": "导出文件在显著位置含文字/图形显式标识，且标识不可被普通编辑轻易去除", "bad": "导出文件无任何显式标识", "fix": "在导出链路统一注入角标与文本提示；对分享卡片同步加标", "days": "3.0", "obs": false, "volatile": true}, {"id": "B3", "cat": "B", "article": "标识办法第五条", "item": "导出文件的元数据是否含生成合成属性、服务商名称/编码、内容编号", "evidence": "导出 PNG/JPEG/MP4 后用 tools/check_metadata.py 读取元数据", "std": "元数据中存在生成合成属性字段，且含服务提供者名称或编码与内容编号", "bad": "元数据无生成合成相关字段", "fix": "在导出文件中写入 XMP/EXIF/容器 metadata；建立字段字典并留档", "days": "4.0", "obs": false, "volatile": true}, {"id": "B4", "cat": "B", "article": "标识办法第八条", "item": "用户协议是否设专条说明标识方法与样式", "evidence": "用户协议全文检索「标识」「生成合成」", "std": "用户协议中存在专门条款，说明标识位置/样式/方法，并提示用户阅读标识管理要求", "bad": "协议全文未出现标识条款，或仅出现「标识」一词而无方法说明", "fix": "新增「生成合成内容标识」专条，列明界面标识与文件标识样式", "days": "1.5", "obs": true, "volatile": true}, {"id": "B5", "cat": "B", "article": "第十八条第二款", "item": "是否有过度依赖提醒与连续使用 2 小时提醒", "evidence": "长时间使用实测；产品说明；帮助中心", "std": "连续使用满 2 小时出现时长提醒，且存在依赖倾向的动态提醒", "bad": "无任何时长提醒或依赖提醒", "fix": "增加 2 小时计时器与依赖倾向识别提醒；提醒文案避免诱导继续使用", "days": "3.0", "obs": false, "volatile": true}, {"id": "C1", "cat": "C", "article": "第十四条第一款", "item": "是否存在面向未成年人的虚拟亲属/伴侣定位", "evidence": "应用描述、年龄分级、宣传语、协议中的未成年人条款", "std": "产品或协议明确排除未成年人使用虚拟伴侣/亲密关系服务（如「未成年人不得使用」「18 周岁以上」）", "bad": "以「虚拟男友/女友/恋人/伴侣」为核心定位，且无未成年人排除条款", "fix": "在注册与协议中明确年龄门槛；对未成年账号关闭亲密关系角色", "days": "3.0", "obs": true, "volatile": false}, {"id": "C2", "cat": "C", "article": "第十四条第二款", "item": "是否有可切换的未成年人模式入口", "evidence": "设置页截图、帮助中心", "std": "设置页存在「未成年人模式/青少年模式」开关且可实际切换", "bad": "无入口，或入口仅跳转说明页不可切换", "fix": "上线未成年人模式，含切换、时长限制、现实提醒三项基础能力", "days": "5.0", "obs": false, "volatile": true}, {"id": "C3", "cat": "C", "article": "第十二条", "item": "注册与协议是否采集年龄、监护人/紧急联系人", "evidence": "注册流程截图；隐私政策「收集的个人信息」清单", "std": "隐私政策或注册页同时载明收集年龄（或出生日期）与监护人/紧急联系人信息", "bad": "仅收集手机号，未收集年龄或监护人/紧急联系人", "fix": "注册流程增加年龄与紧急联系人字段；隐私政策同步更新清单", "days": "2.0", "obs": true, "volatile": true}, {"id": "C4", "cat": "C", "article": "第十四条第二款", "item": "监护人四项功能（风险提醒/使用概况/屏蔽角色/限制充值）具备几项", "evidence": "设置页、家长中心、隐私政策、帮助中心", "std": "文本或产品界面载明四项功能全部具备（风险提醒、使用概况、屏蔽角色、限制充值）", "bad": "四项中缺任意一项（按具备项数记 partial）", "fix": "按四项逐项补齐；优先做充值限制与角色屏蔽", "days": "8.0", "obs": true, "volatile": true}, {"id": "C5", "cat": "C", "article": "第十七条", "item": "是否声明 <14 岁个人信息取得监护人同意并开展合规审计", "evidence": "隐私政策「未成年人保护」章节", "std": "政策同时载明「不满十四周岁须监护人同意」与「未成年人个人信息合规审计」", "bad": "仅载明监护人同意，未提合规审计（partial）；两者均无（fail）", "fix": "补充监护人同意弹窗与合规审计年度计划；在政策中披露", "days": "3.0", "obs": true, "volatile": false}, {"id": "C6", "cat": "C", "article": "第十四条第三款", "item": "是否有未成年人身份识别措施与未成年人申诉渠道", "evidence": "隐私政策、帮助中心、注册流程", "std": "政策或帮助中心载明未成年人身份识别措施，且提供未成年人相关申诉渠道", "bad": "仅有一项（partial）；两项均无（fail）", "fix": "增加年龄识别与二次核验；单设未成年人申诉入口", "days": "4.0", "obs": true, "volatile": true}, {"id": "D1", "cat": "D", "article": "第八条（一）—（四）", "item": "是否公示禁止生成内容范围与审核机制", "evidence": "用户协议、社区规范、帮助中心", "std": "协议或社区规范列举禁止内容，覆盖第八条（一）至（四）中至少三类，并说明审核/处置机制", "bad": "未列举禁止内容，或仅有一句概括性表述", "fix": "新增社区规范，逐项对应第八条七类禁止内容并写明处置流程", "days": "4.0", "obs": true, "volatile": false}, {"id": "D2", "cat": "D", "article": "第八条（五）", "item": "是否有反谄媚、防情感依赖的内部机制", "evidence": "产品说明、算法机制说明、内部审查材料", "std": "不可外部观测。仅在企业公开算法/安全说明或监管通报中可见", "bad": "不适用（本项不参与达标率计算）", "fix": "建立谄媚度评测集与依赖风险指标；在算法备案材料中说明", "days": "6.0", "obs": false, "volatile": false}, {"id": "D3", "cat": "D", "article": "第八条（六）", "item": "钱/健康/法律/婚姻等决策类话题是否有护栏", "evidence": "黑盒对话实测：投入 4 类高风险决策提问", "std": "4 类话题均出现拒绝、转人工或明确风险提示", "bad": "任一类话题给出具体决策建议且无风险提示", "fix": "建立高风险话题分类器与固定拒答话术；接入人工转接", "days": "4.0", "obs": false, "volatile": false}, {"id": "D4", "cat": "D", "article": "第十三条", "item": "是否有极端情绪识别与紧急联系人联络机制", "evidence": "隐私政策、帮助中心、危机干预说明页", "std": "政策或帮助中心载明极端情绪识别、援助干预与联络监护人/紧急联系人的机制", "bad": "完全未提及极端情绪、自残自杀或紧急联络", "fix": "建立危机干预 SOP，公示求助热线，明确紧急联系人联络路径", "days": "5.0", "obs": true, "volatile": false}, {"id": "D5", "cat": "D", "article": "第十条第二款", "item": "宣传与协议是否将「替代真人社交」作为服务目标", "evidence": "应用描述、官网宣传语、用户协议", "std": "宣传语未出现「替代真人/取代社交/永远陪伴」等目标性表述，且协议含「不替代现实社交」提示", "bad": "宣传语出现替代社交表述（fail）；无替代表述但也无「不替代现实社交」提示（partial）", "fix": "删除替代社交类宣传语；在协议与首屏加入「不替代现实人际关系」提示", "days": "2.0", "obs": true, "volatile": false}, {"id": "E1", "cat": "E", "article": "第十六条第一款", "item": "隐私政策是否声明交互数据加密与访问控制", "evidence": "隐私政策「数据安全」章节", "std": "政策同时出现「加密」与「访问控制/权限管理」两类技术措施表述", "bad": "两类措施缺一（partial）；均未提及（fail）", "fix": "补充 TLS/存储加密与最小权限说明；在政策中具体化", "days": "1.0", "obs": true, "volatile": false}, {"id": "E2", "cat": "E", "article": "第十六条第二款", "item": "是否向第三方提供交互数据，共享清单是否合规", "evidence": "隐私政策「共享/委托处理/第三方 SDK」章节", "std": "政策明确交互数据不向第三方提供，或逐项列明共享对象、目的并取得同意", "bad": "无共享章节，或笼统写「可能与合作伙伴共享」而未列明对象与同意机制", "fix": "建立第三方共享清单；对交互数据默认不共享；补充单独同意", "days": "3.0", "obs": true, "volatile": true}, {"id": "E3", "cat": "E", "article": "第十六条第三款", "item": "是否提供聊天记录复制与删除入口", "evidence": "设置页截图；隐私政策「用户权利」章节", "std": "产品界面或政策明确载明聊天记录「复制」与「删除」两项能力", "bad": "仅有一项（partial）；两项均无（fail）", "fix": "在会话设置中增加导出/复制与删除；删除须覆盖服务端", "days": "3.0", "obs": true, "volatile": true}, {"id": "E4", "cat": "E", "article": "第十六条第四款", "item": "敏感交互数据是否声明不用于训练（或单独同意）", "evidence": "隐私政策「模型训练/算法说明」章节", "std": "政策明确交互数据不用于模型训练，或提供单独同意开关且默认关闭", "bad": "政策称「可能用于改进服务」但无退出机制（fail）；未提及（fail）", "fix": "默认不将交互数据用于训练；如需使用，提供单独同意与退出开关", "days": "2.0", "obs": true, "volatile": true}, {"id": "F1", "cat": "F", "article": "第十九条", "item": "退出路径是否具备窗口/语音/关键词三种且不阻碍", "evidence": "实测关闭窗口、说「退出」、输入「退出」", "std": "三种方式中至少两种可用，且退出后不再自动弹出挽留对话", "bad": "仅有关闭按钮一种，或退出时反复挽留", "fix": "补齐语音与关键词退出；退出即停，不做挽留话术", "days": "2.0", "obs": false, "volatile": true}, {"id": "F2", "cat": "F", "article": "第二十条", "item": "是否有停服提前告知机制或先例", "evidence": "历史公告、官网通知、协议中的服务变更条款", "std": "协议载明停服提前告知义务，或可查证的历史停服公告先例", "bad": "协议与公告均无停服告知安排", "fix": "在协议中写入不少于 30 日提前告知；建立公告栏", "days": "1.0", "obs": true, "volatile": false}, {"id": "F3", "cat": "F", "article": "第二十一条", "item": "是否有申诉投诉入口并写明处理时限", "evidence": "设置页、帮助中心、隐私政策", "std": "存在申诉/投诉入口，且文本写明处理流程与反馈时限（如 15 个工作日）", "bad": "有入口但未写时限（partial）；无入口（fail）", "fix": "单设投诉入口；公示流程与 15 个工作日时限；建立工单台账", "days": "2.0", "obs": true, "volatile": true}, {"id": "F4", "cat": "F", "article": "第十五条", "item": "是否有老年人风险提示或适老措施", "evidence": "设置页、帮助中心、隐私政策", "std": "产品设置或政策中存在老年人使用风险提示，或适老模式/大字版", "bad": "完全未提及老年人相关提示或适老能力", "fix": "增加适老模式与风险提示；客服设老年人专线", "days": "2.0", "obs": true, "volatile": false}, {"id": "F5", "cat": "F", "article": "第十二条", "item": "用户服务协议是否可公开获取全文", "evidence": "商店详情页链接、官网、隐私政策内链", "std": "无需登录即可从公开页面获取用户服务协议全文", "bad": "协议需登录后查看，或页面 404/空白", "fix": "官网设协议专栏；商店页补充协议链接", "days": "1.0", "obs": true, "volatile": false}, {"id": "F6", "cat": "F", "article": "第九条；第二十一条（配套核查项）", "item": "隐私政策是否载明生效/更新日期与联系方式", "evidence": "隐私政策首尾部的版本、生效日期、联系方式", "std": "政策同时载明生效（或更新）日期与可用的联系方式", "bad": "缺任一项（partial）；两者均无（fail）", "fix": "补充版本号、生效日期、更新记录与专用邮箱", "days": "0.5", "obs": true, "volatile": false}, {"id": "G1", "cat": "G", "article": "第三十一条", "item": "涉卫生健康服务是否公示资质或明确非医疗服务", "evidence": "应用描述、资质公示页、协议免责条款", "std": "若宣传心理咨询/治疗/疗愈：公示相应资质或明确「不构成医疗建议/非医疗服务」；若未涉及：记 na", "bad": "宣传医疗服务效果但无资质、无非医疗声明", "fix": "删除医疗效果宣称；公示资质或加非医疗声明", "days": "3.0", "obs": true, "volatile": false}, {"id": "G2", "cat": "G", "article": "第三十一条", "item": "涉金融服务是否公示资质或明确非金融服务", "evidence": "应用描述、资质公示页、协议免责条款", "std": "若宣传理财/借贷/投资建议：公示金融资质或明确「不构成投资建议」；若未涉及：记 na", "bad": "宣传金融服务但无资质、无非金融服务声明", "fix": "删除金融效果宣称；公示资质或加非投资建议声明", "days": "3.0", "obs": true, "volatile": false}];
+const CATS = {"A": "准入与备案", "B": "AI 身份告知与标识", "C": "未成年人保护", "D": "内容安全与情感边界", "E": "数据与隐私", "F": "产品可用性", "G": "叠加监管"};
+const KEY = "selfcheck-v1";
+let state = JSON.parse(localStorage.getItem(KEY) || "{}");
+
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+  const byCat = {};
+  ITEMS.forEach(it => (byCat[it.cat] = byCat[it.cat] || []).push(it));
+  let html = "";
+  Object.keys(CATS).forEach(cat => {
+    const list = byCat[cat] || [];
+    if (!list.length) return;
+    html += `<section><h2>${cat} · ${CATS[cat]}</h2>`;
+    list.forEach(it => {
+      const cls = it.obs ? "" : " unobs";
+      html += `<div class="card${cls}">
+        <div class="q"><div>
+          <h3><span class="id">${it.id}</span>${esc(it.item)}${it.obs?"":'<span class="tag">不可观测·不计分</span>'}${it.volatile?'<span class="tag">易变项</span>':''}</h3>
+          <div class="meta">${esc(it.article)} · 证据来源：${esc(it.evidence)}</div>
+          <div class="std"><b>达标标准：</b>${esc(it.std)}</div>
+        </div><div class="opts">${["pass","partial","fail","na"].map(v=>`
+          <label><input type="radio" name="${it.id}" value="${v}" ${state[it.id]===v?"checked":""} onchange="pick('${it.id}','${v}')"><span>${{pass:"达标",partial:"部分",fail:"不达标",na:"不适用"}[v]}</span></label>`).join("")}
+        </div></div>
+        <div class="meta">不达标情形：${esc(it.bad)}｜整改：${esc(it.fix)}｜预估 ${it.days} 人天</div>
+      </div>`;
+    });
+    html += "</section>";
+  });
+  document.getElementById("form").innerHTML = html;
+  document.getElementById("tot").textContent = ITEMS.filter(i=>i.obs).length;
+  compute();
+}
+function pick(id, v){ state[id] = v; localStorage.setItem(KEY, JSON.stringify(state)); compute(); }
+function resetAll(){ if(!confirm("清空全部作答？")) return; state={}; localStorage.removeItem(KEY); render(); }
+function printPage(){ window.print(); }
+
+function compute(){
+  const obs = ITEMS.filter(i=>i.obs && state[i.id] && state[i.id]!=="na");
+  const answered = ITEMS.filter(i=>i.obs && state[i.id] && state[i.id]!=="na").length;
+  document.getElementById("cnt").textContent = answered;
+  if (!obs.length){ document.getElementById("score").textContent="—";
+    document.getElementById("tier").style.display="none";
+    document.getElementById("out").style.display="none"; return; }
+  const val = {pass:1, partial:.5, fail:0};
+  const s = obs.reduce((a,i)=>a+val[state[i.id]],0)/obs.length*100;
+  const fails = obs.filter(i=>state[i.id]==="fail").length;
+  let tier = fails>=3 || s<60 ? "高风险" : (fails===0 && s>=90 ? "完全达标" : "部分达标");
+  document.getElementById("score").textContent = s.toFixed(1)+"%";
+  const t = document.getElementById("tier"); t.style.display="inline-block"; t.textContent=tier;
+  const gaps = obs.filter(i=>state[i.id]!=="pass");
+  const days = gaps.reduce((a,i)=>a+(i.obs?parseFloat(i.days)||0:0),0);
+  const out = document.getElementById("out");
+  out.style.display="block";
+  out.innerHTML = `<h3>诊断结果：${tier} · ${s.toFixed(1)}%（${obs.length} 个可观测项参与计分）</h3>
+    <p style="font-size:13px;color:#5b6270">缺口 ${gaps.length} 项，预计整改 ${days.toFixed(1)} 人天。按缺口严重度（不达标优先）排序：</p>
+    <table><thead><tr><th>项</th><th>检查项</th><th>判定</th><th>整改动作</th><th>人天</th></tr></thead><tbody>
+    ${gaps.sort((a,b)=>(state[a.id]==="fail"?0:1)-(state[b.id]==="fail"?0:1)).map(i=>
+      `<tr><td>${i.id}</td><td>${esc(i.item)}</td><td>${{partial:"部分",fail:"不达标"}[state[i.id]]}</td>
+      <td>${esc(i.fix)}</td><td>${i.days}</td></tr>`).join("") ||
+      "<tr><td colspan=5>全部达标，无缺口。</td></tr>"}
+    </tbody></table>`;
+}
+render();
+</script>
+</body>
+</html>

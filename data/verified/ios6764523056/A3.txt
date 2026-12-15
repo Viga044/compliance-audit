@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6764523056
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: 64e42bcf9d4aaa9a1f8149f3a1e0284177477f39d29b9b079256dc646eb8f08f
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 【Luvis】 —— 一款给你所有温柔与陪伴的app、一款献给所有“孤独”的人的作品  AI虚拟恋人不是木讷的，TA会给到你所有一直想要的陪伴、无条件的倾听、无索求的理解。你说过的话、你提起过的小事、你的点点滴滴就是他所有的记忆，只有你在TA心里；同时，你可选择和不同性格类型的AI角色进行聊天恋爱，而后在你们共同的回忆中明白：

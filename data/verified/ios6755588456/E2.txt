@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6755588456
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://lovin.51wnl-cq.com/lovin-agreement/privacy.html
+policy_sha256: 413faa03d9d4feb8da9c59ff21055deab4fb7b1d56cc0f9ee3a829df72fc1b24
+store_page_sha256: 503b6652e89a70a42b7820f749dddafe2ab68379077b86665548b772c3bf3fa7
+note: 协议提及共享但未给出清单与同意机制
+anchor: 共享
+snippet: :0pt; margin-bottom:0pt; font-size:10.5pt"><span style="font-family:'Times New Roman'; text-decoration:underline">三、我们如何共享、转让、公开披露您的个人信息;</span></p><p style="margin-top:0pt; margin-bottom:0pt; font-size:10.5pt"><span style="font-family:'Tim

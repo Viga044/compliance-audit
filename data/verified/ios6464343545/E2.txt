@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6464343545
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://cdn.hddgood.com/banban/policy.html
+policy_sha256: 273bc4876fd368128770471976e45bad41b095f980cbc3b82c20ea5798bcf17b
+store_page_sha256: 2194fb0bc3c95d13d7b1d2e0a60dcb74ed1c2cae14bb7183b0c059bb2148e014
+note: 协议提及共享但未给出清单与同意机制
+anchor: 共享
+snippet: SID/BSSID、附近的WiFi/WiFi扫描结果等,可详见下文,我们会明确向您告知收集使用该等信息的目的和方式。 为保证我们产品或服务的正常运行,我们可能会接入由第三方提供的软件开发包(SDK)及其他类似程序以实现相关目的。我们向第三方共享的个人信息场景可查看文末的《第三方SDK目录》。 您有权访问、更正、删除您的个人信息,改变您的授权范围并有权注销您的账号。您可以通过我的伴伴App个人主页、设置等行使您的上述权利。您可通过我的伴伴网站或App上提供的联系方式、在线客服、

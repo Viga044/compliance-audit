@@ -1,0 +1,9 @@
+item: E3
+app_id: ios6469440978
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://rengong.yuetaokx.com/#/agreementInfo?id=2
+policy_sha256: ba722f2a63929fde8ee373c5a46284ff1c857b224e7b0c54c37e8e2ed99e8f6b
+store_page_sha256: 6f9e7bf2c2da24dbb30b285a15b7971f9dc5c9ee2e53def4d659973c8332b415
+note: 未见交互记录复制与删除入口说明
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 本應用非常重視用戶隱私政策並嚴格遵守相關的法律規定。請您仔細閱讀《隱私政策》後再繼續使用。如果您繼續使用我們的服務,表示您已經充分閱讀和理解我們協議的全部內容。 本app尊重並保護所有使用服務用戶的個人隱私權。為了給您提供更準確、更優質的服務,本應用會按照本隱私權政策的規定使用和披露您的個人信息。除本隱私權政策另有規定外,在未征得您事先許可的情況下,本應用不會將這些信息對外披露或向第三方提供。本應

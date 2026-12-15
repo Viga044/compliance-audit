@@ -1,0 +1,9 @@
+item: D1
+app_id: ios1631169735
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.lifelight.me/terms
+policy_sha256: 4f8a8c5a300b4d440ff4282876f681d40bc0da89760c53597554456a3d9f4a94
+store_page_sha256: 184d3529914902d3cdc48d479f88bc588d17f07929a0d046301a93af9bfa5465
+note: 协议未列举禁止生成内容范围
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><meta http-equiv="Content-Language" content="en"/><meta name="apple-itunes-app" content=

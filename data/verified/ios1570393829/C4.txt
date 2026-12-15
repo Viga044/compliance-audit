@@ -1,0 +1,9 @@
+item: C4
+app_id: ios1570393829
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.smilemiao.com/agreement_v2/agreement/
+policy_sha256: f47d8574cdfae182678fdbdca4708700c4d0f26f78892ca6baef66d4df4101cb
+store_page_sha256: 1409e581e33af2a0481f1bc04bcaae758d5eb34fdcc15c8b01dd179ef914482f
+note: 仅覆盖 1/4 项：屏蔽角色
+anchor: 屏蔽角色
+snippet: 

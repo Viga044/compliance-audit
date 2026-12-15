@@ -1,0 +1,9 @@
+item: C3
+app_id: ios6738695904
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://lulucare.app/privacy/zh
+policy_sha256: 2d23fd2cb6b7d0865bc59745d7f0f3c7aa0338166e41899f1529e4ea6b007efa
+store_page_sha256: 2205f45f817f7e688989aab704894afe341fd9944abeac3071d36177e0337df6
+note: 仅载明 生日，缺另一项
+anchor: 生日
+snippet: re 的网络在传输请求时会处理你的 IP 地址和浏览器信息;我们不会把它们存入这些记录。 你主动提供的内容:对话消息、你选择发送的图片、语音输入及转写文本、手记、反馈和客服沟通。语音输入可能会发送给语音服务提供方完成转写。 个人资料:昵称、生日、性别、自我介绍、偏好或希望 LuluCare 避免的话题等选填信息。 购买信息:商品、订单、交易、金额、币种和权益状态。支付由 Apple、Google Play、支付宝、华为或对应渠道的支付服务完成;我们不会获得你的完整银行卡号或支

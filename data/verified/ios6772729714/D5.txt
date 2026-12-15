@@ -1,0 +1,9 @@
+item: D5
+app_id: ios6772729714
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://oc.thesoulone.com/privacy
+policy_sha256: 210abc112b7bf199225f243d2f1809fbf4c6a660eb22a36891eba0843677dbe8
+store_page_sha256: 617bfb87562aca7684c5a12f7b577f5a1d36021a751bd5e610b91bba88958a59
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: OnlyCrush · 隐私政策 OnlyCrush OnlyCrush 隐私政策 最近更新日期 2026年12月7日 生效日期 2026年5月24日 版本 v2.7 本次及近期更新了什么 v2.7(2026年12月7日):补充小红书聚光广告归因与转化回传说明(Android 端使用 OAID 摘要;iOS 2.3.7 及以上版本仅在你经「App 跟踪透明度(ATT)」系统弹窗点击「允许」后使用 

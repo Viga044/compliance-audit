@@ -1,0 +1,9 @@
+item: A1
+app_id: ios6775772194
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://aistarfriend.com/src/pages/privacy.html
+policy_sha256: 0df60f85c25bad2a67156137e5fc3a7cacee60b00e98c6a6378c6722a13425bf
+store_page_sha256: 90e1868a0bb4722965f041b741e7f07f433afc167450c9ef836ec97e5002e170
+note: 协议提及备案但未给出可核验的备案号
+anchor: 备案
+snippet: ,您在此同意向北京市海淀区人民法院提起诉讼。 如果有管辖权的任何法院裁定或判决本政策的任何条款无效,则该条款将从本政策中移除,但该条款的无效不影响本政策其余条款的效力。本政策的其余条款将继续执行。 ✦ 星朋友 | 北京慧聆智家科技有限公司 备案号: 京ICP备2024046448号-4 Copyright © 2026 北京慧聆智家科技有限公司 版权所有 返回首页

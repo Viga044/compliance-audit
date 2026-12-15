@@ -1,0 +1,11 @@
+item: E3
+app_id: ios6749265472
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.songguoshike.com/privacy-policy.html
+policy_sha256: 94f4da52d5ee47e5a087a4ff432f94e41189eb2e65231f7614fe15c79c874a68
+store_page_sha256: bbd79a9020891f975a56797096451212320cf9aff7483134d0b856e669ff38a3
+note: 载明聊天记录复制/导出与删除入口
+anchor: 复制
+snippet: 信息的内容或系统日志,但不会主动识别该等信息是否为你的个人信息。只要你不删除你公开发布的信息,该信息可能会一直留存在公众领域;在一些情况下,即使你删除你公开发布的信息,该等信息仍可由其他用户或与公司没有关联及不受公司控制的第三方独立地缓存、复制或储存,或通过其他用户或第三方在公众领域保存。例如,当你将你在松果时刻的发布内容转发到其他互联网平台,该平台将独立地展示、缓存或保存你转发的内容,而相应的页面将不受公司的控制。</p> <p style="margin-left: 20
+anchor: 删除
+snippet: iption" content="松果时刻隐私政策"> <title>隐私政策 - 松果时刻</title> <link rel="stylesheet" href="css/style.css"> <style> /* 增加特定样式以支持删除线和高亮 */ del { text-decoration: line-through; color: #999; } mark { background-color: #ffeb3b; color: #000; } </style> 

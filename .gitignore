@@ -1,0 +1,14 @@
+# 敏感信息：不公开
+data/outreach/
+data/raw/*.log
+*.log
+data/raw/appstore/dryrun*.json
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 临时
+*.tmp
+~$*

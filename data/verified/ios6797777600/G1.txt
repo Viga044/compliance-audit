@@ -1,0 +1,9 @@
+item: G1
+app_id: ios6797777600
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://wemate.me/legal/privacy
+policy_sha256: c438593a487b3b6d14fb77fe133cb34f2dd28b536e86d7e6548e7211096fa0eb
+store_page_sha256: edba58207fd0df109e08cfd4df35d5f57b5fc9c60f8554a8e79bde36f95ab164
+note: 未涉足卫生健康服务，不适用
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 隐私政策 隐私政策 更新日期:2026年12月7日 生效日期:2026年12月14日 欢迎使用 WeMate 软件及服务(以下简称“本服务”)! 本服务由武汉达友网络科技有限公司(以下简称“本公司”、“本平台”、“我们”)向您提供。我们充分理解个人信息对您来说至关重要,我们承诺将严格遵守法律法规,遵循隐私保护原则,竭尽全力保护您的个人信息安全,为您提供安全、可靠的服务。 阅读提示: 1. 您知晓并

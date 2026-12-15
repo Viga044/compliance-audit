@@ -1,0 +1,9 @@
+item: D4
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 未见极端情绪识别与紧急联系人机制说明
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html> <html lang="zh-CN"> <head> <meta name="viewport" content="width=device-width, initial-scale=1" /> <meta charset="utf-8" /> <title>独响 隐私政策</title> <style> :root { color-scheme: light da

@@ -1,0 +1,9 @@
+item: B4
+app_id: ios6738695904
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://lulucare.app/privacy/zh
+policy_sha256: 2d23fd2cb6b7d0865bc59745d7f0f3c7aa0338166e41899f1529e4ea6b007efa
+store_page_sha256: 2205f45f817f7e688989aab704894afe341fd9944abeac3071d36177e0337df6
+note: 协议提及「标识」但未说明生成合成内容的标识方式
+anchor: 标识
+snippet: 区和你选择使用的功能。 账号与登录信息:LuluCare 会为你创建内部账号。如果当前版本提供手机号、Apple 登录或 Google 登录,并且你选择或被要求使用相应方式,我们会处理手机号,或 Apple / Google 提供的稳定账号标识。我们不会获得你的 Apple 或 Google 密码。短信验证码和验证任务仅用于验证手机号,并会在较短时间后失效。 设备与应用信息:设备型号、操作系统与应用版本、系统语言、时区、商店或安装渠道、IP 地址等网络信息,以及 iOS 的 

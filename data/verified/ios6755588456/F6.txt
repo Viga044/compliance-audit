@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6755588456
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://lovin.51wnl-cq.com/lovin-agreement/privacy.html
+policy_sha256: 413faa03d9d4feb8da9c59ff21055deab4fb7b1d56cc0f9ee3a829df72fc1b24
+store_page_sha256: 503b6652e89a70a42b7820f749dddafe2ab68379077b86665548b772c3bf3fa7
+note: 载明生效/更新日期（2025年12月17日）与联系方式
+anchor: 2025年12月17日
+snippet: ; font-size:10.5pt"><span style="font-family:'Times New Roman'">发布日期</span><span style="font-family:'Times New Roman'">:2025年12月17日</span></p><p style="margin-top:0pt; margin-bottom:0pt; font-size:10.5pt"><span style="font-family:'Times New
+anchor: @
+snippet: 读过程中,对本政策有任何疑问,可联系我们的客服咨询, 请通过</span><span style="font-family:'Times New Roman'">&nbsp;</span><a href="mailto:heyongchen@youloft.com" style="text-decoration:none"><span style="font-family:'Times New Roman'; font-weight:bold; text-decoration

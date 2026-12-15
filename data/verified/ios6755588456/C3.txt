@@ -1,0 +1,11 @@
+item: C3
+app_id: ios6755588456
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://lovin.51wnl-cq.com/lovin-agreement/privacy.html
+policy_sha256: 413faa03d9d4feb8da9c59ff21055deab4fb7b1d56cc0f9ee3a829df72fc1b24
+store_page_sha256: 503b6652e89a70a42b7820f749dddafe2ab68379077b86665548b772c3bf3fa7
+note: 协议同时载明 实名 与 监护人 字段
+anchor: 实名
+snippet: 法律法规相关要求,保障你或其他用户的安全,或维护功能/ 服务的安全稳定,</span><span style="font-family:'Times New Roman'; font-weight:bold">在你使用身份认证的功能或开通需实名认证的功能或服务时,根据相关法律法规,你可能需要提供你的真实身份信息(真实姓名、身份证号码,根据实名方案可能有所不同,以实际页面展示为准,以下简称为“实名信息”)以完成实名验证</span><span style="font-famil
+anchor: 监护人
+snippet: 0.5pt"><span style="font-family:'Times New Roman'">我们高度重视未成年人个人信息的保护。本软件主要面向成年人使用,原则上不向未成年人开放。如您是未成年人,在使用本软件之前,需事先获得您的法定监护人明确同意,并通过电子邮件通知我们。我们将根据国家相关法律法规,严格保护未成年人的个人信息。</span></p><p style="margin-top:0pt; margin-bottom:0pt; font-size:10.5pt

@@ -1,0 +1,32 @@
+{
+ "app_id": "ios6755435407",
+ "store": "appstore_cn",
+ "tier": "tail",
+ "collected_at": "2026-12-13T00:36:47+08:00",
+ "store_url": "https://apps.apple.com/cn/app/id6755435407",
+ "status": "failed",
+ "error": "GET failed https://apps.apple.com/cn/app/id6755435407: HTTP Error 429: Unknown",
+ "policy_status": "no_public_policy",
+ "policy_chars": 0,
+ "policy_sha256": null,
+ "store_sig": "b488a0e2d2a4e931d5e34c9edfeaf54e6f4622c296002051d722413db0306cd9",
+ "policy_text_sha256": null,
+ "version": "1.7.0",
+ "currentVersionReleaseDate": "2026-12-04T22:07:21Z",
+ "releaseNotes": "新增了好玩功能",
+ "description": "活人感超强、长期记忆的 AI 密友\n\n【核心功能】\n1. 角色与现实时间同频，你和 ta 的互动更真实\n2. 自动形成长期记忆，记录与你的点点滴滴\n3. 互动活人感超强，经过千万次的对话调试，只为你感受到最真实的心灵互动\n4. 表情包、发图片、发动态、自定义聊天气泡、角色主动发消息等社交玩法全面满足\n5. 全网首创角色旅行玩法，ta 和你分享旅行的所见所闻\n\nta 正在 DreamLove 安静地等你的到来，期待着与你发生完美的邂逅~\n\n立即下载，与 ta 同行\n\n隐私政策及用户协议可在应用内查看",
+ "screenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/a8/ad/85a8ada6-f02d-0d4c-605d-27ddd88b3936/1-1242x2688.jpg/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/e7/91/e9e7914d-79e0-f4c9-cbe4-86203b49afbd/4-1242x2688.jpg/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/0f/d8/820fd884-c0f7-64e4-0b85-2cedcdb9460c/1.5-1242x2688.jpg/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/f5/d9/baf5d94d-b2c1-1147-a328-1a1d83116c37/2-1242x2688.jpg/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/12/6f/11126fcf-6b26-4600-29fb-c88188cbc3b5/3-1242x2688.jpg/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/a2/a7/c6a2a7c5-6eb8-9e87-bd80-69e599c4df5e/4-1242x2688.jpg/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/49/eb/a449eb04-9672-01b1-8c66-449298449411/5-1242x2688.jpg/320x480bb.jpg"
+ ],
+ "trackName": "DreamLove-角色互动剧情体验",
+ "averageUserRating": 4.33617,
+ "userRatingCount": 470,
+ "primaryGenreName": "Lifestyle",
+ "store_page_sha256": "b488a0e2d2a4e931d5e34c9edfeaf54e6f4622c296002051d722413db0306cd9"
+}

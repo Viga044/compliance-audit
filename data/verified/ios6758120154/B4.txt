@@ -1,0 +1,9 @@
+item: B4
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 协议提及「标识」但未说明生成合成内容的标识方式
+anchor: 标识
+snippet: </strong></p> <ol> <li>公司拥有MoMood的所有权,包括其中的著作权、商标权、专利及专利申请权。MoMood受中华人民共和国著作权法的保护,用户不得删除或以其他方式改变MoMood上附带的版权、商标或其他所有权声明或标识。用户不得对MoMood进行反向工程、反向编译或反汇编,不得试图进行任何获得MoMood源代码的访问或行为,不得发行、出租、信息网络传播、翻译MoMood软件。</li> <li>MoMood的用户不能侵犯包括他人的著作权在内的知识产权

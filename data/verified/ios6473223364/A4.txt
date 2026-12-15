@@ -1,0 +1,9 @@
+item: A4
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 商店开发者「Beijing Burst Fruit Technology Co., Ltd」未在协议运营主体中找到对应（协议载明：北京暴裂果实科技有限公司）
+anchor: 北京暴裂果实科技有限公司
+snippet:  text-body-1 mb-4" style="text-indent: 2em"> 欢迎您访问我们的产品。 <strong> 独响 </strong>(包括App及网站等产品提供的服务,以下简称"产品和服务")是由 <strong> 北京暴裂果实科技有限公司 </strong>(以下简称"我们")开发并运营的。 确保用户的数据安全和隐私保护是我们的首要任务, 本隐私政策载明了您访问和使用我们的产品和服务时所收集的数据及其处理方式。 </div> <div class="

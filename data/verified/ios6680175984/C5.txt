@@ -1,0 +1,9 @@
+item: C5
+app_id: ios6680175984
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lighteryou.cn/app/terms_zh.html
+policy_sha256: 367e2d90acaa328ed4f2ffe62fc8d0669ff9cd6ec73b002a307ef2ef67825953
+store_page_sha256: 847d6bd1e2d5f11c544542daa3a911294c88b202b4cc58c4cc72f7885350b96a
+note: 未见 <14 岁个人信息监护人同意条款
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: Moor AI 用户协议 一. 协议条款的确认及接受 Moor AI(可在iOS系统及Android系统中运行的名为“Moor AI”的应用程序,以下简称"本网站"或“Moor AI”)由云语智能科技(杭州)有限公司(包括其关联机构,以下合称“本公司”)运营并享有完全的所有权及知识产权等权益,本网站提供的服务将完全按照其发布的条款和操作规则严格执行。 您确认同意本协议(协议文本包括《Moor AI

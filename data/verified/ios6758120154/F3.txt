@@ -1,0 +1,11 @@
+item: F3
+app_id: ios6758120154
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://momood.gmiao.com/momood/agreement/protocol.html
+policy_sha256: b69954d2e3815ab06337a26c4004dbb9e977d79d56ef0893c1ca2286d6bae669
+store_page_sha256: e89a3900a79517e89f7da3d1eade9c182c004bc947a55dddd69a79a9c32c36ea
+note: 有投诉入口并写明处理时限（24小时内）
+anchor: 投诉
+snippet: 号创建的虚拟角色、对话内容、发布过的文章、评论等。注销行为操作后无法撤销,请用户谨慎申请。</strong></p> <p>&nbsp;</p> <p><strong>4</strong><strong>.</strong><strong>投诉</strong><strong>、举报制度</strong></p> <p>如果您认为MoMood中的提问、评论或其他信息、资料、内容等存在违反法律法规及MoMood平台相关管理规定的,涉嫌侮辱或者诽谤他人,或者侵犯您或第三方的商标权
+anchor: 24小时内
+snippet: p> <p><strong>二、平台管理</strong></p> <p>MoMood存在专门的内容审核团队对用户发布的内容进行审核,用户也可通过举报的方式对使用过程中发现的不良内容进行举报。一旦发现发布违反MoMood规定的内容,我们将于24小时内删除内容并对违规用户进行处理。</p> <ol> <li>作弊行为与处罚方法</li> </ol> <p>(1)作弊的行为包括但不限于通过利用系统漏洞获取优惠或做异常使用、违规贩卖优惠券、使用第三方代充糖果(即非官网渠道)等。</

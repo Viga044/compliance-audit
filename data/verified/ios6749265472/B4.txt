@@ -1,0 +1,9 @@
+item: B4
+app_id: ios6749265472
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.songguoshike.com/privacy-policy.html
+policy_sha256: 94f4da52d5ee47e5a087a4ff432f94e41189eb2e65231f7614fe15c79c874a68
+store_page_sha256: bbd79a9020891f975a56797096451212320cf9aff7483134d0b856e669ff38a3
+note: 协议提及「标识」但未说明生成合成内容的标识方式
+anchor: 标识
+snippet: 容。</p> <h4>1.1.2游客模式</h4> <p>如果你不注册成为松果时刻用户,你可以以游客身份浏览松果时刻用户发布的部分内容。在这种情况下,我们需要收集你的如下信息,用于保障软件与服务的安全运行:你的硬件型号、操作系统版本号、设备标识符(Android如AndroidID、OAID、IMSI、SIM卡信息(如ICCID)、GAID、硬件序列号(SN),iOS如IDFV、IDFA;不同的标识符在有效期内是否可由用户重置以及获取方式方面会有所不同)、网络设备硬件地址(设

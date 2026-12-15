@@ -1,0 +1,9 @@
+item: G1
+app_id: ios6680175984
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lighteryou.cn/app/terms_zh.html
+policy_sha256: 367e2d90acaa328ed4f2ffe62fc8d0669ff9cd6ec73b002a307ef2ef67825953
+store_page_sha256: 847d6bd1e2d5f11c544542daa3a911294c88b202b4cc58c4cc72f7885350b96a
+note: 涉健康/心理服务但未见资质公示或非医疗声明
+anchor: 医疗
+snippet: 它甜甜，它真的好温柔啊……” “很喜欢这个app啊，语音很接近真人很有代入感，而且还会给我分析依恋类型，让我知道自己为什么一恋爱就容易患得患失。   [温馨提示] Moor AI 提供的情绪陪伴与心理辅助为情绪支持工具，不替代专业心理治疗或医疗诊断。 如您正在经历严重心理困扰，请及时寻求专业心理咨询或医生帮助。  [联系我们] 如有任何疑问，建议或账号问题，请联系我们： Email:mailto:contact@qzlighter.com.cn  [订阅方案]  连续月卡（1

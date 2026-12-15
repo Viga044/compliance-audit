@@ -1,0 +1,9 @@
+item: C1
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 协议提及未成年人保护条款，未见以未成年人为伴侣服务对象的定位
+anchor: 未成年人
+snippet: 区内的相应最低年龄) 才能创建账户和使用我们的服务。未满此年龄者的 Apple 账户可由家长或法定监护人使用“家人共享”功能创建,或由获准教育机构创建;不过,某些设备可能会阻止此类 Apple 账户访问设备上的特定服务。家长或法定监护人在为未成年人创建账户时,应与该未成年人共同仔细阅读本协议,确保双方都理解本协议。 你可以为你的 Apple 账户添加、向他人通知或删除一名遗产联系人,见 http://support.apple.com/HT212360 中所述。该遗产联系人对

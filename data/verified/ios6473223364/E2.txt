@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 协议载明共享情形但以概括同意为主，未见具体共享清单
+anchor: 共享
+snippet: policy-nav" aria-label="隐私政策目录"> <strong>快速查阅</strong> <a href="#collection">个人信息收集与使用</a> <a href="#ad-sdks">广告 SDK 与信息共享</a> <a href="#ohos-oaid">鸿蒙版应用 OAID 说明</a> <a href="#storage">信息存储与保护</a> <a href="#sharing">共享、转让与披露</a> <a href="#c

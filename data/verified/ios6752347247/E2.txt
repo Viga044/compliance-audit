@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6752347247
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://sjzjingwu.cn/xingchong/agreement
+policy_sha256: 32e621cdd18b617ecfe2f80e07419a5d443c2d1e07c5adeee82942ef4913f7ad
+store_page_sha256: b601919e3f9a241503a8815f118e64a606758f27af94862995249630d09fa4ac
+note: 协议声明不向第三方提供交互数据（或列明例外）
+anchor: 不向第三方
+snippet: 

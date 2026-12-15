@@ -1,0 +1,9 @@
+item: A1
+app_id: ios6758300285
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://post.jellow.club/bubblyyonghu
+policy_sha256: 061e70d7e960c7c7c8ca5b92a13085a22bd70e790cbeb4de573ddabb8465def0
+store_page_sha256: df9e41d4318b1cd0dbdad60ee2c0c02127a755cedb53e3157d7f4a6896c50fe2
+note: 全部公开页面均未出现算法备案号
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: Bubbly用户协议 Skip to content Bubbly用户协议 更新日期:2026年02月06日 如需升级最新版本app,请前往软件商店,搜索:Bubbly 《Bubbly软件许可及服务协议》(以下简称“本协议”)是由您与Bubbly(以下简称“本软件”)运营方就使用本软件产品和服务所达成的协议。 在您开始使用本软件产品和服务之前,请您务必审慎阅读本协议及本软件运营方公布的 《本软件隐

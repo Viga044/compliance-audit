@@ -1,0 +1,11 @@
+item: F6
+app_id: ios6758300285
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://post.jellow.club/bubblyyonghu
+policy_sha256: 061e70d7e960c7c7c8ca5b92a13085a22bd70e790cbeb4de573ddabb8465def0
+store_page_sha256: df9e41d4318b1cd0dbdad60ee2c0c02127a755cedb53e3157d7f4a6896c50fe2
+note: 载明生效/更新日期（2026年02月06日）与联系方式
+anchor: 2026年02月06日
+snippet: Bubbly用户协议 Skip to content Bubbly用户协议 更新日期:2026年02月06日 如需升级最新版本app,请前往软件商店,搜索:Bubbly 《Bubbly软件许可及服务协议》(以下简称“本协议”)是由您与Bubbly(以下简称“本软件”)运营方就使用本软件产品和服务所达成的协议。 在您开始使用本
+anchor: @
+snippet: 其相关服务。您下载、安装、获取本软件账号等使用本软件产品及服务的行为将被视为您已充分理解并同意签署本协议,承诺作为协议的一方当事人接受本协议的约束。 ​如有任何疑问,您可以通过本隐私政策公示的方式(可以将相关内容发送至:chatbubbly@gmail.com)或本软件内提供的其他联系/反馈渠道联系我们,我们将尽快为您解答。 1. ​ ​ 协议范围 1.1 本协议约定了上海即友信息技术服务中心和您之间就使用本软件产品和服务事宜发生的权利义务关系。 1.2 ​​ 本软件运营方:

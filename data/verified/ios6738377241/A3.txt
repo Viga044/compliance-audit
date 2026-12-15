@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 的档案，为你生成专属灵魂伴侣画像，结合星盘命理与心理分析，揭晓那个与你灵魂契合的人，开启一场跨越时空的心灵相遇。 【语音咨询】在安全空间里，进行专业咨询，以问题洞察与分析为基础给出有效指引，及时倾诉，即刻获得帮助，这或许就是改变的开始。 【AI疗愈】倾诉你的情绪，再微小的感受也有人倾听，为你排忧解惑、抚平情绪、找到心灵的慰藉、勇气和力量。 【情绪树洞】把情绪记下来就是疗愈的开始，这里有一个安全的地方让情绪被看见，你想说什么都可以，还有专属AI的回应，及时陪伴让你不再孤单。 【

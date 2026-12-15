@@ -1,0 +1,9 @@
+item: G1
+app_id: ios6779263179
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://album.knothole.life/legal/privacy-policy.html
+policy_sha256: 2303ae2df424fb1db5d06c87abf6bc2234e33c63807f483f43a251b8b707c83d
+store_page_sha256: 704c91ce75b47da5ccc30e35586b8e9f778cc798216fa10396e2c0455dc027fc
+note: 未涉足卫生健康服务，不适用
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 树洞恋人隐私政策 《树洞恋人隐私政策》 生效日期:2026-11-23 本隐私政策适用于树洞恋人及其向您提供的相关服务。树洞恋人由 济南相伴网络科技有限公司 (以下简称“我们”)运营;本公司是本应用及相关服务的个人信息处理者。我们将按照合法、正当、必要和诚信原则处理您的个人信息,并坚持最小必要原则,仅在实现功能所必需的范围内收集和使用信息。请您在使用服务前认真阅读。 一、我们如何收集和使用您的个人

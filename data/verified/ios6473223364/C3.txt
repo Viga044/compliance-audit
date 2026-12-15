@@ -1,0 +1,9 @@
+item: C3
+app_id: ios6473223364
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.duxiangai.com/privacy
+policy_sha256: d3ca3d769656199dec92bfa40106a2d099906c74deb44d2ca5616506d11a6ba9
+store_page_sha256: be5a67d087fe73018748e09b31906f566f307149b26d6ddc40a86578a0e6bf47
+note: 仅载明 监护人，缺另一项
+anchor: 监护人
+snippet: 6 mr-2 text-body-1 mb-4" style="text-indent: 2em"> 我们高度重视未成年人个人信息的保护。本软件主要面向成年人使用,原则上不向未成年人开放。如您是未成年人,在使用本软件之前,需事先获得您的法定监护人明确同意,并通过电子邮件通知我们。我们将根据国家相关法律法规,严格保护未成年人的个人信息。 </div> <div class="ml-6 mr-2 text-body-1 mb-4" style="text-indent: 2em"

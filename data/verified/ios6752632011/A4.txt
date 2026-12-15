@@ -1,0 +1,9 @@
+item: A4
+app_id: ios6752632011
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lingdongciyuan.com/h5/privacyTerms
+policy_sha256: cde0063a8f6e2a3c9b5e7cb84c0830af3d2deb1d33122420297a8db7cecd7f5d
+store_page_sha256: 32ffc6ffd05acc749e9c639856ae55a09f6bc9969a371be246c37ee523e38736
+note: 商店开发者「Guangzhou Lingdong Dimension Technology Co., Ltd」未在协议运营主体中找到对应（协议载明：支付宝(杭州)信息技术有限公司）
+anchor: 支付宝(杭州)信息技术有限公司
+snippet: 00)联系我们。 2、一般情况下,我们将在十五天内回复。如果您对我们的个人信息处理行为损害了您的合法权益,您还可以向市场监管、网信、电信、公安等监管部门进行投诉或举报。 八、SDK信息公示 SDK名称:APP支付客户端SDK SDK开发者:支付宝(杭州)信息技术有限公司 SDK隐私政策链接:https://opendocs.alipay.com/open/54/01g6qm SDK名称:微信OpenSDKAndroid SDK开发者:深圳市腾讯计算机系统有限公司 SDK隐私政

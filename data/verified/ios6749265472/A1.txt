@@ -1,0 +1,9 @@
+item: A1
+app_id: ios6749265472
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://www.songguoshike.com/privacy-policy.html
+policy_sha256: 94f4da52d5ee47e5a087a4ff432f94e41189eb2e65231f7614fe15c79c874a68
+store_page_sha256: bbd79a9020891f975a56797096451212320cf9aff7483134d0b856e669ff38a3
+note: 全部公开页面均未出现算法备案号
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!DOCTYPE html> <html lang="zh-CN"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="description" content="松果时刻隐私政策"> <title>隐私政策 - 松果时刻

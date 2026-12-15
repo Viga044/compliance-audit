@@ -1,0 +1,9 @@
+item: F6
+app_id: ios6448901431
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://kdocs.cn/l/cghiMg3zA4zW
+policy_sha256: 0fa24a24d66909f16a00e60ef4d9b473f037a2fd7372d924aedc2c898537b60b
+store_page_sha256: 9fda66b91bf2b4f066bbbcbe4e670c76c21b797f8c446a717aca549d5a388dd5
+note: 仅载明 日期，缺另一项
+anchor: 2025年4月14日
+snippet: 使用规则 4. 知识产权 5.AI 服务器回答内容责任 6. 隐私保护 7. 免责声明 8. 变更和终止 9. 适用法律 10. 其他 联系我们 Glow App EULA WPS_1682239840 创建 WPS_1682239840 2025年4月14日 17:34 更新 0 AI 总结 1. About this Agreement This agreement is between you ("User") and the owner of this app ("w

@@ -1,0 +1,9 @@
+item: D5
+app_id: ios6752632011
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lingdongciyuan.com/h5/privacyTerms
+policy_sha256: cde0063a8f6e2a3c9b5e7cb84c0830af3d2deb1d33122420297a8db7cecd7f5d
+store_page_sha256: 32ffc6ffd05acc749e9c639856ae55a09f6bc9969a371be246c37ee523e38736
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 灵动次元隐私政策 版本生效日期:2025年9月1日 引言 灵动次元-AI模拟恋爱APP/网站/移动端/微信公众号/WAP(下称“灵动次元”,或“产品/服务”)(下称“我们”)非常重视用户(下称“您”)的隐私和个人信息保护。您在使用我们的产品与/或服务时,我们可能会收集和使用您的相关信息。我们希望通过《灵动次元隐私政策》(下称“隐私政策”)向您说明我们在您使用我们的产品与服务时如何收集、使用、保存、

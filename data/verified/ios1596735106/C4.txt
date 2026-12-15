@@ -1,0 +1,11 @@
+item: C4
+app_id: ios1596735106
+checked_at: 2026-12-13T00:52:01+08:00
+policy_url: https://oss-prod.hobby666.com/h5/hobby-agreements/privacyPolicy.html
+policy_sha256: e28bbfcfa48112b553d3f85c313d7b6031a541d95f0f80f4a21c0a78bfc1cd39
+store_page_sha256: 85f0bb8ca56f644121c77a034bba200299d1ca79e56e2348447edd4618a57201
+note: 仅覆盖 2/4 项：风险提醒、使用概况
+anchor: 风险提醒
+snippet: 
+anchor: 使用概况
+snippet: 

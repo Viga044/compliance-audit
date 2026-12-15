@@ -1,0 +1,9 @@
+item: G2
+app_id: ios6642685866
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.moonbae.ai/privacy
+policy_sha256: e1fd624552623b3810d54e07b429f2404bdeafb984690388aab16acdec101497
+store_page_sha256: 91a6bb6c190c82a4b39ad40279f58b502d09bd8d97ac12227f062437631998d5
+note: 未涉足金融服务，不适用
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 半月灣隱私政策 更新日期:2025年04月17日 生效日期:2025年04月17日 為了幫助您更好地理解我們的條款和本隱私政策,這裡提供了一些重要的定義: North Mobile Limited 及其相關子公司稱為“North Mobile”、“我們”、“本公司”或“我們的”。 用戶稱為“用戶”、“您”或“您的”。 您對應用的使用(包括下載、安裝、註冊、訪問或其他方式使用)稱為“使用”。 在適用

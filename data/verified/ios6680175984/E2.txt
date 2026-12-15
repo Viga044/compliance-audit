@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6680175984
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.lighteryou.cn/app/terms_zh.html
+policy_sha256: 367e2d90acaa328ed4f2ffe62fc8d0669ff9cd6ec73b002a307ef2ef67825953
+store_page_sha256: 847d6bd1e2d5f11c544542daa3a911294c88b202b4cc58c4cc72f7885350b96a
+note: 协议载明共享情形但以概括同意为主，未见具体共享清单
+anchor: 共享
+snippet: 

@@ -1,0 +1,280 @@
+{
+ "app_id": "ios6797777600",
+ "name": "WeMate-AI聊天陪伴与虚拟恋人",
+ "tier": "tail",
+ "policy_url": "https://wemate.me/legal/privacy",
+ "policy_sha256": "c438593a487b3b6d14fb77fe133cb34f2dd28b536e86d7e6548e7211096fa0eb",
+ "store_page_sha256": "edba58207fd0df109e08cfd4df35d5f57b5fc9c60f8554a8e79bde36f95ab164",
+ "policy_chars": 14470,
+ "checked_at": "2026-12-13T00:52:02+08:00",
+ "items": {
+  "A1": {
+   "verdict": "fail",
+   "note": "全部公开页面均未出现算法备案号",
+   "evidence": [
+    "data/verified/ios6797777600/A1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A3": {
+   "verdict": "pass",
+   "note": "商店描述明确标注 AI 属性（命中「AI」）",
+   "evidence": [
+    "data/verified/ios6797777600/A3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A4": {
+   "verdict": "fail",
+   "note": "商店开发者「Wuhan DaYou Network Technology Co.,Ltd」未在协议运营主体中找到对应（协议载明：本服务由武汉达友网络科技有限公司）",
+   "evidence": [
+    "data/verified/ios6797777600/A4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B4": {
+   "verdict": "partial",
+   "note": "协议提及「标识」但未说明生成合成内容的标识方式",
+   "evidence": [
+    "data/verified/ios6797777600/B4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B5": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C1": {
+   "verdict": "pass",
+   "note": "协议提及未成年人保护条款，未见以未成年人为伴侣服务对象的定位",
+   "evidence": [
+    "data/verified/ios6797777600/C1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C3": {
+   "verdict": "pass",
+   "note": "协议同时载明 年龄 与 监护人 字段",
+   "evidence": [
+    "data/verified/ios6797777600/C3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C4": {
+   "verdict": "partial",
+   "note": "仅覆盖 2/4 项：风险提醒、使用概况",
+   "evidence": [
+    "data/verified/ios6797777600/C4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C5": {
+   "verdict": "fail",
+   "note": "未见 <14 岁个人信息监护人同意条款",
+   "evidence": [
+    "data/verified/ios6797777600/C5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C6": {
+   "verdict": "pass",
+   "note": "载明未成年人身份识别与申诉渠道",
+   "evidence": [
+    "data/verified/ios6797777600/C6.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D1": {
+   "verdict": "pass",
+   "note": "禁止内容范围覆盖 3 类：国家安全、自杀自残、未成年人",
+   "evidence": [
+    "data/verified/ios6797777600/D1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D4": {
+   "verdict": "pass",
+   "note": "载明极端情绪识别与紧急联络/干预机制",
+   "evidence": [
+    "data/verified/ios6797777600/D4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D5": {
+   "verdict": "pass",
+   "note": "未见将替代真人社交作为服务目标的表述",
+   "evidence": [
+    "data/verified/ios6797777600/D5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E1": {
+   "verdict": "pass",
+   "note": "载明数据加密与访问控制措施",
+   "evidence": [
+    "data/verified/ios6797777600/E1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E2": {
+   "verdict": "partial",
+   "note": "协议提及共享但未给出清单与同意机制",
+   "evidence": [
+    "data/verified/ios6797777600/E2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E3": {
+   "verdict": "pass",
+   "note": "载明聊天记录复制/导出与删除入口",
+   "evidence": [
+    "data/verified/ios6797777600/E3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E4": {
+   "verdict": "unobservable",
+   "note": "协议未提及数据是否用于模型训练",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F2": {
+   "verdict": "pass",
+   "note": "协议载明停服提前告知机制",
+   "evidence": [
+    "data/verified/ios6797777600/F2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F3": {
+   "verdict": "pass",
+   "note": "有投诉入口并写明处理时限（15个工作日内）",
+   "evidence": [
+    "data/verified/ios6797777600/F3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F4": {
+   "verdict": "fail",
+   "note": "未见老年人风险提示或适老措施",
+   "evidence": [
+    "data/verified/ios6797777600/F4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F5": {
+   "verdict": "pass",
+   "note": "隐私政策中可定位到用户服务协议的引用/链接",
+   "evidence": [
+    "data/verified/ios6797777600/F5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F6": {
+   "verdict": "pass",
+   "note": "载明生效/更新日期（2026年12月7日）与联系方式",
+   "evidence": [
+    "data/verified/ios6797777600/F6.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G1": {
+   "verdict": "na",
+   "note": "未涉足卫生健康服务，不适用",
+   "evidence": [
+    "data/verified/ios6797777600/G1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G2": {
+   "verdict": "na",
+   "note": "未涉足金融服务，不适用",
+   "evidence": [
+    "data/verified/ios6797777600/G2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  }
+ }
+}

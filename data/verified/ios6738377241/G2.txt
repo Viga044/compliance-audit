@@ -1,0 +1,9 @@
+item: G2
+app_id: ios6738377241
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://www.apple.com/legal/internet-services/itunes/cn/terms.html
+policy_sha256: f4ce3c1aa27a8a3cb6b9850ed918e5a8b630b2b6f12d9f4f8e3b41c0584bf348
+store_page_sha256: e6b2e30e0cb7bab36c52cbf22e3e4332178dfaf3a50a105603481efabf8f51bf
+note: 涉金融服务但未见资质公示
+anchor: 金融
+snippet: 。 如果我们无法向你收费,则你仍需负责支付任何未收取的金额,我们可尝试再次向你收费或要求你提供其他付款方式。如果你预订内容,则须在内容交付后付费 (除非你在获得内容前取消预订)。Apple 可根据当地法律,按照你的付款方式所涉及的付款网络或金融机构提交的信息,自动更新关于你的付款方式的付款信息。要了解商店余额的相关条款,请点按此处: https://www.apple.com.cn/legal/internet-services/itunes/topup/cn/terms.h

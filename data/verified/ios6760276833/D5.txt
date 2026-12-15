@@ -1,0 +1,9 @@
+item: D5
+app_id: ios6760276833
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: None
+policy_sha256: None
+store_page_sha256: dae67fe124cc0e0e4e04186a754fb2484c7e649c78a1ffd361c7588a215cd20f
+note: 未见将替代真人社交作为服务目标的表述
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: 

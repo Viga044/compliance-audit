@@ -1,0 +1,9 @@
+item: F4
+app_id: ios6453689112
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://xindaoapp.com.cn/privacy_policy.html
+policy_sha256: d9b4cbb1b6958d2486d24f63a68f32511668f3465dbdf309ec90a66dfee21839
+store_page_sha256: efcefd73160fcd9fe5d758dae5efbd986986d62eace91e94dfdeab0803fcae3b
+note: 未见老年人风险提示或适老措施
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>林间聊愈室隐私政策</title><style> @font-face{ font-family:"Times New Roman"; } @font-face{ font-family:"宋体"; } @font-face{ 

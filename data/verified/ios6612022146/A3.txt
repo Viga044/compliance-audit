@@ -1,0 +1,9 @@
+item: A3
+app_id: ios6612022146
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://vcharacterlover.lofter.com/cms/151575/privacy.html
+policy_sha256: dca48db1b98f3a3d0ea4007067f371610d200a9d984e6bdae5ba428dca20d502
+store_page_sha256: 2d861226554e6c84496e5c0a19a67a1ba15fbad1c1c958e9161d3b3b1c7f2cfb
+note: 商店描述明确标注 AI 属性（命中「AI」）
+anchor: AI
+snippet: 我们可能会接收并记录您所使用的设备相关信息。例如设备机型、操作系统及版本、客户端版本、设备分辨率、包名、设备设置、进程及软件列表、设备标识符(设备MAC地址/IMEI/Android ID/IDFA/OpenUDID/GUID/MEID/OAID/SIM 卡IMSI、硬件序列号(SN)、SSID、BSSID 信息)、设备传感器、软硬件特征信息、设备所在位置相关信息(例如IP 地址、GPS位置以及能够提供相关信息的WLAN接入点、蓝牙和基站传感器信息)。 为了收集上述基本的个人

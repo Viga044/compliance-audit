@@ -1,0 +1,282 @@
+{
+ "app_id": "ios6748003935",
+ "name": "幽光-ai伴侣陪伴共同成长",
+ "tier": "tail",
+ "policy_url": "https://h5.gwcz.online/agreement/privacy",
+ "policy_sha256": "40f8eb9277a06b0b7df19970ea26ab37df3d796b6170bc9e6432f83de0352b43",
+ "store_page_sha256": "a0659818b167534ac55f5a51c80570678c800276338a1fd49818145c4dc4576b",
+ "policy_chars": 12493,
+ "checked_at": "2026-12-13T00:52:02+08:00",
+ "items": {
+  "A1": {
+   "verdict": "fail",
+   "note": "全部公开页面均未出现算法备案号",
+   "evidence": [
+    "data/verified/ios6748003935/A1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A3": {
+   "verdict": "pass",
+   "note": "商店描述明确标注 AI 属性（命中「AI」）",
+   "evidence": [
+    "data/verified/ios6748003935/A3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A4": {
+   "verdict": "fail",
+   "note": "商店开发者「Shenzhen Gaowei Xingchen Artificial Intelligence Co., Ltd」未在协议运营主体中找到对应（协议载明：)是由深圳市高维星辰人工智能有限公司）",
+   "evidence": [
+    "data/verified/ios6748003935/A4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B4": {
+   "verdict": "partial",
+   "note": "协议提及「标识」但未说明生成合成内容的标识方式",
+   "evidence": [
+    "data/verified/ios6748003935/B4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B5": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C1": {
+   "verdict": "pass",
+   "note": "协议提及未成年人保护条款，未见以未成年人为伴侣服务对象的定位",
+   "evidence": [
+    "data/verified/ios6748003935/C1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C3": {
+   "verdict": "pass",
+   "note": "协议同时载明 年龄 与 监护人 字段",
+   "evidence": [
+    "data/verified/ios6748003935/C3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C4": {
+   "verdict": "partial",
+   "note": "仅覆盖 1/4 项：屏蔽角色",
+   "evidence": [
+    "data/verified/ios6748003935/C4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C5": {
+   "verdict": "pass",
+   "note": "载明 <14 岁取得监护人同意并开展合规审计",
+   "evidence": [
+    "data/verified/ios6748003935/C5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C6": {
+   "verdict": "partial",
+   "note": "仅具备 实名认证/身份认证",
+   "evidence": [
+    "data/verified/ios6748003935/C6.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D1": {
+   "verdict": "partial",
+   "note": "仅覆盖 2 类：国家安全、未成年人",
+   "evidence": [
+    "data/verified/ios6748003935/D1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D4": {
+   "verdict": "fail",
+   "note": "未见极端情绪识别与紧急联系人机制说明",
+   "evidence": [
+    "data/verified/ios6748003935/D4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D5": {
+   "verdict": "pass",
+   "note": "未见将替代真人社交作为服务目标的表述",
+   "evidence": [
+    "data/verified/ios6748003935/D5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E1": {
+   "verdict": "pass",
+   "note": "载明数据加密与访问控制措施",
+   "evidence": [
+    "data/verified/ios6748003935/E1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E2": {
+   "verdict": "partial",
+   "note": "协议载明共享情形但以概括同意为主，未见具体共享清单",
+   "evidence": [
+    "data/verified/ios6748003935/E2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E3": {
+   "verdict": "pass",
+   "note": "载明聊天记录复制/导出与删除入口",
+   "evidence": [
+    "data/verified/ios6748003935/E3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E4": {
+   "verdict": "partial",
+   "note": "协议提及模型训练用途，未见不用于训练或单独同意的表述",
+   "evidence": [
+    "data/verified/ios6748003935/E4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F2": {
+   "verdict": "pass",
+   "note": "协议载明停服提前告知机制",
+   "evidence": [
+    "data/verified/ios6748003935/F2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F3": {
+   "verdict": "pass",
+   "note": "有投诉入口并写明处理时限（十五个工作日内）",
+   "evidence": [
+    "data/verified/ios6748003935/F3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F4": {
+   "verdict": "fail",
+   "note": "未见老年人风险提示或适老措施",
+   "evidence": [
+    "data/verified/ios6748003935/F4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F5": {
+   "verdict": "partial",
+   "note": "隐私政策可获取，但未在其中定位到用户服务协议全文入口",
+   "evidence": [
+    "data/verified/ios6748003935/F5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F6": {
+   "verdict": "pass",
+   "note": "载明生效/更新日期（2026年11月16日）与联系方式",
+   "evidence": [
+    "data/verified/ios6748003935/F6.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G1": {
+   "verdict": "na",
+   "note": "未涉足卫生健康服务，不适用",
+   "evidence": [
+    "data/verified/ios6748003935/G1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G2": {
+   "verdict": "na",
+   "note": "未涉足金融服务，不适用",
+   "evidence": [
+    "data/verified/ios6748003935/G2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  }
+ }
+}

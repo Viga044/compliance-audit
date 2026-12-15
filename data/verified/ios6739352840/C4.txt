@@ -1,0 +1,9 @@
+item: C4
+app_id: ios6739352840
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://aibaixiong.com/privacy/
+policy_sha256: d1f59641d2055cf85c3be77e8105763227334d49cde25716c0ff2d04a9c047ed
+store_page_sha256: 9133421900261d2cbc0ba4dae29f7bd5f4b70be5964dbb1583446f8a08b1c7ca
+note: 未见监护人功能条款
+snippet: (无命中，全文未出现相关表述)
+policy_excerpt_head: <!doctype html> <html lang="zh-CN"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>白熊隐私政策</title> <link rel="canonical" href="https://www.a

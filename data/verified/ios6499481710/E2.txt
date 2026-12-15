@@ -1,0 +1,9 @@
+item: E2
+app_id: ios6499481710
+checked_at: 2026-12-13T00:29:08+08:00
+policy_url: https://greement-and-policy.prod.cn.natureselect.tech/PrivacyPolicy
+policy_sha256: 3f5df8a1a875d3f96d2004203a5b07c3ce9704680ea926e57b5dda07a0a47957
+store_page_sha256: e312e962a72c42bff689faaec50ef70fc597a1ed599909ec4475bc64cad6f66a
+note: 协议声明不向第三方提供交互数据（或列明例外）
+anchor: 不向第三方
+snippet: 

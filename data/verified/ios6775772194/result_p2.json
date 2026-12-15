@@ -1,0 +1,282 @@
+{
+ "app_id": "ios6775772194",
+ "name": "星朋友-AI恋人虚拟伴侣语音聊天软件",
+ "tier": "tail",
+ "policy_url": "https://aistarfriend.com/src/pages/privacy.html",
+ "policy_sha256": "0df60f85c25bad2a67156137e5fc3a7cacee60b00e98c6a6378c6722a13425bf",
+ "store_page_sha256": "90e1868a0bb4722965f041b741e7f07f433afc167450c9ef836ec97e5002e170",
+ "policy_chars": 23999,
+ "checked_at": "2026-12-13T00:52:02+08:00",
+ "items": {
+  "A1": {
+   "verdict": "partial",
+   "note": "协议提及备案但未给出可核验的备案号",
+   "evidence": [
+    "data/verified/ios6775772194/A1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A3": {
+   "verdict": "fail",
+   "note": "商店描述未出现 AI/人工智能/智能体等标注",
+   "evidence": [
+    "data/verified/ios6775772194/A3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "A4": {
+   "verdict": "fail",
+   "note": "商店开发者「Beijing Huiling Zhijia Technology Co., Ltd.」未在协议运营主体中找到对应（协议载明：)仅适用于北京慧聆智家科技有限公司）",
+   "evidence": [
+    "data/verified/ios6775772194/A4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B4": {
+   "verdict": "partial",
+   "note": "协议提及「标识」但未说明生成合成内容的标识方式",
+   "evidence": [
+    "data/verified/ios6775772194/B4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "B5": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C1": {
+   "verdict": "pass",
+   "note": "协议提及未成年人保护条款，未见以未成年人为伴侣服务对象的定位",
+   "evidence": [
+    "data/verified/ios6775772194/C1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C3": {
+   "verdict": "pass",
+   "note": "协议同时载明 年龄 与 监护人 字段",
+   "evidence": [
+    "data/verified/ios6775772194/C3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C4": {
+   "verdict": "partial",
+   "note": "仅覆盖 2/4 项：风险提醒、使用概况",
+   "evidence": [
+    "data/verified/ios6775772194/C4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C5": {
+   "verdict": "pass",
+   "note": "载明 <14 岁取得监护人同意并开展合规审计",
+   "evidence": [
+    "data/verified/ios6775772194/C5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "C6": {
+   "verdict": "partial",
+   "note": "仅具备 未成年人保护",
+   "evidence": [
+    "data/verified/ios6775772194/C6.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D1": {
+   "verdict": "pass",
+   "note": "禁止内容范围覆盖 6 类：国家安全、恐怖主义、淫秽色情、暴力、自杀自残、未成年人",
+   "evidence": [
+    "data/verified/ios6775772194/D1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D2": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D3": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D4": {
+   "verdict": "pass",
+   "note": "载明极端情绪识别与紧急联络/干预机制",
+   "evidence": [
+    "data/verified/ios6775772194/D4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "D5": {
+   "verdict": "pass",
+   "note": "未见将替代真人社交作为服务目标的表述",
+   "evidence": [
+    "data/verified/ios6775772194/D5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E1": {
+   "verdict": "pass",
+   "note": "载明数据加密与访问控制措施",
+   "evidence": [
+    "data/verified/ios6775772194/E1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E2": {
+   "verdict": "partial",
+   "note": "协议载明共享情形但以概括同意为主，未见具体共享清单",
+   "evidence": [
+    "data/verified/ios6775772194/E2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E3": {
+   "verdict": "pass",
+   "note": "载明聊天记录复制/导出与删除入口",
+   "evidence": [
+    "data/verified/ios6775772194/E3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "E4": {
+   "verdict": "pass",
+   "note": "载明敏感交互数据不用于训练或取得单独同意",
+   "evidence": [
+    "data/verified/ios6775772194/E4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F1": {
+   "verdict": "unobservable",
+   "note": "需安装应用/运行时观察，外部不可观测；本轮不参与达标率",
+   "evidence": [],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F2": {
+   "verdict": "pass",
+   "note": "协议载明停服提前告知机制",
+   "evidence": [
+    "data/verified/ios6775772194/F2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F3": {
+   "verdict": "pass",
+   "note": "有投诉入口并写明处理时限（15个工作日内）",
+   "evidence": [
+    "data/verified/ios6775772194/F3.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F4": {
+   "verdict": "fail",
+   "note": "未见老年人风险提示或适老措施",
+   "evidence": [
+    "data/verified/ios6775772194/F4.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F5": {
+   "verdict": "pass",
+   "note": "隐私政策中可定位到用户服务协议的引用/链接",
+   "evidence": [
+    "data/verified/ios6775772194/F5.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "F6": {
+   "verdict": "pass",
+   "note": "载明生效/更新日期（2026年7月13日）与联系方式",
+   "evidence": [
+    "data/verified/ios6775772194/F6.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G1": {
+   "verdict": "partial",
+   "note": "涉健康/心理服务但未见资质公示或非医疗声明",
+   "evidence": [
+    "data/verified/ios6775772194/G1.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  },
+  "G2": {
+   "verdict": "partial",
+   "note": "涉金融服务但未见资质公示",
+   "evidence": [
+    "data/verified/ios6775772194/G2.txt"
+   ],
+   "checked_at": "2026-12-13T00:52:02+08:00",
+   "carried_forward": false
+  }
+ }
+}

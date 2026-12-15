@@ -1,0 +1,11 @@
+item: F3
+app_id: ios6738695904
+checked_at: 2026-12-13T00:52:02+08:00
+policy_url: https://lulucare.app/privacy/zh
+policy_sha256: 2d23fd2cb6b7d0865bc59745d7f0f3c7aa0338166e41899f1529e4ea6b007efa
+store_page_sha256: 2205f45f817f7e688989aab704894afe341fd9944abeac3071d36177e0337df6
+note: 有投诉入口并写明处理时限（6 小时内）
+anchor: 投诉
+snippet: ,请联系我们,我们会核实并按适用要求删除。 11. 本政策的更新 我们可能因 LuluCare 功能或适用要求变化而更新本政策。更新后的政策会发布在本页面;如有重大变更,我们还会通过应用内方式提供额外通知。 12. 联系我们 如有隐私问题、投诉或权利请求,请联系: 上海蓬松猫科技有限公司 邮箱:support@lulucare.app
+anchor: 6 小时内
+snippet: 追踪你。 网站广告衡量:如果你通过我们的广告进入 LuluCare 官网首页,页面会把广告系列名称写入应用商店链接。在 Android 上,商店可以把该名称传给 App。在 iOS 上,页面会把你的 IP 地址和屏幕尺寸发送给我们;我们在 6 小时内将其与新账号比对,以推测账号来自哪个广告,这一推测可能有误。如果是 Google 广告,页面还会加载 Google tag,Google 可能因此收到你的 IP 地址、浏览器信息、访问的页面地址、Cookie 数据、广告点击标识,

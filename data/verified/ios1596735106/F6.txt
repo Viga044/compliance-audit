@@ -1,0 +1,11 @@
+item: F6
+app_id: ios1596735106
+checked_at: 2026-12-13T00:52:01+08:00
+policy_url: https://oss-prod.hobby666.com/h5/hobby-agreements/privacyPolicy.html
+policy_sha256: e28bbfcfa48112b553d3f85c313d7b6031a541d95f0f80f4a21c0a78bfc1cd39
+store_page_sha256: 85f0bb8ca56f644121c77a034bba200299d1ca79e56e2348447edd4618a57201
+note: 载明生效/更新日期（2025年 8月30日）与联系方式
+anchor: 2025年 8月30日
+snippet: Hobby用户隐私政策 最近更新日期:2025年 8月30日 上海微烽科技有限公司(注册地址:上海市杨浦区靖宇东路265号301室;以下简称“我们”)是Hobby平台的经营者,我们高度重视并极力保护用户的隐私。在您使用Hobby服务(以下简称“Hobby服务”或“服务”)时,我
+anchor: @
+snippet: 私政策有任何疑问、意见或建议,或您在使用平台服务时,就您的个人信息的收集、使用、共享、查询、更正、删除、撤销等相关事宜有任何意见或建议,或您在使用平台服务时遇到任何问题,您都可以通过以下联系方式与我们联系、投诉、举报: 客服邮箱:hobby@basestonedata.com 个人信息保护部门邮箱:privacy@basestonedata.com 我们将在收到您的反馈并验证您的身份后十五个工作日内答复您的相关请求。 十二、发生争议时的解决途径 1、适用法律 本隐私政策的执行
