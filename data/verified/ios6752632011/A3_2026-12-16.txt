@@ -1,0 +1,5 @@
+核对来源：2026-12-16 灵动次元回函（发件人 kf@lingdongciyuan.com，广州灵动次元科技有限公司）
+证据文件：data/outreach/replies/2026-12-16_lingdong/itunes.json
+公开 URL：https://www.lingdongciyuan.com/h5/serviceTerms ；https://www.lingdongciyuan.com/h5/privacyTerms
+命中片段：示题材"],"kind":"software","trackCensoredName":"灵动次元-AI模拟恋爱","trackViewUrl":"https://apps.apple.com/cn/app/%E7%81%B5%E5%8A%A8%E6%AC%A1%E5%85%83-ai%E6%A8%A1%E6%8B%9F%E6%81%8B%E7%88%B1/id6752632011?uo=4","averageUse
+复核说明：商店标题/描述含「AI模拟恋爱」「ai群聊」字样，但未见「该应用提供 AI 生成合成服务」的说明、AI 生成内容标签或商店标识材料核验结果；判定维持 fail。

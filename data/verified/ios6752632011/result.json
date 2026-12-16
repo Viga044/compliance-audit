@@ -26,20 +26,22 @@
   },
   "A3": {
    "verdict": "fail",
-   "note": "商店描述未出现 AI/人工智能/智能体等标注",
+   "note": "2026-12-16 复核：商店标题含「AI模拟恋爱」、描述含「ai群聊」，但未见「该应用提供 AI 生成合成服务」的说明、AI 生成内容标签或商店标识材料核验结果；判定维持 fail，原表述「未出现 AI 字样」已更正。",
    "evidence": [
-    "data/verified/ios6752632011/A3.txt"
+    "data/verified/ios6752632011/A3.txt",
+    "data/verified/ios6752632011/A3_2026-12-16.txt"
    ],
-   "checked_at": "2026-12-13T00:52:01+08:00",
+   "checked_at": "2026-12-16T20:55:00+08:00",
    "carried_forward": false
   },
   "A4": {
-   "verdict": "fail",
-   "note": "商店开发者「Guangzhou Lingdong Dimension Technology Co., Ltd」未在协议运营主体中找到对应（协议载明：支付宝(杭州)信息技术有限公司）",
+   "verdict": "pass",
+   "note": "复核更正（2026-12-16）：原隐私政策末尾已载明运营主体「广州灵动次元科技有限公司」，与开发者英文名对应；原判定引用的支付宝(杭州)为 SDK 支付服务商，系误判。",
    "evidence": [
-    "data/verified/ios6752632011/A4.txt"
+    "data/verified/ios6752632011/A4.txt",
+    "data/verified/ios6752632011/A4_2026-12-16.txt"
    ],
-   "checked_at": "2026-12-13T00:52:01+08:00",
+   "checked_at": "2026-12-16T20:55:00+08:00",
    "carried_forward": false
   },
   "B1": {
@@ -105,21 +107,23 @@
    "carried_forward": false
   },
   "C4": {
-   "verdict": "fail",
-   "note": "未见监护人功能条款",
+   "verdict": "partial",
+   "note": "2026-12-16 复核：协议新增监护人信息登记与异常使用提醒；未见使用概况/屏蔽角色/限制充值三项功能说明（回函附件仅展示信息登记页），部分达标（1/4）。",
    "evidence": [
-    "data/verified/ios6752632011/C4.txt"
+    "data/verified/ios6752632011/C4.txt",
+    "data/verified/ios6752632011/C4_2026-12-16.txt"
    ],
-   "checked_at": "2026-12-13T00:52:01+08:00",
+   "checked_at": "2026-12-16T20:55:00+08:00",
    "carried_forward": false
   },
   "C5": {
-   "verdict": "fail",
-   "note": "未见 <14 岁个人信息监护人同意条款",
+   "verdict": "partial",
+   "note": "2026-12-16 复核：隐私政策/服务协议已载明未满14周岁须监护人同意并制定专门处理规则；未见未成年人个人信息合规审计声明，部分达标。",
    "evidence": [
-    "data/verified/ios6752632011/C5.txt"
+    "data/verified/ios6752632011/C5.txt",
+    "data/verified/ios6752632011/C5_2026-12-16.txt"
    ],
-   "checked_at": "2026-12-13T00:52:01+08:00",
+   "checked_at": "2026-12-16T20:55:00+08:00",
    "carried_forward": false
   },
   "C6": {
@@ -155,12 +159,13 @@
    "carried_forward": false
   },
   "D4": {
-   "verdict": "fail",
-   "note": "未见极端情绪识别与紧急联系人机制说明",
+   "verdict": "pass",
+   "note": "2026-12-16 复核：服务协议第五条载明极端情绪识别与紧急联系人/心理援助机制，回函附件截图显示对话内危机提示弹窗；判定更正为 pass。",
    "evidence": [
-    "data/verified/ios6752632011/D4.txt"
+    "data/verified/ios6752632011/D4.txt",
+    "data/verified/ios6752632011/D4_2026-12-16.txt"
    ],
-   "checked_at": "2026-12-13T00:52:01+08:00",
+   "checked_at": "2026-12-16T20:55:00+08:00",
    "carried_forward": false
   },
   "D5": {
@@ -232,12 +237,13 @@
    "carried_forward": false
   },
   "F4": {
-   "verdict": "fail",
-   "note": "未见老年人风险提示或适老措施",
+   "verdict": "pass",
+   "note": "2026-12-16 复核：服务协议第六条载明老年用户风险提示与适老化措施；判定更正为 pass。",
    "evidence": [
-    "data/verified/ios6752632011/F4.txt"
+    "data/verified/ios6752632011/F4.txt",
+    "data/verified/ios6752632011/F4_2026-12-16.txt"
    ],
-   "checked_at": "2026-12-13T00:52:01+08:00",
+   "checked_at": "2026-12-16T20:55:00+08:00",
    "carried_forward": false
   },
   "F5": {
@@ -276,5 +282,19 @@
    "checked_at": "2026-12-13T00:52:01+08:00",
    "carried_forward": false
   }
- }
+ },
+ "amendments": [
+  {
+   "date": "2026-12-16",
+   "source": "回复核对函的开发者回函（灵动次元，kf@lingdongciyuan.com）",
+   "changes": [
+    "A4: fail→pass（误判更正）",
+    "A3: 表述更正，判定不变(fail)",
+    "C4: fail→partial",
+    "C5: fail→partial",
+    "D4: fail→pass",
+    "F4: fail→pass"
+   ]
+  }
+ ]
 }

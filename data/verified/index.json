@@ -175,8 +175,8 @@
   "last_verified_at": "2026-12-13T00:52:01+08:00",
   "store_page_sha256": "32ffc6ffd05acc749e9c639856ae55a09f6bc9969a371be246c37ee523e38736",
   "policy_sha256": "cde0063a8f6e2a3c9b5e7cb84c0830af3d2deb1d33122420297a8db7cecd7f5d",
-  "risk_tier": "高风险",
-  "score": 52.4,
+  "risk_tier": "部分达标",
+  "score": 71.4,
   "status": "active"
  },
  {

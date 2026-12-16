@@ -1,0 +1,5 @@
+核对来源：2026-12-16 灵动次元回函（发件人 kf@lingdongciyuan.com，广州灵动次元科技有限公司）
+证据文件：data/outreach/replies/2026-12-16_lingdong/privacyTerms.txt
+公开 URL：https://www.lingdongciyuan.com/h5/serviceTerms ；https://www.lingdongciyuan.com/h5/privacyTerms
+命中片段：本《灵动次元隐私政策》版本生效时间为2025年9月1日。附件链接：第三方SDK合作伙伴与共享信息说明广州灵动次元科技有限公司2025年9月1日
+复核说明：原隐私政策末尾载明「广州灵动次元科技有限公司」，与 App Store 开发者英文名 Guangzhou Lingdong Dimension Technology Co., Ltd 对应；回函说明支付宝(杭州)信息技术有限公司仅为隐私政策 SDK 公示中的支付服务商。
